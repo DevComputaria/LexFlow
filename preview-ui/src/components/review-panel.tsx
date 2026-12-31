@@ -1,6 +1,7 @@
 "use client";
 
 import pilot from "@/data/review-rc17-art6.json";
+import ReviewRecordsPanel from "./review-records-panel";
 
 export const REVIEW_RULE_ID = pilot.legacyRuleId;
 
@@ -83,6 +84,7 @@ export default function ReviewPanel() {
         </div>
         <a href={pilot.decision.source.url} target="_blank" rel="noreferrer" className="text-xs text-[var(--accent)] underline">Decisão PRD fixada</a>
       </section>
+      <ReviewRecordsPanel />
     </article>
   );
 }
