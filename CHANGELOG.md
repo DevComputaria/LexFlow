@@ -71,3 +71,32 @@ Referência: [LexFlow #4](https://github.com/DevComputaria/LexFlow/issues/4).
   read-only. Workflow GHCR anterior inalterado.
 - Fonte LexFlow/Navigator e pin PRD históricos não reescritos. REG-05/06
   irão consumir o perfil e projetar o modelo. REG-08 trata transporte MCP.
+
+## Não publicado — REG-08 (31/12/2026)
+
+Referência: [LexFlow #5](https://github.com/DevComputaria/LexFlow/issues/5).
+
+- Corrigido handshake HTTP POST do MCP SSE usando o corpo JSON já
+  consumido pelo Express no terceiro argumento do SDK. O SDK 1.29.0
+  continua responsável pela validação JSON-RPC.
+- Instância de Server/Transport por conexão GET; roteamento explícito
+  pelo sessionId anunciado no SSE; remoção das sessões ao desconectar,
+  inclusive erro de inicialização. ID ausente/duplicado retorna 400,
+  desconhecido/encerrado retorna 404; requisições não ficam pendentes.
+- Testes HTTP de integração reais com Client e SSEClientTransport do
+  SDK, incluindo listagem, chamada RC16/17 (81/36 regras), clientes
+  simultâneos, desconexão/reconexão e mensagens inválidas. Regressão REST
+  com os dois documentos, 117 regras e catálogos normativo/SBVR.
+- Workflow Regulatory fidelity (somente leitura) executa build,
+  typecheck e suíte MCP completa no Node 22 como gate não tolerante
+  a falhas. Nenhuma mudança de gatilho, permissões ou publicação no
+  workflow MCP CI/CD, configuração CORS/porta, autenticação ou exposição.
+- SSE continua transporte legado suportado pelo SDK; migração a
+  Streamable HTTP e autenticação/autorização não fazem parte deste PR.
+  O sessionId serve para roteamento, não autenticação. Nenhuma mudança
+  de conteúdo regulatório ou aprovação jurídica.
+- Reproduzido novamente o HTTP 400 no código pré-REG-08 e confirmado
+  handshake, quatro ferramentas e 117 regras no entry point compilado
+  corrigido (Node 24). Validação local: 80 testes MCP (5 integração SSE),
+  12 Preview UI e 28 Python; builds/typecheck e geradores --check verdes.
+  Validação Node 22 também executada pelo gate de CI.

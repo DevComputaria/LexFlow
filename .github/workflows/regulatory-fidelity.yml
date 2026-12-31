@@ -10,6 +10,10 @@ on:
       - 'semantic/**'
       - 'scripts/build_sbvr_semantics.py'
       - 'tests/test_sbvr_semantics.py'
+      - 'mcp-server/src/app.ts'
+      - 'mcp-server/src/index.ts'
+      - 'mcp-server/src/mcp/**'
+      - 'mcp-server/package*.json'
       - 'mcp-server/src/services/sbvr-semantic-service.ts'
       - 'mcp-server/src/api/__tests__/sbvr-semantic.test.ts'
       - 'scripts/build_normative_catalog.py'
@@ -31,6 +35,10 @@ on:
       - 'semantic/**'
       - 'scripts/build_sbvr_semantics.py'
       - 'tests/test_sbvr_semantics.py'
+      - 'mcp-server/src/app.ts'
+      - 'mcp-server/src/index.ts'
+      - 'mcp-server/src/mcp/**'
+      - 'mcp-server/package*.json'
       - 'mcp-server/src/services/sbvr-semantic-service.ts'
       - 'mcp-server/src/api/__tests__/sbvr-semantic.test.ts'
       - 'scripts/build_normative_catalog.py'
@@ -65,5 +73,9 @@ jobs:
           cache-dependency-path: mcp-server/package-lock.json
       - run: npm ci
         working-directory: mcp-server
-      - run: npm test -- src/api/__tests__/normative-taxonomy.test.ts src/api/__tests__/sbvr-semantic.test.ts
+      - run: npm run build
+        working-directory: mcp-server
+      - run: npm run typecheck
+        working-directory: mcp-server
+      - run: npm test
         working-directory: mcp-server
