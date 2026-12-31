@@ -1,6 +1,6 @@
 import { Router, type Request, type Response } from "express";
 import { getNormativeCatalog, getNormativeFragment, listNormativeCatalogs } from "../services/normative-catalog-service.js";
-import { getSemanticModel, getSemanticCandidate, listSemanticModels } from "../services/sbvr-semantic-service.js";
+import { getSemanticModel, getSemanticCandidate, listSemanticModels, type SemanticVersion } from "../services/sbvr-semantic-service.js";
 import { regraSvc } from "../services/regra-service.js";
 
 const router = Router();
@@ -36,20 +36,30 @@ router.get("/normativa/:id/:fragmento", (req: Request, res: Response) => {
   } catch { res.status(503).json({ erro: "Catálogo normativo indisponível" }); }
 });
 
-router.get("/sbvr", (_req: Request, res: Response) => {
-  try { res.json({ modelos: listSemanticModels() }); }
+function semanticVersion(req: Request, res: Response): SemanticVersion | undefined {
+  const version=req.query.version;
+  if(version===undefined||version==="reg04")return "reg04";
+  if(version==="reg11")return "reg11";
+  res.status(400).json({erro:"version deve ser reg04 ou reg11"});
+  return undefined;
+}
+router.get("/sbvr", (req: Request, res: Response) => {
+  const version=semanticVersion(req,res);if(!version)return;
+  try { res.json({ modelos: listSemanticModels(version) }); }
   catch { res.status(503).json({ erro: "Modelo semântico indisponível" }); }
 });
 router.get("/sbvr/:id", (req: Request,res: Response) => {
+  const version=semanticVersion(req,res);if(!version)return;
   try {
-    const c=getSemanticModel(req.params.id as string);
+    const c=getSemanticModel(req.params.id as string,version);
     if(!c){res.status(404).json({erro:"Modelo semântico não encontrado"});return;}
-    res.json(c);
+    res.json(version==="reg11"?{...c,catalogVersion:version}:c);
   }catch{res.status(503).json({erro:"Modelo semântico indisponível"});}
 });
 router.get("/sbvr/:id/:candidate", (req: Request,res: Response) => {
+  const version=semanticVersion(req,res);if(!version)return;
   try {
-    const c=getSemanticCandidate(req.params.id as string,req.params.candidate as string);
+    const c=getSemanticCandidate(req.params.id as string,req.params.candidate as string,version);
     if(!c){res.status(404).json({erro:"Candidato semântico não encontrado"});return;}
     res.json(c);
   }catch{res.status(503).json({erro:"Modelo semântico indisponível"});}
