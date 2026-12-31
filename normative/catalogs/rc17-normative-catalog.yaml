@@ -1,0 +1,2820 @@
+schemaVersion: lexflow-normative-catalog/v1
+status: draft
+reviewStatus: pending
+semanticClaim: classification and candidate decomposition only; not full SBVR or legal approval
+source:
+  navigatorCommit: d90a70467029428b11d4e0d101d40e6b4a8b9c98
+  navigatorManifestPath: docs/provenance/v1/2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.manifest.json
+  navigatorManifestSha256: c4ce649cc00e6eac18fa6476c8b13483d6a9a09722e1ba5f378bfbf180176cf6
+  act:
+    id: br/bcb-cmn/resolucao-conjunta/2025/17/2025-11-28
+    jurisdiction: BR
+    issuers:
+    - BCB
+    - CMN
+    type: Resolução Conjunta
+    number: 17
+    actYear: 2025
+    actDate: '2025-11-28'
+    bcbId: 52767
+  source:
+    documentKey: 2025/normativos_52767
+    archiveYear: 2025
+    feedId: normativos_52767
+    officialUrl: https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=17
+    apiUrl: https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+Conjunta&p2=17
+    feedTimestamp: '2025-11-28T10:33:18-03:00'
+    capturedAt: '2026-10-12T18:37:20.078266+00:00'
+    legacyPath: docs/2025/normativos_52767/normativa.json
+    representation: navigator-archived-plain-text
+    textField: conteudo.texto
+  revision:
+    id: sha256:c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d
+    snapshotSha256: c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d
+    gitBlobSha1: f7c0112634d3a2498e9f57b4cad397a2aae81e0f
+    snapshotBytes: 11859
+    contentSha256: ed4a56df9db4cea256f8504245fd2e4b1ab82364da3717eb962f9f3cc1b45252
+    textSha256: 37b4eee8419efb3e7fd3bf1da27ec784a910b65beebf764c64426fbae3c221eb
+    bcbReportedVersion: 1.0
+    snapshotFile: c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.snapshot.json
+  dates:
+    publishedInDou: '2025-12-01'
+    douRaw: Publicada no DOU de 1º/12/2025, Seção 1, p. 117/118.
+    effectiveFrom: '2025-12-01'
+    effectiveFromEvidence: art-14-caput
+    effectiveFromBasis: publication-explicit-in-text
+  legacyCrosswalk:
+    repository: DevComputaria/prd-as-code
+    revision: 165985cc408e9347b2e9a1594373cf787c58a15e
+    path: examples/regulatory/rc-17-2025/structural-coverage.json
+    scope: 'Historical PRD as Code PR #8 locator/rule crosswalk, checked against corrected Navigator locators; no runtime
+      dependency on PRD.'
+chapterInventory:
+- id: I
+  title: DO OBJETO E DO ÂMBITO DE APLICAÇÃO
+- id: II
+  title: DA NOMENCLATURA
+- id: III
+  title: DA APRESENTAÇÃO AO PÚBLICO
+- id: IV
+  title: DOS CONTRATOS E PARCERIAS
+- id: V
+  title: DO PLANO DE ADEQUAÇÃO
+- id: VI
+  title: DISPOSIÇÕES GERAIS
+- id: VII
+  title: DISPOSIÇÕES FINAIS
+domains:
+- adequacao
+- apresentacao
+- contratacao
+- definicoes
+- dominio
+- escopo
+- nomenclatura
+- reporte
+- revogacao
+- supervisao
+- vigencia
+legacyRuleCount: 36
+fragmentCount: 47
+candidateRuleCount: 35
+ambiguityCount: 13
+clauses:
+- id: art-1-caput
+  chapter:
+    id: I
+    title: DO OBJETO E DO ÂMBITO DE APLICAÇÃO
+  domain: definicoes
+  chapterDomain: definicoes
+  classification: scope
+  modality: null
+  modalScope: null
+  sourceText: Esta Resolução Conjunta disciplina a nomenclatura e a forma de apresentação ao público das instituições autorizadas
+    a funcionar pelo Banco Central do Brasil.
+  sourceTextSha256: 0fee57964040856325030e7b8c4cb122931723bc44774d768c2f78a5f36ac119
+  sourceRawBlockSha256: b24b9ec4c1f428099c50025db5743ac3707aa200f2eb460e5cd3a06477e2f50e
+  sourceLocator: 2025/normativos_52767#art-1-caput
+  parent: null
+  children:
+  - art-1-par-unico
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: ato
+  action: delimitar
+  object: nomenclatura e apresentação pública de instituições autorizadas
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r01
+  sourceModalities:
+    bcb-rc-17-r01: obrigado
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-1-par-unico
+  chapter:
+    id: I
+    title: DO OBJETO E DO ÂMBITO DE APLICAÇÃO
+  domain: definicoes
+  chapterDomain: definicoes
+  classification: context
+  modality: null
+  modalScope: null
+  sourceText: 'Para fins desta Resolução Conjunta, consideram-se:'
+  sourceTextSha256: cd7c8d28111749252d427ea73ef5c10853c6ca89a6bdda2ae96b88c6cd27dd37
+  sourceRawBlockSha256: d113fadf51c08c70737e93bcbba0abec21bd6fcf3256a039077a375ab2523430
+  sourceLocator: 2025/normativos_52767#art-1-par-unico
+  parent: art-1-caput
+  children:
+  - art-1-par-unico-inc-I
+  - art-1-par-unico-inc-II
+  - art-1-par-unico-inc-III
+  ancestorScopeRefs:
+  - art-1-caput
+  surfaceConnectiveAfter: null
+  subject: ato
+  action: introduzir
+  object: definições
+  conditionText: null
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-1-par-unico-inc-I
+  chapter:
+    id: I
+    title: DO OBJETO E DO ÂMBITO DE APLICAÇÃO
+  domain: definicoes
+  chapterDomain: definicoes
+  classification: definition
+  modality: null
+  modalScope: null
+  sourceText: 'nomenclatura: o nome empresarial, o nome fantasia, a marca e o domínio de internet;'
+  sourceTextSha256: 848aaaa5ae6a426859b36ffa3330bf0effe10222c2ff3ecab5c8684783a2b06c
+  sourceRawBlockSha256: be6fc57ac8b04e8b4c964a452a172a001ad17b78a191198d14b3fda332262c39
+  sourceLocator: 2025/normativos_52767#art-1-par-unico-inc-I
+  parent: art-1-par-unico
+  children: []
+  ancestorScopeRefs:
+  - art-1-caput
+  - art-1-par-unico
+  surfaceConnectiveAfter: null
+  subject: conceito nomenclatura
+  action: definir
+  object: nome empresarial, fantasia, marca e domínio
+  conditionText: null
+  legacyMapping: term
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-1-par-unico-inc-II
+  chapter:
+    id: I
+    title: DO OBJETO E DO ÂMBITO DE APLICAÇÃO
+  domain: definicoes
+  chapterDomain: definicoes
+  classification: definition
+  modality: null
+  modalScope: null
+  sourceText: 'termo: palavra, fragmento de palavra, expressão ou frase, em português ou em língua estrangeira, utilizado
+    na nomenclatura de instituições autorizadas a funcionar pelo Banco Central do Brasil; e'
+  sourceTextSha256: b949f59f8cbb5d434f37ded4eebc66316431530b7283c2ec8a99642fd86dfd4f
+  sourceRawBlockSha256: c33eebbddac4979ced30182aa8e206c68a119e442421fa3204b23ae8c1156d0f
+  sourceLocator: 2025/normativos_52767#art-1-par-unico-inc-II
+  parent: art-1-par-unico
+  children: []
+  ancestorScopeRefs:
+  - art-1-caput
+  - art-1-par-unico
+  surfaceConnectiveAfter: e
+  subject: conceito termo
+  action: definir
+  object: palavra, fragmento, expressão ou frase em português ou idioma estrangeiro
+  conditionText: null
+  legacyMapping: term
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-1-par-unico-inc-III
+  chapter:
+    id: I
+    title: DO OBJETO E DO ÂMBITO DE APLICAÇÃO
+  domain: definicoes
+  chapterDomain: definicoes
+  classification: definition
+  modality: null
+  modalScope: null
+  sourceText: 'apresentação ao público: conteúdo do conjunto de canais de comunicação e de atendimento a clientes e usuários
+    da instituição autorizada a funcionar pelo Banco Central do Brasil.'
+  sourceTextSha256: 13a2684ce1e248d9b655509ddb1c09a2d101bc6aace511d89ee778c1ae8c8cb1
+  sourceRawBlockSha256: 5dfe4761125a164ceba664c339917d184775166eb9b3ad5f8446f6832a4eab23
+  sourceLocator: 2025/normativos_52767#art-1-par-unico-inc-III
+  parent: art-1-par-unico
+  children: []
+  ancestorScopeRefs:
+  - art-1-caput
+  - art-1-par-unico
+  surfaceConnectiveAfter: null
+  subject: conceito apresentação pública
+  action: definir
+  object: conteúdo dos canais de comunicação e atendimento
+  conditionText: null
+  legacyMapping: term
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-2-caput
+  chapter:
+    id: II
+    title: DA NOMENCLATURA
+  domain: nomenclatura
+  chapterDomain: nomenclatura
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: As instituições referidas no art. 1º devem utilizar, em seu nome empresarial, termos que estabeleçam clara referência
+    ao objeto da autorização para funcionamento concedida pelo Banco Central do Brasil.
+  sourceTextSha256: 47e59fe5ed87359e7423d0c2d98a123e59f6e2ae47804e4e8f1e44f2ddd7d567
+  sourceRawBlockSha256: 225c547c5c97d6e6895fb0acf07177db1f761a7c3077ac98d74c10d2127fcacc
+  sourceLocator: 2025/normativos_52767#art-2-caput
+  parent: null
+  children: []
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: utilizar
+  object: termos no nome empresarial com referência clara ao objeto da autorização
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r02
+  sourceModalities:
+    bcb-rc-17-r02: obrigado
+  ambiguityRefs:
+  - RC17-A-01
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-2-caput-base
+- id: art-3-caput
+  chapter:
+    id: II
+    title: DA NOMENCLATURA
+  domain: nomenclatura
+  chapterDomain: nomenclatura
+  classification: prohibition
+  modality: prohibition
+  modalScope: null
+  sourceText: É vedado às instituições referidas no art. 1º utilizar, em sua nomenclatura, termo que sugira, literalmente
+    ou por semelhança morfológica ou fonética, atividade ou tipo de instituição para a qual não tenha autorização de funcionamento
+    específica.
+  sourceTextSha256: 9dc4db32e64f3525eb4fff9bababee8811eb5025a08e43bd63177baa5e5fca93
+  sourceRawBlockSha256: 44ffc574c0dfeeda1254b60d49275d71ad2b19c12a5842f5c955f70a9ef59eec
+  sourceLocator: 2025/normativos_52767#art-3-caput
+  parent: null
+  children:
+  - art-3-par-1
+  - art-3-par-2
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: utilizar
+  object: termo na nomenclatura que sugira atividade ou tipo não autorizado
+  conditionText: literalmente ou por semelhança morfológica/fonética
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r03
+  sourceModalities:
+    bcb-rc-17-r03: proibido
+  ambiguityRefs:
+  - RC17-A-02
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-3-caput-base
+- id: art-3-par-1
+  chapter:
+    id: II
+    title: DA NOMENCLATURA
+  domain: nomenclatura
+  chapterDomain: nomenclatura
+  classification: context
+  modality: null
+  modalScope: permission
+  sourceText: 'É permitido às instituições integrantes de conglomerado prudencial a utilização do nome do conglomerado em
+    sua nomenclatura, desde que:'
+  sourceTextSha256: b92af3aa3d8ecc96011f3b5fd3520d5314b09acfdca4d55c2640aba8a17fbc10
+  sourceRawBlockSha256: ec39ade7cfcb419f7e38e6f65d5a2169bd41dc41e70f94c25a1839ec9e426ab7
+  sourceLocator: 2025/normativos_52767#art-3-par-1
+  parent: art-3-caput
+  children:
+  - art-3-par-1-inc-I
+  - art-3-par-1-inc-II
+  ancestorScopeRefs:
+  - art-3-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao integrante de conglomerado
+  action: utilizar
+  object: nome do conglomerado na nomenclatura
+  conditionText: desde que satisfeitas as condições dos incisos
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs:
+  - RC17-A-10
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-3-par-1-base
+- id: art-3-par-1-inc-I
+  chapter:
+    id: II
+    title: DA NOMENCLATURA
+  domain: nomenclatura
+  chapterDomain: nomenclatura
+  classification: condition
+  modality: null
+  modalScope: null
+  sourceText: fique claro para o cliente com que tipo de instituição do conglomerado está se relacionando, observado o disposto
+    no art. 2º; e
+  sourceTextSha256: 23ea4648847516ce746966ca0b205b7d790460dad0780f569ab903a5ffe77e8d
+  sourceRawBlockSha256: 82771888e43ad2d1148ff03d09c99fad84eee7b5eb5b967eae07e09fc791854a
+  sourceLocator: 2025/normativos_52767#art-3-par-1-inc-I
+  parent: art-3-par-1
+  children: []
+  ancestorScopeRefs:
+  - art-3-caput
+  - art-3-par-1
+  surfaceConnectiveAfter: e
+  subject: instituicao integrante de conglomerado
+  action: deixar claro
+  object: tipo de instituição com que cliente se relaciona
+  conditionText: observado art. 2
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r04
+  sourceModalities:
+    bcb-rc-17-r04: permitido
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-10
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-3-par-1-inc-II
+  chapter:
+    id: II
+    title: DA NOMENCLATURA
+  domain: nomenclatura
+  chapterDomain: nomenclatura
+  classification: condition
+  modality: null
+  modalScope: null
+  sourceText: o nome do conglomerado não contenha termo que identifique ou caracterize tipo de instituição sujeita à autorização
+    pelo Banco Central do Brasil que não integre o conglomerado.
+  sourceTextSha256: df8200b9b91f2cff704ac7efec782d39b20cdddd640d4058785d1aed18a84523
+  sourceRawBlockSha256: e9faec961005897d688b94fdaa7d9910b61a717818d66c38ef8fa5c126b87807
+  sourceLocator: 2025/normativos_52767#art-3-par-1-inc-II
+  parent: art-3-par-1
+  children: []
+  ancestorScopeRefs:
+  - art-3-caput
+  - art-3-par-1
+  surfaceConnectiveAfter: null
+  subject: nome do conglomerado
+  action: não conter
+  object: termo característico de tipo sujeito a autorização que não integre conglomerado
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r05
+  sourceModalities:
+    bcb-rc-17-r05: proibido
+  ambiguityRefs:
+  - RC17-A-10
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-3-par-2
+  chapter:
+    id: II
+    title: DA NOMENCLATURA
+  domain: nomenclatura
+  chapterDomain: nomenclatura
+  classification: permission
+  modality: permission
+  modalScope: null
+  sourceText: É permitido à cooperativa de crédito e demais instituições integrantes de sistema cooperativo utilizar, em sua
+    nomenclatura, termo que identifique o sistema cooperativo a que pertença.
+  sourceTextSha256: 67f5ea28df910ed72a9044e46c8361f785adc8885a3316a719ea2bb002bc224f
+  sourceRawBlockSha256: 8fea9abd03a1614995ed4cdc55cfc65fa9866244800399ab85c142041940c6a0
+  sourceLocator: 2025/normativos_52767#art-3-par-2
+  parent: art-3-caput
+  children: []
+  ancestorScopeRefs:
+  - art-3-caput
+  surfaceConnectiveAfter: null
+  subject: cooperativa de crédito e demais integrantes do sistema
+  action: utilizar
+  object: termo identificador do sistema cooperativo na nomenclatura
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r06
+  sourceModalities:
+    bcb-rc-17-r06: permitido
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-3-par-2-base
+- id: art-4-caput
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: As instituições referidas no art. 1º devem utilizar, em sua apresentação ao público, termos que deixem claro
+    aos clientes e usuários o tipo de instituição objeto da autorização para funcionamento concedida pelo Banco Central do
+    Brasil.
+  sourceTextSha256: 4bae8cd05f49d643d8744d1b9d3df64137a0a74e6ece79c5d9684e12a110a542
+  sourceRawBlockSha256: b556ce17a4c3f55ad7dbd20552256ebe8a0064a03eab285b93fce71cf78a54b8
+  sourceLocator: 2025/normativos_52767#art-4-caput
+  parent: null
+  children: []
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: utilizar
+  object: termos que esclareçam tipo autorizado na apresentação pública
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r07
+  sourceModalities:
+    bcb-rc-17-r07: obrigado
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-4-caput-base
+- id: art-5-caput
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: prohibition
+  modality: prohibition
+  modalScope: null
+  sourceText: É vedado às instituições referidas no art. 1º utilizar, em sua apresentação ao público, termos que sugiram atividade
+    ou tipo de instituição para a qual não tenha autorização de funcionamento específica.
+  sourceTextSha256: f427cef72b96701e6c5ece9af01529a6cb89f8023502189b03f63d436e28353c
+  sourceRawBlockSha256: 7d9e8523b3544697915f9ed75a3dc1ffd9ae47dd0890d9e5beb5ae8f691a36fa
+  sourceLocator: 2025/normativos_52767#art-5-caput
+  parent: null
+  children:
+  - art-5-par-1
+  - art-5-par-2
+  - art-5-par-3
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: utilizar
+  object: termos sugestivos de atividade/tipo sem autorização específica na apresentação pública
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r08
+  sourceModalities:
+    bcb-rc-17-r08: proibido
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-5-caput-base
+- id: art-5-par-1
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: permission
+  modality: permission
+  modalScope: null
+  sourceText: É permitido às instituições integrantes de conglomerado prudencial utilizar, em sua apresentação ao público,
+    termo que sugira a atividade, o tipo de instituição autorizada ou a nomenclatura de uma das instituições autorizadas a
+    funcionar pelo Banco Central do Brasil que integrem o conglomerado.
+  sourceTextSha256: 6c29240f1c0848a59bdc09a0e7f7aad4cba3cec43cd62b6e535f37f18da9e68d
+  sourceRawBlockSha256: b49405e6680ef06f5fb687f8f3eddd20fd03bb309f3296c401ee74828050004a
+  sourceLocator: 2025/normativos_52767#art-5-par-1
+  parent: art-5-caput
+  children: []
+  ancestorScopeRefs:
+  - art-5-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao integrante de conglomerado
+  action: utilizar
+  object: termo de atividade, tipo ou nomenclatura de instituição autorizada integrante
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r09
+  sourceModalities:
+    bcb-rc-17-r09: permitido
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-5-par-1-base
+- id: art-5-par-2
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: permission
+  modality: permission
+  modalScope: null
+  sourceText: É permitido ao conglomerado prudencial utilizar, em sua apresentação ao público, termo ou nomenclatura de uma
+    das instituições autorizadas a funcionar pelo Banco Central do Brasil que integrem o conglomerado.
+  sourceTextSha256: 94e899d42055b031d2839770381da94644338c357654e257580f24e882f79cea
+  sourceRawBlockSha256: 9b5e9af9bdd4ee44178b07ecffb314f0e8c8b908af56a27f0afd4adc53311bc6
+  sourceLocator: 2025/normativos_52767#art-5-par-2
+  parent: art-5-caput
+  children: []
+  ancestorScopeRefs:
+  - art-5-caput
+  surfaceConnectiveAfter: null
+  subject: conglomerado prudencial
+  action: utilizar
+  object: termo ou nomenclatura de instituição autorizada integrante
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r10
+  sourceModalities:
+    bcb-rc-17-r10: permitido
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-5-par-2-base
+- id: art-5-par-3
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: permission
+  modality: permission
+  modalScope: null
+  sourceText: É permitido à cooperativa de crédito e às demais instituições integrantes de sistema cooperativo utilizar, em
+    sua apresentação ao público, termo que identifique o sistema cooperativo a que pertença.
+  sourceTextSha256: a97eb27895d0cc1bdefe0e607ba43ccfe154f55b5a1e535a1929ffa65ee63bc9
+  sourceRawBlockSha256: 9ef25afb72b4f227dee2476183d6098a407612f7d1affc969a3b1026c6e769f3
+  sourceLocator: 2025/normativos_52767#art-5-par-3
+  parent: art-5-caput
+  children: []
+  ancestorScopeRefs:
+  - art-5-caput
+  surfaceConnectiveAfter: null
+  subject: cooperativa de crédito e demais integrantes do sistema
+  action: utilizar
+  object: termo identificador do sistema cooperativo
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r11
+  sourceModalities:
+    bcb-rc-17-r11: permitido
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-5-par-3-base
+- id: art-6-caput
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: dominio
+  chapterDomain: dominio
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: As instituições referidas no art. 1º devem utilizar domínio de internet próprio em todos os e-mails e hiperlinks
+    utilizados em sua apresentação ao público e em comunicações com clientes e usuários, realizadas por meio de sistemas eletrônicos
+    ou de aplicativos de mensagens.
+  sourceTextSha256: d1213ecf64d158c4cabaf1314ea951614e52de654fff0b7ac862b32763f64fa1
+  sourceRawBlockSha256: e430459ea3df6febfcc8933015cd1378dfb3dc21c93032c8abc1609a7250412d
+  sourceLocator: 2025/normativos_52767#art-6-caput
+  parent: null
+  children: []
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: utilizar
+  object: domínio próprio em e-mails e hiperlinks
+  conditionText: apresentação e comunicação eletrônica
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  sourceModalities:
+    bcb-rc-17-r12: obrigado
+  ambiguityRefs:
+  - RC17-A-03
+  - RC17-A-04
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-6-caput-base
+  - RC17-art-6-caput-email
+  - RC17-art-6-caput-link
+- id: art-7-caput
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: context
+  modality: null
+  modalScope: obligation
+  sourceText: 'As instituições referidas no art. 1º devem fazer constar, em sua apresentação ao público, de forma clara:'
+  sourceTextSha256: 5749c422d98c6a4ecccb8bcb2bf2e8a6fccb8153fd667c81b02673a42e072df6
+  sourceRawBlockSha256: e9af71e87017650c758a66d4cbe24f2f6fc2c3f0e4450d3456393675e086187b
+  sourceLocator: 2025/normativos_52767#art-7-caput
+  parent: null
+  children:
+  - art-7-inc-I
+  - art-7-inc-II
+  - art-7-inc-III
+  - art-7-par-unico
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: fazer constar
+  object: informações claras na apresentação pública
+  conditionText: null
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-7-caput-base
+- id: art-7-inc-I
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: as atividades específicas objeto de autorização pelo Banco Central do Brasil;
+  sourceTextSha256: 5bdc522114ee4630d376fea6ce14cccfbccf245acb20a0b64ec1e92aec5c860b
+  sourceRawBlockSha256: 5ab59951a497a45344e9baeee19e84ce889fb8394e8317afcd7f74be596f0865
+  sourceLocator: 2025/normativos_52767#art-7-inc-I
+  parent: art-7-caput
+  children: []
+  ancestorScopeRefs:
+  - art-7-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: informar
+  object: atividades específicas autorizadas
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r13
+  sourceModalities:
+    bcb-rc-17-r13: obrigado
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-7-inc-I-base
+- id: art-7-inc-II
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: os serviços financeiros, de ativos virtuais, de consórcio ou de pagamento autorizados; e
+  sourceTextSha256: ba1a392cade33e82db3e85bbb32705b7a36ea0a8d323af386f14ead99b185b67
+  sourceRawBlockSha256: 1e11441f74a165d8a6404bfe13cd7ee8bdc5683d38805085016c5975aff7e2ec
+  sourceLocator: 2025/normativos_52767#art-7-inc-II
+  parent: art-7-caput
+  children: []
+  ancestorScopeRefs:
+  - art-7-caput
+  surfaceConnectiveAfter: e
+  subject: instituicao autorizada
+  action: informar
+  object: serviços financeiros, ativos virtuais, consórcio e pagamento autorizados
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r14
+  sourceModalities:
+    bcb-rc-17-r14: obrigado
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-7-inc-II-base
+- id: art-7-inc-III
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: o conglomerado prudencial ou o sistema cooperativo a que pertencem, quando aplicável.
+  sourceTextSha256: d8d29a060ff52328bf967879883adbbc8c967c33a86a428ce30a6db966bc2c72
+  sourceRawBlockSha256: 1f75cd418d5b74eb8ec4276304bddb7fce979559b364610f36e8f0650c308f28
+  sourceLocator: 2025/normativos_52767#art-7-inc-III
+  parent: art-7-caput
+  children: []
+  ancestorScopeRefs:
+  - art-7-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: informar
+  object: conglomerado ou sistema cooperativo
+  conditionText: quando aplicável
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r15
+  sourceModalities:
+    bcb-rc-17-r15: obrigado
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-7-inc-III-base
+- id: art-7-par-unico
+  chapter:
+    id: III
+    title: DA APRESENTAÇÃO AO PÚBLICO
+  domain: apresentacao
+  chapterDomain: apresentacao
+  classification: scope
+  modality: null
+  modalScope: null
+  sourceText: O disposto no caput se aplica inclusive quando a apresentação ao público for disponibilizada por meio de contratos
+    de correspondentes no país ou de parcerias.
+  sourceTextSha256: e399965ffc9169951f3d84dc74bd6d23a0062259111589d752472a9fa4b265c1
+  sourceRawBlockSha256: 39efe0dd8e2bd4caf070fe7a62aff7d5a92d66d1d34efb6dcfd403095f46d40a
+  sourceLocator: 2025/normativos_52767#art-7-par-unico
+  parent: art-7-caput
+  children: []
+  ancestorScopeRefs:
+  - art-7-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: estender escopo
+  object: obrigações do caput aos canais de correspondentes e parcerias
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r16
+  sourceModalities:
+    bcb-rc-17-r16: obrigado
+  ambiguityRefs:
+  - RC17-A-04
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-8-caput
+  chapter:
+    id: IV
+    title: DOS CONTRATOS E PARCERIAS
+  domain: contratacao
+  chapterDomain: contratacao
+  classification: context
+  modality: null
+  modalScope: prohibition
+  sourceText: 'É vedado às instituições referidas no art. 1º firmar contratos de correspondente no país ou estabelecer parcerias
+    para a realização de atividades relacionadas à oferta de produtos e serviços financeiros e de pagamento com entidades
+    não sujeitas à autorização de funcionamento pelo Banco Central do Brasil, que utilizem:'
+  sourceTextSha256: 5df82657648dc4ae060ba3de066ca71e92ea0c873d78f340c84edc948cd75996
+  sourceRawBlockSha256: 458fd8e3f9c3242202c6ecfde83599ac45519620c308e2b0605587829800ecd0
+  sourceLocator: 2025/normativos_52767#art-8-caput
+  parent: null
+  children:
+  - art-8-inc-I
+  - art-8-inc-II
+  - art-8-par-1
+  - art-8-par-2
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: vedar contratação/parceria
+  object: entidades não sujeitas à autorização nas hipóteses enumeradas
+  conditionText: atividades ligadas à oferta financeira e de pagamento
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs:
+  - RC17-A-11
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-8-caput-base
+- id: art-8-inc-I
+  chapter:
+    id: IV
+    title: DOS CONTRATOS E PARCERIAS
+  domain: contratacao
+  chapterDomain: contratacao
+  classification: condition
+  modality: null
+  modalScope: null
+  sourceText: em sua nomenclatura, termo que identifique ou caracterize tipo de instituição sujeita à autorização pelo Banco
+    Central do Brasil; e
+  sourceTextSha256: 26f9bc7b4de2a9ae7c9320e14d56859b305fa77966bbcbd948ab180650f7b173
+  sourceRawBlockSha256: 5ef5ceb2cc8b0fb41a4f9540b40a3d92de40ecbd658f7175016321d097f589f3
+  sourceLocator: 2025/normativos_52767#art-8-inc-I
+  parent: art-8-caput
+  children: []
+  ancestorScopeRefs:
+  - art-8-caput
+  surfaceConnectiveAfter: e
+  subject: entidade não sujeita à autorização
+  action: utilizar
+  object: nomenclatura de tipo sujeito à autorização
+  conditionText: condição da vedação de contratar no caput
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r17
+  sourceModalities:
+    bcb-rc-17-r17: proibido
+  ambiguityRefs:
+  - RC17-A-05
+  - RC17-A-11
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-8-inc-II
+  chapter:
+    id: IV
+    title: DOS CONTRATOS E PARCERIAS
+  domain: contratacao
+  chapterDomain: contratacao
+  classification: condition
+  modality: null
+  modalScope: null
+  sourceText: em sua apresentação ao público, termos que não deixem claro para os clientes e usuários a sua condição de entidade
+    contratada ou parceira da instituição autorizada a funcionar pelo Banco Central do Brasil.
+  sourceTextSha256: 3dde1267d065b7d54348d14b65fbb099425dd351120d17d4e80a8beae49df3de
+  sourceRawBlockSha256: e990a25b69d53724041a76e0c89840196727d3c92b211eb3008178c123abbc0a
+  sourceLocator: 2025/normativos_52767#art-8-inc-II
+  parent: art-8-caput
+  children: []
+  ancestorScopeRefs:
+  - art-8-caput
+  surfaceConnectiveAfter: null
+  subject: entidade não sujeita à autorização
+  action: utilizar
+  object: termos sem condição de contratada/parceira clara
+  conditionText: condição da vedação de contratar no caput
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r18
+  sourceModalities:
+    bcb-rc-17-r18: proibido
+  ambiguityRefs:
+  - RC17-A-05
+  - RC17-A-11
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-8-par-1
+  chapter:
+    id: IV
+    title: DOS CONTRATOS E PARCERIAS
+  domain: contratacao
+  chapterDomain: contratacao
+  classification: transition
+  modality: obligation
+  modalScope: null
+  sourceText: As instituições mencionadas no art. 1º devem adotar medidas para adequar os contratos de correspondentes no
+    país ou de parcerias, firmados antes da data de entrada em vigor desta Resolução Conjunta, ao disposto no caput, no prazo
+    de um ano, contado a partir da data de entrada em vigor desta Resolução Conjunta.
+  sourceTextSha256: 52f25e0cf793a3bea202c6111832be2b303d4e0e7acd11c9e0e090a1637b4198
+  sourceRawBlockSha256: 3a896df3c657e23657ae767d93c51d487f2a9ff786728d2451be6557dfa5c5c3
+  sourceLocator: 2025/normativos_52767#art-8-par-1
+  parent: art-8-caput
+  children: []
+  ancestorScopeRefs:
+  - art-8-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: adequar
+  object: contratos e parcerias anteriores à vigência
+  conditionText: um ano da entrada em vigor
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r19
+  sourceModalities:
+    bcb-rc-17-r19: obrigado
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-8-par-1-base
+- id: art-8-par-2
+  chapter:
+    id: IV
+    title: DOS CONTRATOS E PARCERIAS
+  domain: contratacao
+  chapterDomain: contratacao
+  classification: context
+  modality: null
+  modalScope: null
+  sourceText: 'O disposto no caput não se aplica:'
+  sourceTextSha256: 61764a10485fea270c0450672b7baf667301bce5897c20440277d82b4bfddf01
+  sourceRawBlockSha256: 8fdaa77019f07dfed51e48fa792374732217987476c6b470c058b3fcbd18d94c
+  sourceLocator: 2025/normativos_52767#art-8-par-2
+  parent: art-8-caput
+  children:
+  - art-8-par-2-inc-I
+  - art-8-par-2-inc-II
+  ancestorScopeRefs:
+  - art-8-caput
+  surfaceConnectiveAfter: null
+  subject: ato
+  action: excluir da incidência
+  object: hipóteses dos incisos
+  conditionText: null
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-8-par-2-inc-I
+  chapter:
+    id: IV
+    title: DOS CONTRATOS E PARCERIAS
+  domain: contratacao
+  chapterDomain: contratacao
+  classification: exception
+  modality: null
+  modalScope: null
+  sourceText: aos contratos ou parcerias firmados com entidades promotoras de microcrédito, ao amparo da legislação que dispõe
+    sobre o Programa Nacional de Microcrédito Produtivo Orientado – PNMPO, e sobre os empreendimentos de economia solidária
+    e da Política Nacional de Economia Solidária; e
+  sourceTextSha256: 6f6804371cee5af593c335c2ab09a655d99027234904671b1c076482580e047d
+  sourceRawBlockSha256: 1625575d55aa4c2afe88592b06133f7475ac86810e021cb1466f4e507e394713
+  sourceLocator: 2025/normativos_52767#art-8-par-2-inc-I
+  parent: art-8-par-2
+  children: []
+  ancestorScopeRefs:
+  - art-8-caput
+  - art-8-par-2
+  surfaceConnectiveAfter: e
+  subject: contrato ou parceria
+  action: afastar vedação do caput
+  object: entidades promotoras de microcrédito
+  conditionText: legislação PNMPO e economia solidária
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r20
+  sourceModalities:
+    bcb-rc-17-r20: permitido
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-8-par-2-inc-II
+  chapter:
+    id: IV
+    title: DOS CONTRATOS E PARCERIAS
+  domain: contratacao
+  chapterDomain: contratacao
+  classification: exception
+  modality: null
+  modalScope: null
+  sourceText: aos contratos relacionados a serviços acessórios ou operacionais que viabilizam a oferta de produtos e serviços
+    financeiros e de pagamento, a exemplo dos serviços de tecnologia da informação, infraestrutura, logística e rede terceirizada
+    de terminais de autoatendimento.
+  sourceTextSha256: cecd1e073171134a5966ff4b6addf1cf69a2dd366863c81f9c4f0cafd8cdfa9e
+  sourceRawBlockSha256: d7eae6f0d74106a0e81fe66bf0829a3029229d940e34b648812dcda125a8e554
+  sourceLocator: 2025/normativos_52767#art-8-par-2-inc-II
+  parent: art-8-par-2
+  children: []
+  ancestorScopeRefs:
+  - art-8-caput
+  - art-8-par-2
+  surfaceConnectiveAfter: null
+  subject: contrato
+  action: afastar vedação do caput
+  object: serviços acessórios ou operacionais
+  conditionText: viabilizam oferta; exemplos não exaustivos
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r21
+  sourceModalities:
+    bcb-rc-17-r21: permitido
+  ambiguityRefs:
+  - RC17-A-06
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-9-caput
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: As instituições referidas no art. 1º devem avaliar sua aderência ao disposto nesta Resolução Conjunta.
+  sourceTextSha256: 5a71b2d9526cf43ccb82b2cab9290111fa0705face86ab1f275351f35151571a
+  sourceRawBlockSha256: b425945cc13a96fba26fd80043847804b098f9e37f02e62b67e3a20817134d1b
+  sourceLocator: 2025/normativos_52767#art-9-caput
+  parent: null
+  children:
+  - art-9-par-1
+  - art-9-par-2
+  - art-9-par-3
+  - art-9-par-4
+  - art-9-par-5
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: avaliar
+  object: aderência à resolução
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r22
+  sourceModalities:
+    bcb-rc-17-r22: obrigado
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-9-caput-base
+- id: art-9-par-1
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: As instituições que estejam em desacordo com o disposto nesta Resolução Conjunta devem elaborar plano de adequação.
+  sourceTextSha256: 6399498945e5c28d8f72e47d44508a80b6a75c7ae5d6315819e20daf5f79120f
+  sourceRawBlockSha256: 9bb1c4d8539e1c4abd97d19c21b741617f4b174c4efc4a794c9f1fa26654597f
+  sourceLocator: 2025/normativos_52767#art-9-par-1
+  parent: art-9-caput
+  children: []
+  ancestorScopeRefs:
+  - art-9-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: elaborar
+  object: plano de adequação
+  conditionText: em desacordo com a resolução
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r23
+  sourceModalities:
+    bcb-rc-17-r23: obrigado
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-9-par-1-base
+- id: art-9-par-2
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: context
+  modality: null
+  modalScope: obligation
+  sourceText: 'O plano de adequação mencionado no § 1º deve:'
+  sourceTextSha256: 4a4fe536f2621ecaafd70091ffda1da7941ff6ddb124671d6825e9acecaab1ca
+  sourceRawBlockSha256: 85d429045f929627b6247174572692f4a756f8ed5686f9d98e4115e95e6a94a7
+  sourceLocator: 2025/normativos_52767#art-9-par-2
+  parent: art-9-caput
+  children:
+  - art-9-par-2-inc-I
+  - art-9-par-2-inc-II
+  ancestorScopeRefs:
+  - art-9-caput
+  surfaceConnectiveAfter: null
+  subject: plano de adequação
+  action: compreender
+  object: conteúdo e prazo dos incisos
+  conditionText: null
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-9-par-2-base
+- id: art-9-par-2-inc-I
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: compreender, no mínimo, os procedimentos e as etapas que serão adotados, bem como o prazo para a instituição
+    se adequar ao disposto nesta Resolução Conjunta, com base na complexidade da adequação; e
+  sourceTextSha256: 0b775aca590f30a4fe6ceab82c98ca8f4b2d506399209c5ab37a98a8a1bb9a41
+  sourceRawBlockSha256: f131f07b0093a275409fa224dd5391060fa0613f2dd32b5ffa583c5fbdcac20a
+  sourceLocator: 2025/normativos_52767#art-9-par-2-inc-I
+  parent: art-9-par-2
+  children: []
+  ancestorScopeRefs:
+  - art-9-caput
+  - art-9-par-2
+  surfaceConnectiveAfter: e
+  subject: plano de adequação
+  action: compreender
+  object: procedimentos, etapas e prazo
+  conditionText: baseado na complexidade da adequação
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  sourceModalities:
+    bcb-rc-17-r24: obrigado
+  ambiguityRefs:
+  - RC17-A-07
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-9-par-2-inc-I-base
+  - RC17-art-9-par-2-inc-I-steps
+  - RC17-art-9-par-2-inc-I-procedures
+  - RC17-art-9-par-2-inc-I-duration
+- id: art-9-par-2-inc-II
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: reporte
+  chapterDomain: adequacao
+  classification: transition
+  modality: obligation
+  modalScope: null
+  sourceText: ser elaborado e apresentado ao Banco Central do Brasil no prazo de cento e vinte dias, contado a partir da data
+    da entrada em vigor desta Resolução Conjunta.
+  sourceTextSha256: 9e3cf468c85d29e3cd89417ea71d11deae9040c473ceb5c41ad108fe09866a16
+  sourceRawBlockSha256: 72ff0d84ef81caca185a9312ea37c7e530ab81bb82410ef2c411c5f0f6228356
+  sourceLocator: 2025/normativos_52767#art-9-par-2-inc-II
+  parent: art-9-par-2
+  children: []
+  ancestorScopeRefs:
+  - art-9-caput
+  - art-9-par-2
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: elaborar e apresentar
+  object: plano ao BCB
+  conditionText: 120 dias da entrada em vigor
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  sourceModalities:
+    bcb-rc-17-r25: obrigado
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-9-par-2-inc-II-base
+  - RC17-art-9-par-2-inc-II-prepare
+  - RC17-art-9-par-2-inc-II-submit
+- id: art-9-par-3
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: obligation
+  modality: obligation
+  modalScope: null
+  sourceText: O prazo referido no inciso I do § 2º deve ser de, no máximo, um ano.
+  sourceTextSha256: e6785d08ba737351caf09c6337b12e54c6142e1b220a862e9bd3e3a776f17567
+  sourceRawBlockSha256: 7a82a1ca7a080a6d7f4e6d8f53d7a72f6d2bd931a4280be4b35de1b55932e16b
+  sourceLocator: 2025/normativos_52767#art-9-par-3
+  parent: art-9-caput
+  children: []
+  ancestorScopeRefs:
+  - art-9-caput
+  surfaceConnectiveAfter: null
+  subject: prazo do plano
+  action: limitar
+  object: duração máxima de um ano
+  conditionText: prazo do inciso I §2
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r26
+  sourceModalities:
+    bcb-rc-17-r26: obrigado
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-9-par-3-base
+- id: art-9-par-4
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: context
+  modality: null
+  modalScope: null
+  sourceText: 'O disposto no § 1º não se aplica:'
+  sourceTextSha256: ded0201706dfaf99728c4cadf2fb676a870569ac35165103822bebfed73d47b2
+  sourceRawBlockSha256: e27964f517c59b8a06a9a1fc7f9c534ce10355fa69c6b795e22054d36e7161c1
+  sourceLocator: 2025/normativos_52767#art-9-par-4
+  parent: art-9-caput
+  children:
+  - art-9-par-4-inc-I
+  - art-9-par-4-inc-II
+  ancestorScopeRefs:
+  - art-9-caput
+  surfaceConnectiveAfter: null
+  subject: ato
+  action: excluir da incidência
+  object: obrigação de elaborar plano do §1
+  conditionText: null
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-9-par-4-inc-I
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: exception
+  modality: null
+  modalScope: null
+  sourceText: à situação em que a adequação envolve apenas a alteração do nome empresarial; e
+  sourceTextSha256: ca62eacec82447bcc827ce277c31229b1fad607ac73a8721d01b018c8fde1699
+  sourceRawBlockSha256: 9c7d3936dd7cc490e13359678387616805263d9e35396c7b76b70c165bb9f74b
+  sourceLocator: 2025/normativos_52767#art-9-par-4-inc-I
+  parent: art-9-par-4
+  children: []
+  ancestorScopeRefs:
+  - art-9-caput
+  - art-9-par-4
+  surfaceConnectiveAfter: e
+  subject: instituicao autorizada
+  action: afastar exigência de plano
+  object: alteração exclusivamente do nome empresarial
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r27
+  sourceModalities:
+    bcb-rc-17-r27: permitido
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-9-par-4-inc-II
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: exception
+  modality: null
+  modalScope: null
+  sourceText: à adequação dos contratos de correspondentes no país ou de parcerias, que deve observar o disposto no art. 8º,
+    § 1º, desta Resolução Conjunta.
+  sourceTextSha256: 604a4cbd0bbbcd1a76458999af0bf72e5484e8e34e0be0863385eaf203224ded
+  sourceRawBlockSha256: 50e781b7e3a354728263ba972af14b3a2c6b8b561e9419d0559c98ed97602388
+  sourceLocator: 2025/normativos_52767#art-9-par-4-inc-II
+  parent: art-9-par-4
+  children: []
+  ancestorScopeRefs:
+  - art-9-caput
+  - art-9-par-4
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: afastar exigência de plano
+  object: adequação contratos de correspondentes ou parcerias
+  conditionText: observar art. 8 §1
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r28
+  sourceModalities:
+    bcb-rc-17-r28: permitido
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-9-par-5
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: reporte
+  chapterDomain: adequacao
+  classification: transition
+  modality: obligation
+  modalScope: null
+  sourceText: As instituições de que trata o art. 1º que estejam aderentes ao disposto nesta Resolução Conjunta, ou que se
+    enquadrem na situação de que trata o inciso I do § 4º devem comunicar essa condição ao Banco Central do Brasil, no prazo
+    de noventa dias, contado a partir da data da entrada em vigor desta Resolução Conjunta, na forma da regulamentação específica.
+  sourceTextSha256: 7df5f45268e74ad95575ec8ded3ca226a2af57c72788677e71faf495e14885ef
+  sourceRawBlockSha256: 3ccee02bc9ead96b205ab749bd37aa544fe4f8e0bb28a590db39344ec6c41804
+  sourceLocator: 2025/normativos_52767#art-9-par-5
+  parent: art-9-caput
+  children: []
+  ancestorScopeRefs:
+  - art-9-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: comunicar ao BCB
+  object: condição de aderência ou mudança exclusiva de nome
+  conditionText: 90 dias da entrada em vigor; forma específica
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r29
+  sourceModalities:
+    bcb-rc-17-r29: obrigado
+  ambiguityRefs:
+  - RC17-A-08
+  - RC17-A-13
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-9-par-5-base
+- id: art-10-caput
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: context
+  modality: null
+  modalScope: obligation
+  sourceText: 'A alteração do nome empresarial, se consistir na única alteração necessária para adequação ao disposto nesta
+    Resolução Conjunta, deve:'
+  sourceTextSha256: 94340ce8bc6eb77271a52334370baf23f442969104b92f1f70fa30dfadce431a
+  sourceRawBlockSha256: f14d743eb2e9a1aef83a2813a8bd3206784b450689d277f6661cfe402ea880af
+  sourceLocator: 2025/normativos_52767#art-10-caput
+  parent: null
+  children:
+  - art-10-inc-I
+  - art-10-inc-II
+  - art-10-par-unico
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: adequar
+  object: nome empresarial
+  conditionText: única alteração necessária
+  legacyMapping: context-for-fragments
+  legacyRuleIds: []
+  sourceModalities: {}
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-10-caput-base
+- id: art-10-inc-I
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: transition
+  modality: obligation
+  modalScope: null
+  sourceText: ser efetuada no prazo de um ano, contado a partir da data da entrada em vigor desta Resolução Conjunta; e
+  sourceTextSha256: 699a1f4ab333f214c1e1b5892af15308ebe7bc1ccc5ff5be595374e1c1e03efd
+  sourceRawBlockSha256: 65b66a468e386120186213438d198ba8e4850dfb34d170a64a14e3fc7842372c
+  sourceLocator: 2025/normativos_52767#art-10-inc-I
+  parent: art-10-caput
+  children: []
+  ancestorScopeRefs:
+  - art-10-caput
+  surfaceConnectiveAfter: e
+  subject: instituicao autorizada
+  action: efetuar
+  object: alteração do nome empresarial
+  conditionText: um ano da entrada em vigor
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r30
+  sourceModalities:
+    bcb-rc-17-r30: obrigado
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-10-inc-I-base
+- id: art-10-inc-II
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: reporte
+  chapterDomain: adequacao
+  classification: transition
+  modality: obligation
+  modalScope: null
+  sourceText: ser comunicada ao Banco Central do Brasil no prazo de noventa dias após a sua efetivação.
+  sourceTextSha256: 4333c042a4e003bde3cca607e78be4b396d2f92bd00c421b3f9d07a8d97157f3
+  sourceRawBlockSha256: bab66ff4ffcc48b413dc98ce8c31df38063f666e51caf3391e30d1606bb6269e
+  sourceLocator: 2025/normativos_52767#art-10-inc-II
+  parent: art-10-caput
+  children: []
+  ancestorScopeRefs:
+  - art-10-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: comunicar ao BCB
+  object: alteração do nome empresarial
+  conditionText: 90 dias após efetivação
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r31
+  sourceModalities:
+    bcb-rc-17-r31: obrigado
+  ambiguityRefs:
+  - RC17-A-08
+  - RC17-A-13
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-10-inc-II-base
+- id: art-10-par-unico
+  chapter:
+    id: V
+    title: DO PLANO DE ADEQUAÇÃO
+  domain: adequacao
+  chapterDomain: adequacao
+  classification: permission
+  modality: permission
+  modalScope: null
+  sourceText: Fica autorizada a alteração do estatuto ou do contrato social que consista exclusivamente na alteração do nome
+    empresarial da instituição para adequação ao disposto nesta Resolução Conjunta.
+  sourceTextSha256: 90d1b10d30750b57fdfc6109f636720598ea85d250519c1863f549c5c08fde5b
+  sourceRawBlockSha256: b5d4f9687a763dfc12c501d95f8c4117d7e6735d06f14beb6beccecf474cbcae
+  sourceLocator: 2025/normativos_52767#art-10-par-unico
+  parent: art-10-caput
+  children: []
+  ancestorScopeRefs:
+  - art-10-caput
+  surfaceConnectiveAfter: null
+  subject: instituicao autorizada
+  action: alterar
+  object: estatuto ou contrato social
+  conditionText: exclusivamente mudança de nome para adequação
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r32
+  sourceModalities:
+    bcb-rc-17-r32: permitido
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-10-par-unico-base
+- id: art-11-caput
+  chapter:
+    id: VI
+    title: DISPOSIÇÕES GERAIS
+  domain: escopo
+  chapterDomain: escopo
+  classification: scope
+  modality: null
+  modalScope: null
+  sourceText: O disposto nos Capítulos I, II, III e IV desta Resolução Conjunta aplica-se inclusive aos pedidos de autorização
+    já protocolizados no Banco Central do Brasil.
+  sourceTextSha256: 3b30be165a03d182cd94b10562e41e6d41ee6b0c06fd69b8ecae746ed2cc6d93
+  sourceRawBlockSha256: 958cd97b6e35932ff1761de0bacf75867cb7bc2bbf6027ae88659420def9dd89
+  sourceLocator: 2025/normativos_52767#art-11-caput
+  parent: null
+  children: []
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: ato
+  action: estender aplicabilidade
+  object: capítulos I-IV aos pedidos de autorização já protocolizados
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r33
+  sourceModalities:
+    bcb-rc-17-r33: obrigado
+  ambiguityRefs:
+  - RC17-A-09
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-12-caput
+  chapter:
+    id: VII
+    title: DISPOSIÇÕES FINAIS
+  domain: supervisao
+  chapterDomain: supervisao
+  classification: regulatory-competence
+  modality: permission
+  modalScope: null
+  sourceText: O Banco Central do Brasil poderá baixar as normas e adotar as medidas necessárias à execução do disposto nesta
+    Resolução Conjunta.
+  sourceTextSha256: da0db4a9ba5f788ebc04c5e8dbe7d45d7ce120e7bfc6937ccce470d6a65f3699
+  sourceRawBlockSha256: 3e878bfd3aaeac5e9af77f0c3fbef7de0e36ac960859ce2c015f76c2fc2de3e9
+  sourceLocator: 2025/normativos_52767#art-12-caput
+  parent: null
+  children: []
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: BCB
+  action: baixar normas e adotar medidas
+  object: execução da resolução
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r34
+  sourceModalities:
+    bcb-rc-17-r34: permitido
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds:
+  - RC17-art-12-caput-base
+- id: art-13-caput
+  chapter:
+    id: VII
+    title: DISPOSIÇÕES FINAIS
+  domain: revogacao
+  chapterDomain: revogacao
+  classification: legal-effect
+  modality: null
+  modalScope: null
+  sourceText: Fica revogado o art. 8º da Resolução CMN nº 4.935, de 29 de julho de 2021, publicada no Diário Oficial da União
+    de 2 de agosto de 2021.
+  sourceTextSha256: 9f02fe0bfa54cd46cbed428087312c8728e7d79c2a390aeebbecbac53d84fc65
+  sourceRawBlockSha256: 4aa3d03e317d5894527dd15dcef609235e838e8a4314883f03525c8a346e293b
+  sourceLocator: 2025/normativos_52767#art-13-caput
+  parent: null
+  children: []
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: ato
+  action: revogar
+  object: art. 8 da Resolução CMN 4.935/2021
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r35
+  sourceModalities:
+    bcb-rc-17-r35: proibido
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+- id: art-14-caput
+  chapter:
+    id: VII
+    title: DISPOSIÇÕES FINAIS
+  domain: vigencia
+  chapterDomain: vigencia
+  classification: legal-effect
+  modality: null
+  modalScope: null
+  sourceText: Esta Resolução Conjunta entra em vigor na data de sua publicação.
+  sourceTextSha256: 463b0a9f689e62256ebd9e2d5b46764f1f4469609716b25880c587e878f59cac
+  sourceRawBlockSha256: 988fc54fcd9c5876f150b96ff9ccefbd17771cbd1ea3aac7967eb190bb3571c5
+  sourceLocator: 2025/normativos_52767#art-14-caput
+  parent: null
+  children: []
+  ancestorScopeRefs: []
+  surfaceConnectiveAfter: null
+  subject: ato
+  action: entrar em vigor
+  object: data da publicação
+  conditionText: null
+  legacyMapping: lexflow-rule
+  legacyRuleIds:
+  - bcb-rc-17-r36
+  sourceModalities:
+    bcb-rc-17-r36: obrigado
+  ambiguityRefs: []
+  reviewStatus: pending
+  candidateRuleIds: []
+ruleCandidates:
+- id: RC17-art-2-caput-base
+  sourceFragment: art-2-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r02
+  modality: obligation
+  subject: instituicao autorizada
+  action: utilizar
+  object: termos no nome empresarial com referência clara ao objeto da autorização
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-01
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-3-caput-base
+  sourceFragment: art-3-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r03
+  modality: prohibition
+  subject: instituicao autorizada
+  action: utilizar
+  object: termo na nomenclatura que sugira atividade ou tipo não autorizado
+  conditionText: literalmente ou por semelhança morfológica/fonética
+  conditionRefs: []
+  exceptionRefs:
+  - art-3-par-1
+  - art-3-par-2
+  granularity: compound-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-02
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-3-par-1-base
+  sourceFragment: art-3-par-1
+  sourceContextRefs:
+  - art-3-caput
+  legacyRuleIds: []
+  modality: permission
+  subject: instituicao integrante de conglomerado
+  action: utilizar
+  object: nome do conglomerado na nomenclatura
+  conditionText: desde que satisfeitas as condições dos incisos
+  conditionRefs:
+  - art-3-par-1-inc-I
+  - art-3-par-1-inc-II
+  exceptionRefs: []
+  granularity: group-scope
+  scope: governing-context
+  ambiguityRefs:
+  - RC17-A-10
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-3-par-2-base
+  sourceFragment: art-3-par-2
+  sourceContextRefs:
+  - art-3-caput
+  legacyRuleIds:
+  - bcb-rc-17-r06
+  modality: permission
+  subject: cooperativa de crédito e demais integrantes do sistema
+  action: utilizar
+  object: termo identificador do sistema cooperativo na nomenclatura
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-4-caput-base
+  sourceFragment: art-4-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r07
+  modality: obligation
+  subject: instituicao autorizada
+  action: utilizar
+  object: termos que esclareçam tipo autorizado na apresentação pública
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-5-caput-base
+  sourceFragment: art-5-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r08
+  modality: prohibition
+  subject: instituicao autorizada
+  action: utilizar
+  object: termos sugestivos de atividade/tipo sem autorização específica na apresentação pública
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs:
+  - art-5-par-1
+  - art-5-par-2
+  - art-5-par-3
+  granularity: compound-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-5-par-1-base
+  sourceFragment: art-5-par-1
+  sourceContextRefs:
+  - art-5-caput
+  legacyRuleIds:
+  - bcb-rc-17-r09
+  modality: permission
+  subject: instituicao integrante de conglomerado
+  action: utilizar
+  object: termo de atividade, tipo ou nomenclatura de instituição autorizada integrante
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-5-par-2-base
+  sourceFragment: art-5-par-2
+  sourceContextRefs:
+  - art-5-caput
+  legacyRuleIds:
+  - bcb-rc-17-r10
+  modality: permission
+  subject: conglomerado prudencial
+  action: utilizar
+  object: termo ou nomenclatura de instituição autorizada integrante
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-5-par-3-base
+  sourceFragment: art-5-par-3
+  sourceContextRefs:
+  - art-5-caput
+  legacyRuleIds:
+  - bcb-rc-17-r11
+  modality: permission
+  subject: cooperativa de crédito e demais integrantes do sistema
+  action: utilizar
+  object: termo identificador do sistema cooperativo
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-6-caput-base
+  sourceFragment: art-6-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  modality: obligation
+  subject: instituicao autorizada
+  action: utilizar
+  object: domínio próprio em e-mails e hiperlinks
+  conditionText: apresentação e comunicação eletrônica
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: compound-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-03
+  - RC17-A-04
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-6-caput-email
+  sourceFragment: art-6-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  modality: obligation
+  subject: instituicao autorizada
+  action: utilizar domínio próprio
+  object: todos os e-mails
+  conditionText: comunicações eletrônicas e apresentação pública
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: decomposition-candidate
+  ambiguityRefs:
+  - RC17-A-03
+  - RC17-A-04
+  reviewStatus: pending
+  formalization: not-formalized
+  parentCandidate: RC17-art-6-caput-base
+  relationshipToParent: decomposition
+- id: RC17-art-6-caput-link
+  sourceFragment: art-6-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  modality: obligation
+  subject: instituicao autorizada
+  action: utilizar domínio próprio
+  object: todos os hiperlinks
+  conditionText: comunicações eletrônicas e apresentação pública
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: decomposition-candidate
+  ambiguityRefs:
+  - RC17-A-03
+  - RC17-A-04
+  reviewStatus: pending
+  formalization: not-formalized
+  parentCandidate: RC17-art-6-caput-base
+  relationshipToParent: decomposition
+- id: RC17-art-7-caput-base
+  sourceFragment: art-7-caput
+  sourceContextRefs: []
+  legacyRuleIds: []
+  modality: obligation
+  subject: instituicao autorizada
+  action: fazer constar
+  object: informações claras na apresentação pública
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: group-scope
+  scope: governing-context
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-7-inc-I-base
+  sourceFragment: art-7-inc-I
+  sourceContextRefs:
+  - art-7-caput
+  legacyRuleIds:
+  - bcb-rc-17-r13
+  modality: obligation
+  subject: instituicao autorizada
+  action: informar
+  object: atividades específicas autorizadas
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-7-inc-II-base
+  sourceFragment: art-7-inc-II
+  sourceContextRefs:
+  - art-7-caput
+  legacyRuleIds:
+  - bcb-rc-17-r14
+  modality: obligation
+  subject: instituicao autorizada
+  action: informar
+  object: serviços financeiros, ativos virtuais, consórcio e pagamento autorizados
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-7-inc-III-base
+  sourceFragment: art-7-inc-III
+  sourceContextRefs:
+  - art-7-caput
+  legacyRuleIds:
+  - bcb-rc-17-r15
+  modality: obligation
+  subject: instituicao autorizada
+  action: informar
+  object: conglomerado ou sistema cooperativo
+  conditionText: quando aplicável
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-8-caput-base
+  sourceFragment: art-8-caput
+  sourceContextRefs: []
+  legacyRuleIds: []
+  modality: prohibition
+  subject: instituicao autorizada
+  action: vedar contratação/parceria
+  object: entidades não sujeitas à autorização nas hipóteses enumeradas
+  conditionText: atividades ligadas à oferta financeira e de pagamento
+  conditionRefs:
+  - art-8-inc-I
+  - art-8-inc-II
+  exceptionRefs:
+  - art-8-par-2-inc-I
+  - art-8-par-2-inc-II
+  granularity: group-scope
+  scope: governing-context
+  ambiguityRefs:
+  - RC17-A-11
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-8-par-1-base
+  sourceFragment: art-8-par-1
+  sourceContextRefs:
+  - art-8-caput
+  legacyRuleIds:
+  - bcb-rc-17-r19
+  modality: obligation
+  subject: instituicao autorizada
+  action: adequar
+  object: contratos e parcerias anteriores à vigência
+  conditionText: um ano da entrada em vigor
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-9-caput-base
+  sourceFragment: art-9-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r22
+  modality: obligation
+  subject: instituicao autorizada
+  action: avaliar
+  object: aderência à resolução
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: compound-candidate
+  scope: normative-candidate
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-9-par-1-base
+  sourceFragment: art-9-par-1
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds:
+  - bcb-rc-17-r23
+  modality: obligation
+  subject: instituicao autorizada
+  action: elaborar
+  object: plano de adequação
+  conditionText: em desacordo com a resolução
+  conditionRefs: []
+  exceptionRefs:
+  - art-9-par-4-inc-I
+  - art-9-par-4-inc-II
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-9-par-2-base
+  sourceFragment: art-9-par-2
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds: []
+  modality: obligation
+  subject: plano de adequação
+  action: compreender
+  object: conteúdo e prazo dos incisos
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: group-scope
+  scope: governing-context
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-9-par-2-inc-I-base
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  subject: plano de adequação
+  action: compreender
+  object: procedimentos, etapas e prazo
+  conditionText: baseado na complexidade da adequação
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: compound-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-07
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-9-par-2-inc-I-steps
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  subject: plano de adequação
+  action: compreender
+  object: etapas a adotar
+  conditionText: com base na complexidade da adequação
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: decomposition-candidate
+  ambiguityRefs:
+  - RC17-A-07
+  reviewStatus: pending
+  formalization: not-formalized
+  parentCandidate: RC17-art-9-par-2-inc-I-base
+  relationshipToParent: decomposition
+- id: RC17-art-9-par-2-inc-I-procedures
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  subject: plano de adequação
+  action: compreender
+  object: procedimentos a adotar
+  conditionText: com base na complexidade da adequação
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: decomposition-candidate
+  ambiguityRefs:
+  - RC17-A-07
+  reviewStatus: pending
+  formalization: not-formalized
+  parentCandidate: RC17-art-9-par-2-inc-I-base
+  relationshipToParent: decomposition
+- id: RC17-art-9-par-2-inc-I-duration
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  subject: plano de adequação
+  action: compreender
+  object: prazo para adequação
+  conditionText: com base na complexidade da adequação; art. 9 §3
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: decomposition-candidate
+  ambiguityRefs:
+  - RC17-A-07
+  reviewStatus: pending
+  formalization: not-formalized
+  parentCandidate: RC17-art-9-par-2-inc-I-base
+  relationshipToParent: decomposition
+- id: RC17-art-9-par-2-inc-II-base
+  sourceFragment: art-9-par-2-inc-II
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  modality: obligation
+  subject: instituicao autorizada
+  action: elaborar e apresentar
+  object: plano ao BCB
+  conditionText: 120 dias da entrada em vigor
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: compound-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-9-par-2-inc-II-prepare
+  sourceFragment: art-9-par-2-inc-II
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  modality: obligation
+  subject: instituicao autorizada
+  action: elaborar
+  object: plano de adequação
+  conditionText: 120 dias da entrada em vigor
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: decomposition-candidate
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  formalization: not-formalized
+  parentCandidate: RC17-art-9-par-2-inc-II-base
+  relationshipToParent: decomposition
+- id: RC17-art-9-par-2-inc-II-submit
+  sourceFragment: art-9-par-2-inc-II
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  modality: obligation
+  subject: instituicao autorizada
+  action: apresentar ao BCB
+  object: plano de adequação
+  conditionText: 120 dias da entrada em vigor
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: decomposition-candidate
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  formalization: not-formalized
+  parentCandidate: RC17-art-9-par-2-inc-II-base
+  relationshipToParent: decomposition
+- id: RC17-art-9-par-3-base
+  sourceFragment: art-9-par-3
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds:
+  - bcb-rc-17-r26
+  modality: obligation
+  subject: prazo do plano
+  action: limitar
+  object: duração máxima de um ano
+  conditionText: prazo do inciso I §2
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-9-par-5-base
+  sourceFragment: art-9-par-5
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds:
+  - bcb-rc-17-r29
+  modality: obligation
+  subject: instituicao autorizada
+  action: comunicar ao BCB
+  object: condição de aderência ou mudança exclusiva de nome
+  conditionText: 90 dias da entrada em vigor; forma específica
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-08
+  - RC17-A-13
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-10-caput-base
+  sourceFragment: art-10-caput
+  sourceContextRefs: []
+  legacyRuleIds: []
+  modality: obligation
+  subject: instituicao autorizada
+  action: adequar
+  object: nome empresarial
+  conditionText: única alteração necessária
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: group-scope
+  scope: governing-context
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-10-inc-I-base
+  sourceFragment: art-10-inc-I
+  sourceContextRefs:
+  - art-10-caput
+  legacyRuleIds:
+  - bcb-rc-17-r30
+  modality: obligation
+  subject: instituicao autorizada
+  action: efetuar
+  object: alteração do nome empresarial
+  conditionText: um ano da entrada em vigor
+  conditionRefs:
+  - art-10-inc-II
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-13
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-10-inc-II-base
+  sourceFragment: art-10-inc-II
+  sourceContextRefs:
+  - art-10-caput
+  legacyRuleIds:
+  - bcb-rc-17-r31
+  modality: obligation
+  subject: instituicao autorizada
+  action: comunicar ao BCB
+  object: alteração do nome empresarial
+  conditionText: 90 dias após efetivação
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs:
+  - RC17-A-08
+  - RC17-A-13
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-10-par-unico-base
+  sourceFragment: art-10-par-unico
+  sourceContextRefs:
+  - art-10-caput
+  legacyRuleIds:
+  - bcb-rc-17-r32
+  modality: permission
+  subject: instituicao autorizada
+  action: alterar
+  object: estatuto ou contrato social
+  conditionText: exclusivamente mudança de nome para adequação
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+- id: RC17-art-12-caput-base
+  sourceFragment: art-12-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r34
+  modality: permission
+  subject: BCB
+  action: baixar normas e adotar medidas
+  object: execução da resolução
+  conditionText: null
+  conditionRefs: []
+  exceptionRefs: []
+  granularity: leaf-candidate
+  scope: normative-candidate
+  ambiguityRefs: []
+  reviewStatus: pending
+  formalization: not-formalized
+relations:
+- from: art-3-par-1
+  relation: permission-with-condition
+  to:
+  - art-3-par-1-inc-I
+  - art-3-par-1-inc-II
+  interpretation: Desde que; conectivo e literal; composição cumulativa candidata pendente de revisão A-10
+  reviewStatus: pending
+- from: art-3-par-1-inc-I
+  relation: depends-on
+  to:
+  - art-2-caput
+  interpretation: Observado art. 2
+  reviewStatus: pending
+- from: art-3-par-1
+  relation: exception-to
+  to:
+  - art-3-caput
+  interpretation: Hipótese de utilização de nome do conglomerado com condições
+  reviewStatus: pending
+- from: art-3-par-2
+  relation: exception-to
+  to:
+  - art-3-caput
+  interpretation: Hipótese de sistema cooperativo
+  reviewStatus: pending
+- from: art-5-par-1
+  relation: exception-to
+  to:
+  - art-5-caput
+  interpretation: Instituição integrante de conglomerado
+  reviewStatus: pending
+- from: art-5-par-2
+  relation: exception-to
+  to:
+  - art-5-caput
+  interpretation: Conglomerado prudencial
+  reviewStatus: pending
+- from: art-5-par-3
+  relation: exception-to
+  to:
+  - art-5-caput
+  interpretation: Sistema cooperativo
+  reviewStatus: pending
+- from: art-7-par-unico
+  relation: extends-scope
+  to:
+  - art-7-caput
+  interpretation: Correspondentes e parcerias
+  reviewStatus: pending
+- from: art-8-caput
+  relation: composition-review
+  to:
+  - art-8-inc-I
+  - art-8-inc-II
+  interpretation: Conectivo e literal; incidência conjunta ou independente pendente A-11
+  reviewStatus: pending
+- from: art-8-par-1
+  relation: transition-for
+  to:
+  - art-8-caput
+  interpretation: Contratos e parcerias anteriores à vigência
+  reviewStatus: pending
+- from: art-8-par-2-inc-I
+  relation: exception-to
+  to:
+  - art-8-caput
+  interpretation: Microcrédito nas hipóteses legais indicadas
+  reviewStatus: pending
+- from: art-8-par-2-inc-II
+  relation: exception-to
+  to:
+  - art-8-caput
+  interpretation: Serviços acessórios ou operacionais
+  reviewStatus: pending
+- from: art-9-par-2
+  relation: elaborates
+  to:
+  - art-9-par-1
+  interpretation: Conteúdo e apresentação do plano
+  reviewStatus: pending
+- from: art-9-par-3
+  relation: constrains
+  to:
+  - art-9-par-2-inc-I
+  interpretation: Duração máxima do plano, não prazo de apresentação
+  reviewStatus: pending
+- from: art-9-par-4-inc-I
+  relation: exception-to
+  to:
+  - art-9-par-1
+  interpretation: Somente mudança de nome
+  reviewStatus: pending
+- from: art-9-par-4-inc-II
+  relation: exception-to
+  to:
+  - art-9-par-1
+  interpretation: Adequação de contratos e parcerias
+  reviewStatus: pending
+- from: art-9-par-4-inc-II
+  relation: depends-on
+  to:
+  - art-8-par-1
+  interpretation: Observar prazo de adequação de contrato
+  reviewStatus: pending
+- from: art-9-par-5
+  relation: depends-on
+  to:
+  - art-9-par-4-inc-I
+  interpretation: Comunicar condição de aderência ou alteração exclusiva
+  reviewStatus: pending
+- from: art-10-caput
+  relation: elaborates
+  to:
+  - art-9-par-4-inc-I
+  interpretation: Alteração exclusivamente do nome empresarial
+  reviewStatus: pending
+- from: art-10-inc-II
+  relation: condition-of
+  to:
+  - art-10-inc-I
+  interpretation: Comunicação após efetivação, não a comunicação inicial de art. 9 §5
+  reviewStatus: pending
+- from: art-11-caput
+  relation: extends-scope
+  to:
+  - art-1-caput
+  - art-2-caput
+  - art-3-caput
+  - art-4-caput
+  - art-5-caput
+  - art-6-caput
+  - art-7-caput
+  - art-8-caput
+  interpretation: Capítulos I-IV, incluindo todos os seus dispositivos, para pedidos já protocolizados
+  reviewStatus: pending
+- from: art-9-par-2
+  relation: depends-on
+  to:
+  - art-9-par-1
+  interpretation: Conteúdo e prazo vinculados à obrigação de elaborar plano; revisar aplicabilidade do §4
+  reviewStatus: pending
+- from: art-9-par-2-inc-I
+  relation: depends-on
+  to:
+  - art-9-par-1
+  interpretation: Plano exigível no âmbito do §1; revisão de exceções do §4
+  reviewStatus: pending
+- from: art-9-par-2-inc-II
+  relation: depends-on
+  to:
+  - art-9-par-1
+  interpretation: Apresentação do plano exigível no âmbito do §1; revisão de exceções do §4
+  reviewStatus: pending
+ambiguities:
+- id: RC17-A-01
+  legacyId: A-01
+  origin: lexflow-existing
+  question: Como comprovar clareza da referência ao objeto autorizado e tipo institucional?
+  reviewAlternatives:
+  - Avaliação humana do nome e peças por contexto
+  - Avaliação de compreensão com evidência por canal
+  impact: Nomenclatura e apresentação
+  fragmentRefs:
+  - art-2-caput
+  - art-3-par-1-inc-I
+  - art-4-caput
+  - art-7-inc-I
+  - art-7-inc-II
+  - art-7-inc-III
+  legacyRuleIds:
+  - bcb-rc-17-r02
+  - bcb-rc-17-r04
+  - bcb-rc-17-r07
+  - bcb-rc-17-r13
+  - bcb-rc-17-r14
+  - bcb-rc-17-r15
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r02
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r04
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r07
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r13
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r14
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r15
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-02
+  legacyId: A-02
+  origin: lexflow-existing
+  question: Como aferir semelhança morfológica ou fonética sem limiar normativo explícito?
+  reviewAlternatives:
+  - Triagem linguística com revisão de casos
+  - Avaliação contextual dos termos por especialistas
+  impact: Vedação de nomenclatura
+  fragmentRefs:
+  - art-3-caput
+  legacyRuleIds:
+  - bcb-rc-17-r03
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r03
+    title: '"Sugestao" por semelhanca morfologica ou fonetica'
+    description: falta metodo formal para afericao de semelhanca e limiar de aceitacao.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-03
+  legacyId: A-03
+  origin: lexflow-existing
+  question: Como definir domínio próprio diante de terceiros, subdomínios e redirecionamentos?
+  reviewAlternatives:
+  - Evidência de titularidade e administração
+  - Evidência de controle efetivo, com enquadramento revisado
+  impact: Comunicações digitais
+  fragmentRefs:
+  - art-6-caput
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r12
+    title: Limites de "dominio de internet proprio"
+    description: duvida sobre subdominios de terceiros, links encurtados, redirecionamentos e dominios compartilhados.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-04
+  legacyId: A-04
+  origin: lexflow-existing
+  question: Como delimitar canais físicos, digitais e híbridos de apresentação?
+  reviewAlternatives:
+  - Inventário de canais e conteúdos por instituição
+  - Revisão de jornadas e peças efetivamente exibidas
+  impact: Apresentação ao público
+  fragmentRefs:
+  - art-4-caput
+  - art-5-caput
+  - art-5-par-1
+  - art-5-par-2
+  - art-5-par-3
+  - art-6-caput
+  - art-7-inc-I
+  - art-7-inc-II
+  - art-7-inc-III
+  - art-7-par-unico
+  legacyRuleIds:
+  - bcb-rc-17-r07
+  - bcb-rc-17-r08
+  - bcb-rc-17-r09
+  - bcb-rc-17-r10
+  - bcb-rc-17-r11
+  - bcb-rc-17-r12
+  - bcb-rc-17-r13
+  - bcb-rc-17-r14
+  - bcb-rc-17-r15
+  - bcb-rc-17-r16
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r07
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r08
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r09
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r10
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r11
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r12
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r13
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r14
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r15
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r16
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-05
+  legacyId: A-05
+  origin: lexflow-existing
+  question: Como distinguir atividade relacionada à oferta de serviço acessório?
+  reviewAlternatives:
+  - Avaliar objeto e papel na cadeia de oferta
+  - Avaliar função efetiva e risco de confusão ao cliente
+  impact: Contratos e parcerias
+  fragmentRefs:
+  - art-8-inc-I
+  - art-8-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r17
+  - bcb-rc-17-r18
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r17
+    title: Fronteira de "atividades relacionadas a oferta"
+    description: classificacao entre atividade principal e atividade acessoria pode variar por modelo de negocio.
+  - legacyRuleId: bcb-rc-17-r18
+    title: Fronteira de "atividades relacionadas a oferta"
+    description: classificacao entre atividade principal e atividade acessoria pode variar por modelo de negocio.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-06
+  legacyId: A-06
+  origin: lexflow-existing
+  question: Como aplicar exceção de serviços acessórios ou operacionais em rol exemplificativo?
+  reviewAlternatives:
+  - Avaliar analogia funcional com exemplos do texto
+  - Avaliar cada contrato com fundamentação de papel acessório
+  impact: Exceções de contratação
+  fragmentRefs:
+  - art-8-par-2-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r21
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r21
+    title: Excecao de servicos acessorios e operacionais
+    description: expressao "a exemplo" indica rol aberto, sem criterio fechado de enquadramento.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-07
+  legacyId: A-07
+  origin: lexflow-existing
+  question: Como justificar complexidade, procedimentos, etapas e prazo do plano?
+  reviewAlternatives:
+  - Avaliação individual de dependências e marcos
+  - Plano documentado com revisão de complexidade e evidências
+  impact: Plano de adequação
+  fragmentRefs:
+  - art-9-par-2-inc-I
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r24
+    title: Parametro de "complexidade da adequacao"
+    description: sem parametro objetivo para graduar complexidade, ha margem para interpretacao divergente.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-08
+  legacyId: A-08
+  origin: lexflow-existing
+  question: Como coordenar comunicações de 90 dias com marcos distintos?
+  reviewAlternatives:
+  - Eventos e evidências separados por obrigação
+  - Linha do tempo por instituição com revisão de cada marco
+  impact: Comunicações ao BCB
+  fragmentRefs:
+  - art-9-par-5
+  - art-10-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r29
+  - bcb-rc-17-r31
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r29
+    title: Coordenacao entre comunicacoes de 90 dias
+    description: pode haver sobreposicao de reportes conforme o momento da efetivacao do nome empresarial.
+  - legacyRuleId: bcb-rc-17-r31
+    title: Coordenacao entre comunicacoes de 90 dias
+    description: pode haver sobreposicao de reportes conforme o momento da efetivacao do nome empresarial.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-09
+  legacyId: A-09
+  origin: lexflow-existing
+  question: Como tratar pedidos já protocolizados sem marco processual específico?
+  reviewAlternatives:
+  - Avaliar por fase do pedido
+  - Obter orientação sobre adequação e complementação documental
+  impact: Pedidos de autorização
+  fragmentRefs:
+  - art-11-caput
+  legacyRuleIds:
+  - bcb-rc-17-r33
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r33
+    title: Pedidos ja protocolizados
+    description: nao define marco processual detalhado para exigencias complementares em processos em andamento.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-10
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como provar simultaneamente as condições do art. 3 §1 sem transformar uma evidência isolada em permissão?
+  reviewAlternatives:
+  - Composição cumulativa como Conjunto de condições a revisar
+  - Registrar verificações separadas e só avaliar permissão após validação jurídica da composição
+  impact: Uso do nome de conglomerado
+  fragmentRefs:
+  - art-3-par-1
+  - art-3-par-1-inc-I
+  - art-3-par-1-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r04
+  - bcb-rc-17-r05
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-11
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como interpretar a relação entre incisos I e II do art. 8 caput?
+  reviewAlternatives:
+  - Avaliar incidência conjunta das duas condições
+  - Avaliar incidência independente de cada condição, sem automatizar até revisão
+  impact: Escopo da vedação de contratos
+  fragmentRefs:
+  - art-8-caput
+  - art-8-inc-I
+  - art-8-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r17
+  - bcb-rc-17-r18
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-12
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como avaliar termos sugestivos na apresentação pública e aplicar cada exceção correta?
+  reviewAlternatives:
+  - Triagem contextual por atividade e tipo
+  - Revisão do conteúdo, pertencimento e hipótese específica
+  impact: Apresentação pública e exceções
+  fragmentRefs:
+  - art-5-caput
+  - art-5-par-1
+  - art-5-par-2
+  - art-5-par-3
+  legacyRuleIds:
+  - bcb-rc-17-r08
+  - bcb-rc-17-r09
+  - bcb-rc-17-r10
+  - bcb-rc-17-r11
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-13
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como comprovar os eventos e contagem dos prazos de plano, adequação e comunicação?
+  reviewAlternatives:
+  - Eventos separados com cálculo revisado
+  - Linha do tempo auditável e revisão de casos controversos
+  impact: Prazos e reporte
+  fragmentRefs:
+  - art-9-par-2-inc-II
+  - art-9-par-3
+  - art-9-par-5
+  - art-10-inc-I
+  - art-10-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  - bcb-rc-17-r26
+  - bcb-rc-17-r29
+  - bcb-rc-17-r30
+  - bcb-rc-17-r31
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null

@@ -1,0 +1,174 @@
+# fragment|classification|sujeito|acao|objeto|condicao (opcional)|dominio (opcional)
+art-1-caput|S|ato|delimitar|prestação de BaaS por instituições autorizadas
+art-2-caput|O|instituicao|observar|disposições da resolução|na prestação de BaaS
+art-3-caput|C|ato|introduzir|definições
+art-3-inc-I|D|conceito BaaS|definir|contratação prestadora–tomadora para disponibilizar serviços do art. 4 ao cliente
+art-3-inc-II|D|conceito prestadora|definir|instituição do art. 1 que firma contrato para serviços do art. 4
+art-3-inc-III|D|conceito tomadora|definir|pessoa jurídica legalmente estabelecida no Brasil, intermediária contratada
+art-3-inc-IV|D|conceito cliente|definir|pessoa natural ou jurídica com relações contratuais especificadas
+art-3-inc-IV-al-a|D|cliente|ter relacionamento|prestadora para serviços do art. 4
+art-3-inc-IV-al-b|D|cliente|ter relacionamento|tomadora para outros serviços
+art-3-par-unico|CE|ato|excluir|modelos que não se inserem em BaaS|rol não exaustivo
+art-3-par-unico-inc-I|E|ato|excluir do escopo|serviços de correspondentes|regulamentação específica
+art-3-par-unico-inc-II|E|ato|excluir do escopo|processamento, armazenamento e computação em nuvem|regulamentação específica
+art-3-par-unico-inc-III|E|ato|excluir do escopo|parcerias Open Finance|regulamentação específica
+art-3-par-unico-inc-IV|E|ato|excluir do escopo|subcredenciadores e prestadores de serviço de rede|regulação dos arranjos SPB
+art-4-caput|O|contrato BaaS|restringir|escopo a um ou mais serviços enumerados
+art-4-inc-I|S|contrato BaaS|delimitar|abertura, manutenção e encerramento de contas
+art-4-inc-I-al-a|S|contrato BaaS|delimitar|conta de depósitos à vista
+art-4-inc-I-al-b|S|contrato BaaS|delimitar|conta de depósitos de poupança
+art-4-inc-I-al-c|S|contrato BaaS|delimitar|conta de pagamento pré-paga
+art-4-inc-I-al-d|S|contrato BaaS|delimitar|conta de pagamento pós-paga
+art-4-inc-II|S|contrato BaaS|delimitar|pagamentos por meio das contas do inciso I
+art-4-inc-III|S|contrato BaaS|delimitar|credenciamento à aceitação de instrumentos de pagamento
+art-4-inc-IV|S|contrato BaaS|delimitar|oferta, contratação, administração e cobrança de crédito
+art-4-inc-V|S|contrato BaaS|delimitar|outros serviços incluídos pelo BCB|conforme art. 23 II
+art-4-par-1|CO|prestadora|restringir|condições de prestação dos serviços
+art-4-par-1-inc-I|O|prestadora|restringir|prestação às instituições do art. 1
+art-4-par-1-inc-I-al-a|O|prestadora|observar|autorização concedida pelo BCB
+art-4-par-1-inc-I-al-b|O|prestadora|observar|rol regulatório do segmento|se disciplina contemple rol exaustivo
+art-4-par-1-inc-I-al-c|O|prestadora|observar|legislação e regulamentação aplicáveis
+art-4-par-1-inc-II|O|prestadora e tomadora|utilizar|canal eletrônico integrado|procedimentos contratuais e regulação vigente
+art-4-par-2|O|conta|ter titularidade|cliente na prestadora|serviços de conta do inciso I
+art-4-par-3|O|prestadora|observar|compatibilidade com normas do arranjo e serviço de pagamento|serviços do inciso II
+art-4-par-4|O|transação de pagamento|restringir origem ou destino|contas do cliente na prestadora|serviços do inciso II
+art-4-par-5|O|cliente|ser devedor|operação de crédito contratada com a prestadora|serviços do inciso IV
+art-4-par-6|C|contrato fora do rol|introduzir|efeitos do contrato para serviços não previstos
+art-4-par-6-inc-I|E|contrato fora do rol|excluir da incidência|regramento desta resolução
+art-4-par-6-inc-II|S|contrato fora do rol|classificar como não BaaS|prestação fora do rol
+art-4-par-6-inc-III|F|instituicao|ofertar como BaaS|serviços não previstos
+art-5-caput|O|instituicao|assegurar|regras e critérios de BaaS nas políticas, estratégias e estruturas de risco
+art-5-par-1|O|prestadora e tomadora|aplicar|obrigações do caput a ambas|ambas autorizadas pelo BCB
+art-5-par-2|O|conselho de administração ou diretoria|aprovar|políticas, estratégias e estruturas|diretoria quando inexistir conselho
+art-6-caput|CF|instituicao|vedar formalização|contratos nas hipóteses dos incisos
+art-6-inc-I|F|instituicao|formalizar contrato|tomadora atuar em nome da prestadora como correspondente
+art-6-inc-II|F|instituicao|formalizar contrato|tomadora com contrato vigente de depósitos à vista e pagamentos em outra prestadora
+art-6-inc-III|F|instituicao|formalizar contrato|tomadora com contrato vigente de poupança e pagamentos em outra prestadora
+art-6-inc-IV|F|instituicao|formalizar contrato|tomadora com contrato vigente de contas pré-pagas e pagamentos em outra prestadora
+art-6-inc-V|F|instituicao|formalizar contrato|tomadora com contrato vigente de contas pós-pagas e pagamentos em outra prestadora
+art-6-inc-VI|F|instituicao|formalizar contrato|tomadora com termos característicos SFN/SPB ou similares|exceto tomadora autorizada e regulamentação específica|identidade
+art-6-par-unico|E|tomadora autorizada|afastar vedações|incisos II a V|mesmo conglomerado prudencial da prestadora
+art-7-caput|O|prestadora|implementar|procedimentos mínimos|antes da contratação e durante prestação
+art-7-inc-I|O|prestadora|adotar|governança e gestão de riscos compatíveis com exposições
+art-7-inc-II|O|prestadora|verificar|capacidade da tomadora nas dimensões enumeradas
+art-7-inc-II-al-a|O|prestadora|verificar capacidade|conformidade contratual com legislação e regulação
+art-7-inc-II-al-b|O|prestadora|verificar capacidade|acesso a informações sobre efetividade da transferência de dados
+art-7-inc-II-al-c|O|prestadora|verificar capacidade|confidencialidade, integridade, disponibilidade e recuperação de dados||seguranca
+art-7-inc-II-al-d|O|prestadora|verificar capacidade|aderência a certificações|quando exigidas pela prestadora; art. 23 III|seguranca
+art-7-inc-II-al-e|O|prestadora|verificar capacidade|acesso a relatórios independentes|caso existentes; art. 23 IV|auditoria
+art-7-inc-II-al-f|O|prestadora|verificar capacidade|informações e recursos de gestão para monitoramento||monitoramento
+art-7-inc-II-al-g|O|prestadora|verificar capacidade|qualidade dos controles de acesso e proteção de dados|legislação específica|privacidade
+art-7-inc-II-al-h|O|prestadora|verificar capacidade|capacidade financeira e técnica da tomadora
+art-7-par-1|O|prestadora|documentar e atualizar|procedimentos e informações da verificação|permanentemente
+art-7-par-2|O|recursos de gestão|conter|acesso da prestadora a dados de disponibilidade nos sistemas da tomadora||monitoramento
+art-7-par-3|O|prestadora|possuir|recursos e competências de gestão do contrato
+art-7-par-4|O|procedimentos da prestadora|ser compatíveis|natureza, porte, complexidade, criticidade, relevância, estrutura, risco e modelo da tomadora
+art-7-par-5|P|prestadora|verificar capacidade|certificação comprovada ou atestado de auditoria independente|a critério da prestadora
+art-8-caput|O|contrato BaaS|prever|cláusulas mínimas dos incisos
+art-8-inc-I|K|contrato BaaS|prever|objeto contratual
+art-8-inc-II|K|contrato BaaS|prever|papéis e responsabilidades
+art-8-inc-III|K|contrato BaaS|prever|forma de remuneração entre tomadora e prestadora||tarifas
+art-8-inc-IV|K|contrato BaaS|prever|medidas de segurança para recepção e armazenamento dos dados na tomadora||seguranca
+art-8-inc-V|K|contrato BaaS|prever|acesso da prestadora aos itens enumerados
+art-8-inc-V-al-a|K|contrato BaaS|prever acesso|informações da tomadora para verificação do inciso IV e art. 6
+art-8-inc-V-al-b|K|contrato BaaS|prever acesso|certificações e relatórios do art. 7 II d/e
+art-8-inc-V-al-c|K|contrato BaaS|prever acesso|informações e recursos de monitoramento do art. 7 II f||monitoramento
+art-8-inc-VI|K|contrato BaaS|prever obrigação|notificação prévia pela tomadora da contratação de terceiro para dados relevantes|relevância considerada pela prestadora
+art-8-inc-VII|K|contrato BaaS|prever permissão|acesso do BCB ao contrato, documentação, informações e códigos||reporte
+art-8-inc-VIII|K|contrato BaaS|prever possibilidade|medidas pela prestadora por determinação do BCB
+art-8-inc-IX|K|contrato BaaS|prever obrigação|informação permanente da tomadora sobre limitações
+art-8-inc-X|K|contrato BaaS|prever|procedimentos de tratamento de demandas do cliente||atendimento
+art-8-inc-XI|K|contrato BaaS|prever vedação|cobrança em nome próprio pela tomadora de remuneração por serviços da prestadora||tarifas
+art-8-inc-XII|K|contrato BaaS|prever declaração|ciência da tomadora sobre penalidades por operações privativas ou vedadas
+art-8-inc-XIII|K|contrato BaaS|prever|causas e consequências de encerramento antecipado
+art-8-inc-XIV|K|contrato BaaS|prever vedação|pagamentos, recebimentos e depósitos em conta própria da tomadora ligados a serviços da prestadora
+art-8-inc-XV|K|contrato BaaS|prever vedação|subcontratação pela tomadora dos serviços do art. 4
+art-8-par-1|F|partes contratantes|incluir no objeto contratual|atendimento em nome da prestadora como correspondente
+art-8-par-2|CO|contrato BaaS|compreender|papéis e responsabilidades do inciso II
+art-8-par-2-inc-I|K|contrato BaaS|prever deveres|partes informarem ao cliente que tomadora não atua em nome da prestadora
+art-8-par-2-inc-II|K|contrato BaaS|prever obrigação|tomadora informar que não é instituição autorizada|conforme o caso
+art-8-par-2-inc-III|K|contrato BaaS|prever responsabilidades|esclarecimentos ao cliente sobre serviços, portabilidade e cessão
+art-8-par-2-inc-III-al-a|K|contrato BaaS|prever esclarecimentos|serviços prestados inclusive encerramento|art. 8 §6
+art-8-par-2-inc-III-al-b|K|contrato BaaS|prever esclarecimentos|procedimentos para portabilidade de crédito|conforme interesse do cliente|credito
+art-8-par-2-inc-III-al-c|K|contrato BaaS|prever esclarecimentos|cessão, exercício de direitos, identificação e contato do cessionário e eventual relação com prestadora|quando houver cessão de crédito|credito
+art-8-par-2-inc-IV|K|contrato BaaS|prever compartilhamento|dados necessários à responsabilidade das partes no Cap. V
+art-8-par-2-inc-V|CO|contrato BaaS|prever obrigações|deveres da tomadora
+art-8-par-2-inc-V-al-a|K|contrato BaaS|prever obrigação|tomadora prover informações para KYC, risco, fraude e PLD-FT||pld-ft
+art-8-par-2-inc-V-al-b|K|contrato BaaS|prever obrigação|tomadora divulgar tarifas claras e precisas ao cliente||tarifas
+art-8-par-3|F|relação BaaS|servir de barreira|portabilidade de crédito|interesse do cliente|credito
+art-8-par-4|CO|prestadora|definir|parâmetros de relevância para notificação do inciso VI
+art-8-par-4-inc-I|O|prestadora|contemplar|parâmetros nos critérios de contratação art. 5
+art-8-par-4-inc-II|O|prestadora|considerar|classificação de relevância de serviços de nuvem/processamento|quando existente
+art-8-par-5|O|tomadora|abranger comunicação|incidentes de segurança e medidas de prevenção, mitigação e solução|obrigação do inciso IX|seguranca
+art-8-par-6|CO|contrato BaaS|prever|regime de resolução e encerramento
+art-8-par-6-inc-I|C|contrato BaaS|delimitar|hipótese de decretação de regime de resolução pelo BCB
+art-8-par-6-inc-I-al-a|K|contrato BaaS|prever obrigação|pleno acesso do responsável pelo regime ao acervo/códigos em posse da tomadora|regime de resolução
+art-8-par-6-inc-I-al-b|K|contrato BaaS|prever obrigação|notificação de intenção de interrupção ao responsável, mínimo 30 dias antes|regime de resolução
+art-8-par-6-inc-I-al-b-item-1|K|contrato BaaS|prever obrigação|tomadora aceitar pedido de extensão por 30 dias|pedido do responsável pelo regime
+art-8-par-6-inc-I-al-b-item-2|K|contrato BaaS|prever aplicação|notificação prévia mesmo por inadimplemento de remuneração
+art-8-par-6-inc-II|C|contrato BaaS|delimitar|hipótese de encerramento da relação contratual
+art-8-par-6-inc-II-al-a|K|contrato BaaS|prever|continuidade ou não dos serviços ao cliente|encerramento
+art-8-par-6-inc-II-al-b|K|contrato BaaS|prever obrigação|transparência pela tomadora das consequências ao cliente|encerramento
+art-8-par-6-inc-II-al-c|K|contrato BaaS|prever opção|cliente encerrar relacionamento com prestadora ou tomadora|encerramento; no que couber
+art-9-caput|R|prestadora|garantir|confiabilidade, integridade, disponibilidade, segurança, sigilo e conformidade regulatória||seguranca
+art-9-par-unico|R|tomadora autorizada|assumir responsabilidade|aplicação do caput no que couber, inclusive ambientes próprios|tomadora autorizada|seguranca
+art-10-caput|R|prestadora|responder por|políticas, procedimentos e controles enumerados
+art-10-inc-I|R|prestadora|responder por|identificação, qualificação e perfil de risco de clientes||kyc
+art-10-inc-II|R|prestadora|responder por|prevenção de fraudes||fraude
+art-10-inc-III|R|prestadora|responder por|prevenção à lavagem de dinheiro e financiamento do terrorismo||pld-ft
+art-10-par-1|P|prestadora|valer-se da tomadora|tarefas acessórias|sem prejuízo de responsabilidades
+art-10-par-2|O|prestadora|prover|procedimentos, mecanismos e ferramentas para tarefas acessórias
+art-10-par-3|O|prestadora|observar|sigilo bancário e vedação de acesso/fornecimento de informações SCR|tarefas acessórias de crédito|seguranca
+art-11-caput|O|prestadora|adotar|mecanismos de cooperação da tomadora para aderência ao art. 10
+art-12-caput|R|prestadora|cumprir|regulamentação de crédito, controles internos e riscos|serviços do art. 4 IV|credito
+art-13-caput|O|instituicao autorizada|designar|diretor responsável|prestadora ou tomadora BaaS
+art-13-par-unico|P|diretor responsável|desempenhar|outras funções na instituição|sem conflito de interesses
+art-14-caput|CO|prestadora|assegurar|relacionamento com cliente nos itens enumerados
+art-14-inc-I|O|prestadora|assegurar identificação|informações acessíveis e visíveis nas superfícies do cliente||identidade
+art-14-inc-II|O|prestadora|assegurar|qualidade e tempestividade dos dados da tomadora à prestadora e clientes|serviços art. 4|qualidade
+art-14-inc-III|O|prestadora|assegurar|aderência à política institucional de relacionamento
+art-14-par-unico|CE|ato|não restringir|atividades do parágrafo
+art-14-par-unico-inc-I|E|tomadora|apresentar informações|informações quando atuar com mais de uma prestadora|art. 14 I não restringe
+art-14-par-unico-inc-II|E|tomadora|identificar-se|identificação acessível e visível|art. 14 I não restringe
+art-15-caput|O|prestadora|aplicar|tarifas permitidas na regulação às instituições autorizadas|serviços art. 4 em BaaS|tarifas
+art-15-par-unico|O|prestadora|assegurar informações|tarifas de forma clara e precisa à tomadora|art. 8 §2 V b|tarifas
+art-16-caput|R|prestadora|atender|demandas de seus clientes|serviços art. 4
+art-16-par-unico|P|prestadora|valer-se da tomadora|atendimento de demandas|sem eximir responsabilidade
+art-17-caput|O|instituicao autorizada|instituir|mecanismos de acompanhamento e controle|como prestadora ou tomadora
+art-17-inc-I|O|instituicao autorizada|definir|processos, testes e trilhas de auditoria||auditoria
+art-17-inc-II|O|instituicao autorizada|definir|métricas e indicadores adequados||monitoramento
+art-17-inc-III|O|instituicao autorizada|identificar e corrigir|eventuais deficiências||qualidade
+art-17-par-unico|O|auditoria interna|testar|mecanismos de acompanhamento e controle|frequência mínima anual|auditoria
+art-18-caput|O|prestadora|instituir|controle de qualidade da atuação da tomadora
+art-18-inc-I|O|prestadora|considerar|indicadores de qualidade de atendimento, demandas e reclamações
+art-18-inc-II|O|prestadora|considerar|parâmetros de níveis de serviço dos sistemas da tomadora||monitoramento
+art-18-par-1|O|prestadora|formalizar e prever|mecanismos contratuais e medidas por irregularidades, inclusive suspensão e encerramento em casos graves
+art-18-par-2|O|prestadora|contemplar|indicadores e medidas nos critérios de contratação do art. 5
+art-19-caput|CF|ato|vedar|papéis institucionais enumerados
+art-19-inc-I|F|cooperativa de crédito e sociedade arrendamento mercantil|atuar|como prestadora de BaaS
+art-19-inc-II|F|confederação de serviço de cooperativas centrais e administradora de consórcio|atuar|como prestadora ou tomadora
+art-20-caput|O|prestadora|manter atualizadas|informações sobre tomadoras com contratos vigentes||reporte
+art-20-inc-I|O|prestadora|atualizar informações|perante BCB|forma definida na regulamentação vigente|reporte
+art-20-inc-II|O|prestadora|atualizar informações|sítio próprio, identificação e serviços, visível e legível||reporte
+art-21-caput|O|instituicao|manter à disposição|dados e documentos para BCB||retencao
+art-21-inc-I|CO|instituicao|reter|classes de documentos especificadas|mínimo 5 anos|retencao
+art-21-inc-I-al-a|O|instituicao|reter|documentação dos procedimentos art. 7 §1|mínimo 5 anos da extinção do contrato|retencao
+art-21-inc-I-al-b|O|instituicao|reter|contratos art. 8|mínimo 5 anos da extinção do contrato|retencao
+art-21-inc-II|O|instituicao|reter|dados, registros e informações mecanismos Cap. VII|mínimo 10 anos de cada aplicação|retencao
+art-22-caput|T|instituicao|adequar-se|regulamentação|contrato vigente na entrada em vigor; até 31/12/2026
+art-23-caput|A|BCB|adotar medidas|execução e disciplinamento de aspectos enumerados
+art-23-inc-I|A|BCB|detalhar|escopo serviços art. 4
+art-23-inc-II|A|BCB|acrescentar|serviços de sua competência ao escopo BaaS
+art-23-inc-III|A|BCB|disciplinar|exigência de certificações e requisitos técnicos das tomadoras
+art-23-inc-IV|A|BCB|disciplinar|escopo do relatório especializado art. 7 II e
+art-23-inc-V|A|BCB|adequar|mecanismos do Cap. VII
+art-23-inc-VI|A|BCB|disciplinar|forma de disponibilização das informações art. 20
+art-23-inc-VII|A|BCB|disciplinar|requisitos técnicos e procedimentos operacionais das prestadoras
+art-23-par-unico|CO|BCB|observar|diretrizes gerais|regulamentação caput I
+art-23-par-unico-inc-I|O|BCB|detalhar|serviços necessários e adequados à compatibilidade BaaS|regulamentação caput I
+art-23-par-unico-inc-II|O|BCB|considerar|eficiência dos requisitos de integração|detalhamento caput I
+art-24-caput|CA|BCB|exercer|competências enumeradas|decisão fundamentada
+art-24-inc-I|A|BCB|vetar ou restringir|contratação e fixar prazo de adequação|inobservância da norma e referência textual à limitação da atuação do BCB; composição a revisar
+art-24-inc-II|A|BCB|determinar suspensão ou encerramento|contrato BaaS|casos que afetem segurança e higidez SFN/SPB
+art-24-par-unico|O|BCB|preceder decisão de manifestação|prestadora parte no contrato|decisão do art. 24
+art-25-caput|V|ato|entrar em vigor|data da publicação

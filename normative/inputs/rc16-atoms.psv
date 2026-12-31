@@ -1,0 +1,25 @@
+# fragment|sufixo|modalidade|sujeito|acao|objeto|condicao|relacao com candidato principal
+art-8-inc-XI|embedded|prohibition|tomadora|cobrar em nome próprio|tarifa, comissão ou remuneração por serviço ofertado pela prestadora|quando se referir aos serviços da prestadora|contract-content
+art-8-inc-XIV|payment|prohibition|tomadora|realizar pagamentos em conta própria|valores de serviços da prestadora|nos serviços BaaS|contract-content
+art-8-inc-XIV|receipt|prohibition|tomadora|receber em conta própria|valores de serviços da prestadora|nos serviços BaaS|contract-content
+art-8-inc-XIV|deposit|prohibition|tomadora|depositar em conta própria|valores de serviços da prestadora|nos serviços BaaS|contract-content
+art-8-inc-XV|embedded|prohibition|tomadora|subcontratar|serviços do art. 4||contract-content
+art-8-inc-VI|embedded|obligation|tomadora|notificar previamente à prestadora|contratação de terceiro para processar ou armazenar dados relevantes|relevância considerada pela prestadora|contract-content
+art-8-inc-IX|embedded|obligation|tomadora|manter prestadora informada|limitações que afetem serviço ou cumprimento normativo|permanentemente|contract-content
+art-7-inc-II-al-c|confidentiality|obligation|prestadora|verificar capacidade|confidencialidade de dados||decomposition
+art-7-inc-II-al-c|integrity|obligation|prestadora|verificar capacidade|integridade de dados||decomposition
+art-7-inc-II-al-c|availability|obligation|prestadora|verificar capacidade|disponibilidade de dados||decomposition
+art-7-inc-II-al-c|recovery|obligation|prestadora|verificar capacidade|recuperação de dados||decomposition
+art-9-caput|reliability|obligation|prestadora|garantir|confiabilidade de serviços||decomposition
+art-9-caput|integrity|obligation|prestadora|garantir|integridade de serviços||decomposition
+art-9-caput|availability|obligation|prestadora|garantir|disponibilidade de serviços||decomposition
+art-9-caput|security|obligation|prestadora|garantir|segurança de serviços||decomposition
+art-9-caput|confidentiality|obligation|prestadora|garantir|sigilo de serviços||decomposition
+art-9-caput|regulation|obligation|prestadora|cumprir|legislação e regulamentação aplicáveis||decomposition
+art-10-par-3|secrecy|obligation|prestadora|observar|sigilo bancário LC 105|tarefas acessórias de crédito|decomposition
+art-10-par-3|scr-access|prohibition|prestadora|disponibilizar acesso|SCR à tomadora|tarefas acessórias de crédito|decomposition
+art-10-par-3|scr-data|prohibition|prestadora|fornecer informação|informações do SCR à tomadora|tarefas acessórias de crédito|decomposition
+art-17-inc-III|detect|obligation|instituicao autorizada|identificar|deficiências||decomposition
+art-17-inc-III|correct|obligation|instituicao autorizada|corrigir|deficiências||decomposition
+art-18-par-1|formalize|obligation|prestadora|formalizar contratualmente|mecanismos de controle de qualidade||decomposition
+art-18-par-1|measures|obligation|prestadora|prever medidas|irregularidades ou inobservância dos padrões dos indicadores|incluindo possibilidade de suspensão e encerramento em casos graves|decomposition

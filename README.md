@@ -93,6 +93,14 @@ não dispensa revisão regulatória das regras. Por preservar revisões fixadas,
 os consumidores (PRD as Code) devem atualizar suas referências e hashes em
 PR separado após o merge, não apontar antecipadamente para este incremento.
 
+### Catálogo de classificação normativa (REG-03)
+
+O [catálogo versionado de classificação](normative/README.md) contém 220
+cláusulas, 200 candidatos de regras/escopos deônticos e 29 ambiguidades
+pendentes, separados por resolução e domínio. A camada é rascunho,
+não formalização integral SBVR. A API de consulta está em
+`/api/taxonomia/normativa` e `/api/taxonomia/normativa/:id/:fragmento`.
+
 ### Estrutura de uma regra SBVR (YAML)
 
 ```yaml

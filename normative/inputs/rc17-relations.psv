@@ -1,0 +1,24 @@
+art-3-par-1|permission-with-condition|art-3-par-1-inc-I,art-3-par-1-inc-II|Desde que; conectivo e literal; composição cumulativa candidata pendente de revisão A-10
+art-3-par-1-inc-I|depends-on|art-2-caput|Observado art. 2
+art-3-par-1|exception-to|art-3-caput|Hipótese de utilização de nome do conglomerado com condições
+art-3-par-2|exception-to|art-3-caput|Hipótese de sistema cooperativo
+art-5-par-1|exception-to|art-5-caput|Instituição integrante de conglomerado
+art-5-par-2|exception-to|art-5-caput|Conglomerado prudencial
+art-5-par-3|exception-to|art-5-caput|Sistema cooperativo
+art-7-par-unico|extends-scope|art-7-caput|Correspondentes e parcerias
+art-8-caput|composition-review|art-8-inc-I,art-8-inc-II|Conectivo e literal; incidência conjunta ou independente pendente A-11
+art-8-par-1|transition-for|art-8-caput|Contratos e parcerias anteriores à vigência
+art-8-par-2-inc-I|exception-to|art-8-caput|Microcrédito nas hipóteses legais indicadas
+art-8-par-2-inc-II|exception-to|art-8-caput|Serviços acessórios ou operacionais
+art-9-par-2|elaborates|art-9-par-1|Conteúdo e apresentação do plano
+art-9-par-3|constrains|art-9-par-2-inc-I|Duração máxima do plano, não prazo de apresentação
+art-9-par-4-inc-I|exception-to|art-9-par-1|Somente mudança de nome
+art-9-par-4-inc-II|exception-to|art-9-par-1|Adequação de contratos e parcerias
+art-9-par-4-inc-II|depends-on|art-8-par-1|Observar prazo de adequação de contrato
+art-9-par-5|depends-on|art-9-par-4-inc-I|Comunicar condição de aderência ou alteração exclusiva
+art-10-caput|elaborates|art-9-par-4-inc-I|Alteração exclusivamente do nome empresarial
+art-10-inc-II|condition-of|art-10-inc-I|Comunicação após efetivação, não a comunicação inicial de art. 9 §5
+art-11-caput|extends-scope|art-1-caput,art-2-caput,art-3-caput,art-4-caput,art-5-caput,art-6-caput,art-7-caput,art-8-caput|Capítulos I-IV, incluindo todos os seus dispositivos, para pedidos já protocolizados
+art-9-par-2|depends-on|art-9-par-1|Conteúdo e prazo vinculados à obrigação de elaborar plano; revisar aplicabilidade do §4
+art-9-par-2-inc-I|depends-on|art-9-par-1|Plano exigível no âmbito do §1; revisão de exceções do §4
+art-9-par-2-inc-II|depends-on|art-9-par-1|Apresentação do plano exigível no âmbito do §1; revisão de exceções do §4

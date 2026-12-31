@@ -1,0 +1,678 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LexFlow normative catalog v1 (draft)",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "status",
+    "reviewStatus",
+    "semanticClaim",
+    "source",
+    "chapterInventory",
+    "domains",
+    "legacyRuleCount",
+    "fragmentCount",
+    "candidateRuleCount",
+    "ambiguityCount",
+    "clauses",
+    "ruleCandidates",
+    "relations",
+    "ambiguities"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "lexflow-normative-catalog/v1"
+    },
+    "status": {
+      "const": "draft"
+    },
+    "reviewStatus": {
+      "const": "pending"
+    },
+    "semanticClaim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "navigatorCommit",
+        "navigatorManifestPath",
+        "navigatorManifestSha256",
+        "act",
+        "source",
+        "revision",
+        "dates",
+        "legacyCrosswalk"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "navigatorCommit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$",
+          "minLength": 1
+        },
+        "navigatorManifestPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "navigatorManifestSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "minLength": 1
+        },
+        "act": {
+          "type": "object"
+        },
+        "source": {
+          "type": "object"
+        },
+        "revision": {
+          "type": "object"
+        },
+        "dates": {
+          "type": "object"
+        },
+        "legacyCrosswalk": {
+          "type": "object"
+        }
+      }
+    },
+    "chapterInventory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[IVXLCDM]+$",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "legacyRuleCount": {
+      "enum": [
+        81,
+        36
+      ]
+    },
+    "fragmentCount": {
+      "enum": [
+        173,
+        47
+      ]
+    },
+    "candidateRuleCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "ambiguityCount": {
+      "type": "integer",
+      "minimum": 9
+    },
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "chapter",
+          "domain",
+          "chapterDomain",
+          "classification",
+          "modality",
+          "modalScope",
+          "sourceText",
+          "sourceTextSha256",
+          "sourceRawBlockSha256",
+          "sourceLocator",
+          "parent",
+          "children",
+          "ancestorScopeRefs",
+          "surfaceConnectiveAfter",
+          "subject",
+          "action",
+          "object",
+          "conditionText",
+          "legacyMapping",
+          "legacyRuleIds",
+          "sourceModalities",
+          "ambiguityRefs",
+          "reviewStatus",
+          "candidateRuleIds"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+            "minLength": 1
+          },
+          "chapter": {
+            "type": "object",
+            "required": [
+              "id",
+              "title"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[IVXLCDM]+$",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "domain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "chapterDomain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "classification": {
+            "enum": [
+              "scope",
+              "definition",
+              "legal-effect",
+              "context",
+              "condition",
+              "exception",
+              "obligation",
+              "permission",
+              "prohibition",
+              "regulatory-competence",
+              "transition",
+              "responsibility",
+              "contract-content"
+            ]
+          },
+          "modality": {
+            "anyOf": [
+              {
+                "enum": [
+                  "obligation",
+                  "prohibition",
+                  "permission"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "modalScope": {
+            "anyOf": [
+              {
+                "enum": [
+                  "obligation",
+                  "prohibition",
+                  "permission"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sourceText": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceTextSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "minLength": 1
+          },
+          "sourceRawBlockSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "minLength": 1
+          },
+          "sourceLocator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "parent": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "children": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+              "minLength": 1
+            }
+          },
+          "ancestorScopeRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+              "minLength": 1
+            }
+          },
+          "surfaceConnectiveAfter": {
+            "anyOf": [
+              {
+                "enum": [
+                  "e",
+                  "ou"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "object": {
+            "type": "string",
+            "minLength": 1
+          },
+          "conditionText": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "legacyMapping": {
+            "enum": [
+              "lexflow-rule",
+              "lexflow-grouped",
+              "context-for-fragments",
+              "term"
+            ]
+          },
+          "legacyRuleIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^bcb-rc-(16|17)-r[0-9]{2}$",
+              "minLength": 1
+            }
+          },
+          "sourceModalities": {
+            "type": "object",
+            "additionalProperties": {
+              "enum": [
+                "obrigado",
+                "proibido",
+                "permitido"
+              ]
+            }
+          },
+          "ambiguityRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^RC(16|17)-A-[0-9]{2}$",
+              "minLength": 1
+            }
+          },
+          "reviewStatus": {
+            "const": "pending"
+          },
+          "candidateRuleIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^RC(16|17)-art-[A-Za-z0-9-]+$",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "ruleCandidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "sourceFragment",
+          "sourceContextRefs",
+          "legacyRuleIds",
+          "modality",
+          "subject",
+          "action",
+          "object",
+          "conditionText",
+          "conditionRefs",
+          "exceptionRefs",
+          "granularity",
+          "scope",
+          "ambiguityRefs",
+          "reviewStatus",
+          "formalization"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^RC(16|17)-art-[A-Za-z0-9-]+$",
+            "minLength": 1
+          },
+          "sourceFragment": {
+            "type": "string",
+            "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+            "minLength": 1
+          },
+          "sourceContextRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+              "minLength": 1
+            }
+          },
+          "legacyRuleIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^bcb-rc-(16|17)-r[0-9]{2}$",
+              "minLength": 1
+            }
+          },
+          "modality": {
+            "enum": [
+              "obligation",
+              "prohibition",
+              "permission"
+            ]
+          },
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "object": {
+            "type": "string",
+            "minLength": 1
+          },
+          "conditionText": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "conditionRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+              "minLength": 1
+            }
+          },
+          "exceptionRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+              "minLength": 1
+            }
+          },
+          "granularity": {
+            "enum": [
+              "group-scope",
+              "compound-candidate",
+              "leaf-candidate"
+            ]
+          },
+          "scope": {
+            "enum": [
+              "contract-inclusion",
+              "governing-context",
+              "normative-candidate",
+              "embedded-contract-term",
+              "decomposition-candidate"
+            ]
+          },
+          "ambiguityRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^RC(16|17)-A-[0-9]{2}$",
+              "minLength": 1
+            }
+          },
+          "reviewStatus": {
+            "const": "pending"
+          },
+          "formalization": {
+            "const": "not-formalized"
+          },
+          "parentCandidate": {
+            "type": "string",
+            "pattern": "^RC(16|17)-art-[A-Za-z0-9-]+$",
+            "minLength": 1
+          },
+          "relationshipToParent": {
+            "enum": [
+              "decomposition",
+              "contract-content"
+            ]
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "relation",
+          "to",
+          "interpretation",
+          "reviewStatus"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "from": {
+            "type": "string",
+            "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+            "minLength": 1
+          },
+          "relation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "to": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "interpretation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewStatus": {
+            "const": "pending"
+          }
+        }
+      }
+    },
+    "ambiguities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "legacyId",
+          "origin",
+          "question",
+          "reviewAlternatives",
+          "impact",
+          "fragmentRefs",
+          "legacyRuleIds",
+          "sourceOccurrences",
+          "reviewRole",
+          "assignedReviewer",
+          "reviewStatus",
+          "blockingReview",
+          "resolution"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^RC(16|17)-A-[0-9]{2}$",
+            "minLength": 1
+          },
+          "legacyId": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^A-[0-9]{2}$",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "origin": {
+            "enum": [
+              "lexflow-existing",
+              "reg03-review-candidate"
+            ]
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewAlternatives": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "impact": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fragmentRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^art-[0-9]+-(?:caput|par-|inc-|al-|item-)[A-Za-z0-9-]*$",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "legacyRuleIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^bcb-rc-(16|17)-r[0-9]{2}$",
+              "minLength": 1
+            }
+          },
+          "sourceOccurrences": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "legacyRuleId",
+                "title",
+                "description"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "legacyRuleId": {
+                  "type": "string",
+                  "pattern": "^bcb-rc-(16|17)-r[0-9]{2}$",
+                  "minLength": 1
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "reviewRole": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assignedReviewer": {
+            "type": "null"
+          },
+          "reviewStatus": {
+            "const": "pending"
+          },
+          "blockingReview": {
+            "const": true
+          },
+          "resolution": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  }
+}

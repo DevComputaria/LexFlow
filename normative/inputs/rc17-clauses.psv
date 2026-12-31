@@ -1,0 +1,48 @@
+# fragment|classification|sujeito|acao|objeto|condicao (opcional)|dominio (opcional)
+art-1-caput|S|ato|delimitar|nomenclatura e apresentação pública de instituições autorizadas
+art-1-par-unico|C|ato|introduzir|definições
+art-1-par-unico-inc-I|D|conceito nomenclatura|definir|nome empresarial, fantasia, marca e domínio
+art-1-par-unico-inc-II|D|conceito termo|definir|palavra, fragmento, expressão ou frase em português ou idioma estrangeiro
+art-1-par-unico-inc-III|D|conceito apresentação pública|definir|conteúdo dos canais de comunicação e atendimento
+art-2-caput|O|instituicao autorizada|utilizar|termos no nome empresarial com referência clara ao objeto da autorização
+art-3-caput|F|instituicao autorizada|utilizar|termo na nomenclatura que sugira atividade ou tipo não autorizado|literalmente ou por semelhança morfológica/fonética
+art-3-par-1|CP|instituicao integrante de conglomerado|utilizar|nome do conglomerado na nomenclatura|desde que satisfeitas as condições dos incisos
+art-3-par-1-inc-I|N|instituicao integrante de conglomerado|deixar claro|tipo de instituição com que cliente se relaciona|observado art. 2
+art-3-par-1-inc-II|N|nome do conglomerado|não conter|termo característico de tipo sujeito a autorização que não integre conglomerado
+art-3-par-2|P|cooperativa de crédito e demais integrantes do sistema|utilizar|termo identificador do sistema cooperativo na nomenclatura
+art-4-caput|O|instituicao autorizada|utilizar|termos que esclareçam tipo autorizado na apresentação pública
+art-5-caput|F|instituicao autorizada|utilizar|termos sugestivos de atividade/tipo sem autorização específica na apresentação pública
+art-5-par-1|P|instituicao integrante de conglomerado|utilizar|termo de atividade, tipo ou nomenclatura de instituição autorizada integrante
+art-5-par-2|P|conglomerado prudencial|utilizar|termo ou nomenclatura de instituição autorizada integrante
+art-5-par-3|P|cooperativa de crédito e demais integrantes do sistema|utilizar|termo identificador do sistema cooperativo
+art-6-caput|O|instituicao autorizada|utilizar|domínio próprio em e-mails e hiperlinks|apresentação e comunicação eletrônica|dominio
+art-7-caput|CO|instituicao autorizada|fazer constar|informações claras na apresentação pública
+art-7-inc-I|O|instituicao autorizada|informar|atividades específicas autorizadas
+art-7-inc-II|O|instituicao autorizada|informar|serviços financeiros, ativos virtuais, consórcio e pagamento autorizados
+art-7-inc-III|O|instituicao autorizada|informar|conglomerado ou sistema cooperativo|quando aplicável
+art-7-par-unico|S|instituicao autorizada|estender escopo|obrigações do caput aos canais de correspondentes e parcerias
+art-8-caput|CF|instituicao autorizada|vedar contratação/parceria|entidades não sujeitas à autorização nas hipóteses enumeradas|atividades ligadas à oferta financeira e de pagamento
+art-8-inc-I|N|entidade não sujeita à autorização|utilizar|nomenclatura de tipo sujeito à autorização|condição da vedação de contratar no caput
+art-8-inc-II|N|entidade não sujeita à autorização|utilizar|termos sem condição de contratada/parceira clara|condição da vedação de contratar no caput
+art-8-par-1|T|instituicao autorizada|adequar|contratos e parcerias anteriores à vigência|um ano da entrada em vigor
+art-8-par-2|CE|ato|excluir da incidência|hipóteses dos incisos
+art-8-par-2-inc-I|E|contrato ou parceria|afastar vedação do caput|entidades promotoras de microcrédito|legislação PNMPO e economia solidária
+art-8-par-2-inc-II|E|contrato|afastar vedação do caput|serviços acessórios ou operacionais|viabilizam oferta; exemplos não exaustivos
+art-9-caput|O|instituicao autorizada|avaliar|aderência à resolução
+art-9-par-1|O|instituicao autorizada|elaborar|plano de adequação|em desacordo com a resolução
+art-9-par-2|CO|plano de adequação|compreender|conteúdo e prazo dos incisos
+art-9-par-2-inc-I|O|plano de adequação|compreender|procedimentos, etapas e prazo|baseado na complexidade da adequação
+art-9-par-2-inc-II|T|instituicao autorizada|elaborar e apresentar|plano ao BCB|120 dias da entrada em vigor|reporte
+art-9-par-3|O|prazo do plano|limitar|duração máxima de um ano|prazo do inciso I §2
+art-9-par-4|CE|ato|excluir da incidência|obrigação de elaborar plano do §1
+art-9-par-4-inc-I|E|instituicao autorizada|afastar exigência de plano|alteração exclusivamente do nome empresarial
+art-9-par-4-inc-II|E|instituicao autorizada|afastar exigência de plano|adequação contratos de correspondentes ou parcerias|observar art. 8 §1
+art-9-par-5|T|instituicao autorizada|comunicar ao BCB|condição de aderência ou mudança exclusiva de nome|90 dias da entrada em vigor; forma específica|reporte
+art-10-caput|CO|instituicao autorizada|adequar|nome empresarial|única alteração necessária
+art-10-inc-I|T|instituicao autorizada|efetuar|alteração do nome empresarial|um ano da entrada em vigor
+art-10-inc-II|T|instituicao autorizada|comunicar ao BCB|alteração do nome empresarial|90 dias após efetivação|reporte
+art-10-par-unico|P|instituicao autorizada|alterar|estatuto ou contrato social|exclusivamente mudança de nome para adequação
+art-11-caput|S|ato|estender aplicabilidade|capítulos I-IV aos pedidos de autorização já protocolizados
+art-12-caput|A|BCB|baixar normas e adotar medidas|execução da resolução
+art-13-caput|V|ato|revogar|art. 8 da Resolução CMN 4.935/2021
+art-14-caput|V|ato|entrar em vigor|data da publicação
