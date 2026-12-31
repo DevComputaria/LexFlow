@@ -129,3 +129,19 @@ Referência: [LexFlow #5](https://github.com/DevComputaria/LexFlow/issues/5).
   quatro conclusões condicionais, duas inconclusivas. Gate estrito
   bloqueado e zero evidência operacional. Testes de recibo/linhagem,
   mutações, RDF parse, UI e build; documentação do versionamento.
+
+## Não publicado — REG-11 (31/12/2026)
+
+- Revisão aditiva dos 28 candidatos sem fórmula REG-04: 25 novas
+  fórmulas parciais (RC16 24, RC17 1); 197/200 candidatas tipadas,
+  38 estruturadas draft e 159 parciais. Três caputs RC16 preservados
+  como review-required com limitações específicas. Auditoria individual
+  e locks versionados; nenhuma promoção jurídica.
+- Piloto RC17 art. 8º preserva A-11 e avaliação humana da composição
+  dos incisos, com exceções §2 documentadas. Não infere ausência de
+  autorização, decisão do BCB ou autorização de operação.
+- Catálogos REG-04, 172 fórmulas existentes, textos, 29 questões, 117
+  IDs e temporal intactos; API opt-in `version=reg11`, versão antiga
+  continua default. Testes de mutação e fidelidade, schema e smoke
+  de projeção PRD; 38 Python, 86 execuções MCP (43 fonte + compilado),
+  34 Preview UI aprovados localmente. Gate strict permanece bloqueado.

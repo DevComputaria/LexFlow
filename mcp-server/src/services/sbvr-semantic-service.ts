@@ -12,27 +12,29 @@ type Id = keyof typeof files;
 type Formulation = {candidateId:string; reviewStatus:string; promotion:string; ambiguityRefs:string[];};
 type Model={schemaVersion:string;status:string;reviewStatus:string;counts:{candidates:number};formulations:Formulation[];
   vocabulary:unknown;source:unknown;ambiguities:{id:string}[]};
-const cache=new Map<Id,Model>();
+export type SemanticVersion = "reg04" | "reg11";
+const cache=new Map<string,Model>();
 
-export function getSemanticModel(id:string):Model|undefined {
+export function getSemanticModel(id:string, version:SemanticVersion="reg04"):Model|undefined {
   if(!Object.hasOwn(files,id))return undefined;
   const key=id as Id;
-  const existing=cache.get(key);if(existing)return existing;
-  const path=roots.map(root=>resolve(root,files[key])).find(existsSync);
+  const cacheKey=version+":"+key;
+  const existing=cache.get(cacheKey);if(existing)return existing;
+  const path=roots.map(root=>resolve(root,version==="reg11"?"reg11":"",files[key])).find(existsSync);
   if(!path)throw new Error("semantic model unavailable");
   const c=load(readFileSync(path,"utf8")) as Model;
   if(c?.schemaVersion!=="lexflow-sbvr-draft/v1"||c.status!=="draft"||c.reviewStatus!=="pending"||
      !Array.isArray(c.formulations)||c.formulations.length!==c.counts?.candidates||
      c.formulations.some(f=>f.reviewStatus!=="pending"||f.promotion!=="blocked")||
      !Array.isArray(c.ambiguities))throw new Error("invalid semantic model");
-  cache.set(key,c);return c;
+  cache.set(cacheKey,c);return c;
 }
-export function listSemanticModels(){
-  return Object.keys(files).map(id=>{const c=getSemanticModel(id)!;return {id,schemaVersion:c.schemaVersion,status:c.status,counts:c.counts}});
+export function listSemanticModels(version:SemanticVersion="reg04"){
+  return Object.keys(files).map(id=>{const c=getSemanticModel(id,version)!;return {id,schemaVersion:c.schemaVersion,status:c.status,counts:c.counts,...(version==="reg11"?{catalogVersion:version}:{})}});
 }
-export function getSemanticCandidate(id:string,candidateId:string){
-  const c=getSemanticModel(id);const f=c?.formulations.find(x=>x.candidateId===candidateId);
+export function getSemanticCandidate(id:string,candidateId:string,version:SemanticVersion="reg04"){
+  const c=getSemanticModel(id,version);const f=c?.formulations.find(x=>x.candidateId===candidateId);
   if(!c||!f)return undefined;
   return {schemaVersion:c.schemaVersion,status:c.status,reviewStatus:c.reviewStatus,source:c.source,
-          formulation:f,ambiguities:c.ambiguities.filter(a=>f.ambiguityRefs.includes(a.id))};
+          formulation:f,ambiguities:c.ambiguities.filter(a=>f.ambiguityRefs.includes(a.id)),...(version==="reg11"?{catalogVersion:version}:{})};
 }

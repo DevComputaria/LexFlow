@@ -20,3 +20,28 @@ describe("draft SBVR exchange API",()=>{
   expect((await request(app).get("/api/taxonomia/sbvr/bcb-rc-17/not-found")).status).toBe(404);
  });
 });
+describe("REG-11 additive semantic catalog selection",()=>{
+ it("keeps legacy and REG11 independent",async()=>{
+  const old=await request(app).get("/api/taxonomia/sbvr");
+  const revised=await request(app).get("/api/taxonomia/sbvr?version=reg11");
+  expect(old.status).toBe(200);expect(revised.status).toBe(200);
+  expect(old.body.modelos.map((x:any)=>x.counts.typedFormulations)).toEqual([138,34]);
+  expect(revised.body.modelos.map((x:any)=>[x.counts.typedFormulations,x.counts.reviewRequired,x.catalogVersion])).toEqual([[162,3,"reg11"],[35,0,"reg11"]]);
+ });
+ it("queries pilot and remaining candidates without fake approval",async()=>{
+  const route="/api/taxonomia/sbvr/bcb-rc-17/RC17-art-8-caput-base";
+  const old=await request(app).get(route);
+  const revised=await request(app).get(route+"?version=reg11");
+  expect(old.body.formulation.formula).toBeNull();
+  expect(revised.status).toBe(200);expect(revised.body.formulation.formalizationStatus).toBe("partial");
+  expect(revised.body.formulation.formula).toBeTruthy();expect(revised.body.formulation.promotion).toBe("blocked");
+  expect(revised.body.formulation.ambiguityRefs).toContain("RC17-A-11");
+  const remaining=await request(app).get("/api/taxonomia/sbvr/bcb-rc-16/RC16-art-2-caput-base?version=reg11");
+  expect(remaining.body.formulation.formula).toBeNull();expect(remaining.body.formulation.formalizationStatus).toBe("review-required");
+ });
+ it("rejects unknown/ambiguous version and missing candidate",async()=>{
+  expect((await request(app).get("/api/taxonomia/sbvr?version=../reg04")).status).toBe(400);
+  expect((await request(app).get("/api/taxonomia/sbvr?version=reg04&version=reg11")).status).toBe(400);
+  expect((await request(app).get("/api/taxonomia/sbvr/bcb-rc-17/not-found?version=reg11")).status).toBe(404);
+ });
+});

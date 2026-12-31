@@ -9,6 +9,8 @@ on:
       - 'normative/**'
       - 'semantic/**'
       - 'scripts/build_sbvr_semantics.py'
+      - 'scripts/build_reg11_semantics.py'
+      - 'tests/test_reg11_semantics.py'
       - 'tests/test_sbvr_semantics.py'
       - 'mcp-server/src/app.ts'
       - 'mcp-server/src/index.ts'
@@ -37,6 +39,8 @@ on:
       - 'normative/**'
       - 'semantic/**'
       - 'scripts/build_sbvr_semantics.py'
+      - 'scripts/build_reg11_semantics.py'
+      - 'tests/test_reg11_semantics.py'
       - 'tests/test_sbvr_semantics.py'
       - 'mcp-server/src/app.ts'
       - 'mcp-server/src/index.ts'
@@ -70,6 +74,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python scripts/build_normative_catalog.py --check
       - run: python scripts/build_sbvr_semantics.py --check
+      - run: python scripts/build_reg11_semantics.py --check
       - run: python bcb-rc-16-28-11-2025/build_json_rc16.py --check
       - run: python bcb-rc-17-28-11-2025/build_json_rc17.py --check
       - uses: actions/setup-node@v4
