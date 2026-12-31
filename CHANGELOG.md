@@ -25,3 +25,28 @@ Referência: [LexFlow #2](https://github.com/DevComputaria/LexFlow/issues/2),
 - Nenhum YAML SBVR ou Markdown de texto original modificado. Os 117 IDs de regra e 220 locators permanecem estáveis; os textos/hashes RC17 e art. 25 RC16 mudam intencionalmente.
 - PRD as Code deve continuar usando os commits já fixados até REG-06; refixar revisões após novos incrementos, não alterar hashes históricos.
 - Nenhum parecer jurídico, revisão de modalidades, formalização semântica, aprovação de ambiguidades ou alteração no BACEN Navigator neste incremento. REG-02 a REG-07 permanecem no backlog.
+
+## Não publicado — REG-03 (31/12/2026)
+
+Referência: [LexFlow #3](https://github.com/DevComputaria/LexFlow/issues/3).
+
+- Catálogo YAML `lexflow-normative-catalog/v1`: 220 cláusulas de 39 artigos
+  e 15 capítulos, com classificação de dispositivo, domínio/tema, sujeito,
+  ação, objeto, condição, modalidade distinta do rótulo legado, fonte e
+  hierarquia de fragmentos. 117 IDs de regra legados preservados.
+- 200 candidatos de regra/escopo deôntico, incluindo 31 componentes de
+  decomposição específica. Grupos e compostos permanecem revisáveis;
+  candidatos de folha não equivalem a atomicidade provada. Relações
+  explícitas de exceção, condição e escopo, conectivos literais sem inferência.
+- 19 ambiguidades legadas preservadas, mais 10 candidatas de revisão;
+  alternativas, impacto, referências e papel de revisão. Todas pendentes,
+  sem conclusão jurídica ou revisor individual designado.
+- Locks fixados à REG-02 Navigator e crosswalk histórico PRD PR #8.
+  Confrontados 220 hashes, metadados e hierarquia com o manifesto fixado;
+  verificados manifestos publicados no Pages e ambos os snapshots.
+- REST somente leitura para listar catálogos e consultar cláusulas/candidatos/
+  ambiguidades, com validação de IDs e catálogo ausente. Schema e gate CI
+  offline, build/consulta REST e testes de mutação.
+- Nenhuma alteração nos 117 YAML legados, texto original ou pins PRD.
+  Formalização SBVR, evolução do perfil PRD e transporte MCP SSE seguem
+  em REG-04/05/08 respectivamente. Não há declaração de conformidade.
