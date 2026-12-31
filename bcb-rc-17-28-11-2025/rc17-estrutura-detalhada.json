@@ -3,7 +3,7 @@
     "tipo": "Resolucao Conjunta",
     "numero": 17,
     "data": "2025-11-28",
-    "ementa": "Disciplina a nomenclatura e a forma de apresentacao ao publico das instituicoes autorizadas a funcionar pelo Banco Central do Brasil.",
+    "ementa": "Disciplina a nomenclatura e a forma de apresentação ao público das instituições autorizadas a funcionar pelo Banco Central do Brasil.",
     "publicacao_dou": "2025-12-01",
     "entrada_vigor": "2025-12-01"
   },
@@ -11,28 +11,28 @@
     "capitulos": [
       {
         "id": "I",
-        "titulo": "DO OBJETO E DO AMBITO DE APLICACAO",
+        "titulo": "DO OBJETO E DO ÂMBITO DE APLICAÇÃO",
         "artigos": [
           {
             "id": 1,
             "rotulo": "Art. 1",
-            "caput": "Esta Resolucao Conjunta disciplina a nomenclatura e a forma de apresentacao ao publico das instituicoes autorizadas a funcionar pelo Banco Central do Brasil.",
+            "caput": "Esta Resolução Conjunta disciplina a nomenclatura e a forma de apresentação ao público das instituições autorizadas a funcionar pelo Banco Central do Brasil.",
             "paragrafos": [
               {
                 "id": "unico",
-                "texto": "Para fins desta Resolucao Conjunta, consideram-se:",
+                "texto": "Para fins desta Resolução Conjunta, consideram-se:",
                 "incisos": [
                   {
                     "id": "I",
-                    "texto": "nomenclatura: o nome empresarial, o nome fantasia, a marca e o dominio de internet"
+                    "texto": "nomenclatura: o nome empresarial, o nome fantasia, a marca e o domínio de internet;"
                   },
                   {
                     "id": "II",
-                    "texto": "termo: palavra, fragmento de palavra, expressao ou frase, em portugues ou em lingua estrangeira, utilizado na nomenclatura de instituicoes autorizadas a funcionar pelo Banco Central do Brasil"
+                    "texto": "termo: palavra, fragmento de palavra, expressão ou frase, em português ou em língua estrangeira, utilizado na nomenclatura de instituições autorizadas a funcionar pelo Banco Central do Brasil; e"
                   },
                   {
                     "id": "III",
-                    "texto": "apresentacao ao publico: conteudo do conjunto de canais de comunicacao e de atendimento a clientes e usuarios da instituicao autorizada a funcionar pelo Banco Central do Brasil"
+                    "texto": "apresentação ao público: conteúdo do conjunto de canais de comunicação e de atendimento a clientes e usuários da instituição autorizada a funcionar pelo Banco Central do Brasil."
                   }
                 ]
               }
@@ -47,30 +47,30 @@
           {
             "id": 2,
             "rotulo": "Art. 2",
-            "caput": "As instituicoes referidas no art. 1 devem utilizar, em seu nome empresarial, termos que estabelecam clara referencia ao objeto da autorizacao para funcionamento concedida pelo Banco Central do Brasil."
+            "caput": "As instituições referidas no art. 1º devem utilizar, em seu nome empresarial, termos que estabeleçam clara referência ao objeto da autorização para funcionamento concedida pelo Banco Central do Brasil."
           },
           {
             "id": 3,
             "rotulo": "Art. 3",
-            "caput": "E vedado as instituicoes referidas no art. 1 utilizar, em sua nomenclatura, termo que sugira, literalmente ou por semelhanca morfologica ou fonetica, atividade ou tipo de instituicao para a qual nao tenha autorizacao de funcionamento especifica.",
+            "caput": "É vedado às instituições referidas no art. 1º utilizar, em sua nomenclatura, termo que sugira, literalmente ou por semelhança morfológica ou fonética, atividade ou tipo de instituição para a qual não tenha autorização de funcionamento específica.",
             "paragrafos": [
               {
                 "id": "1",
-                "texto": "E permitido as instituicoes integrantes de conglomerado prudencial a utilizacao do nome do conglomerado em sua nomenclatura, desde que:",
+                "texto": "É permitido às instituições integrantes de conglomerado prudencial a utilização do nome do conglomerado em sua nomenclatura, desde que:",
                 "incisos": [
                   {
                     "id": "I",
-                    "texto": "fique claro para o cliente com que tipo de instituicao do conglomerado esta se relacionando, observado o disposto no art. 2"
+                    "texto": "fique claro para o cliente com que tipo de instituição do conglomerado está se relacionando, observado o disposto no art. 2º; e"
                   },
                   {
                     "id": "II",
-                    "texto": "o nome do conglomerado nao contenha termo que identifique ou caracterize tipo de instituicao sujeita a autorizacao pelo Banco Central do Brasil que nao integre o conglomerado"
+                    "texto": "o nome do conglomerado não contenha termo que identifique ou caracterize tipo de instituição sujeita à autorização pelo Banco Central do Brasil que não integre o conglomerado."
                   }
                 ]
               },
               {
                 "id": "2",
-                "texto": "E permitido a cooperativa de credito e demais instituicoes integrantes de sistema cooperativo utilizar, em sua nomenclatura, termo que identifique o sistema cooperativo a que pertenca."
+                "texto": "É permitido à cooperativa de crédito e demais instituições integrantes de sistema cooperativo utilizar, em sua nomenclatura, termo que identifique o sistema cooperativo a que pertença."
               }
             ]
           }
@@ -78,59 +78,59 @@
       },
       {
         "id": "III",
-        "titulo": "DA APRESENTACAO AO PUBLICO",
+        "titulo": "DA APRESENTAÇÃO AO PÚBLICO",
         "artigos": [
           {
             "id": 4,
             "rotulo": "Art. 4",
-            "caput": "As instituicoes referidas no art. 1 devem utilizar, em sua apresentacao ao publico, termos que deixem claro aos clientes e usuarios o tipo de instituicao objeto da autorizacao para funcionamento concedida pelo Banco Central do Brasil."
+            "caput": "As instituições referidas no art. 1º devem utilizar, em sua apresentação ao público, termos que deixem claro aos clientes e usuários o tipo de instituição objeto da autorização para funcionamento concedida pelo Banco Central do Brasil."
           },
           {
             "id": 5,
             "rotulo": "Art. 5",
-            "caput": "E vedado as instituicoes referidas no art. 1 utilizar, em sua apresentacao ao publico, termos que sugiram atividade ou tipo de instituicao para a qual nao tenha autorizacao de funcionamento especifica.",
+            "caput": "É vedado às instituições referidas no art. 1º utilizar, em sua apresentação ao público, termos que sugiram atividade ou tipo de instituição para a qual não tenha autorização de funcionamento específica.",
             "paragrafos": [
               {
                 "id": "1",
-                "texto": "E permitido as instituicoes integrantes de conglomerado prudencial utilizar, em sua apresentacao ao publico, termo que sugira a atividade, o tipo de instituicao autorizada ou a nomenclatura de uma das instituicoes autorizadas a funcionar pelo Banco Central do Brasil que integrem o conglomerado."
+                "texto": "É permitido às instituições integrantes de conglomerado prudencial utilizar, em sua apresentação ao público, termo que sugira a atividade, o tipo de instituição autorizada ou a nomenclatura de uma das instituições autorizadas a funcionar pelo Banco Central do Brasil que integrem o conglomerado."
               },
               {
                 "id": "2",
-                "texto": "E permitido ao conglomerado prudencial utilizar, em sua apresentacao ao publico, termo ou nomenclatura de uma das instituicoes autorizadas a funcionar pelo Banco Central do Brasil que integrem o conglomerado."
+                "texto": "É permitido ao conglomerado prudencial utilizar, em sua apresentação ao público, termo ou nomenclatura de uma das instituições autorizadas a funcionar pelo Banco Central do Brasil que integrem o conglomerado."
               },
               {
                 "id": "3",
-                "texto": "E permitido a cooperativa de credito e as demais instituicoes integrantes de sistema cooperativo utilizar, em sua apresentacao ao publico, termo que identifique o sistema cooperativo a que pertenca."
+                "texto": "É permitido à cooperativa de crédito e às demais instituições integrantes de sistema cooperativo utilizar, em sua apresentação ao público, termo que identifique o sistema cooperativo a que pertença."
               }
             ]
           },
           {
             "id": 6,
             "rotulo": "Art. 6",
-            "caput": "As instituicoes referidas no art. 1 devem utilizar dominio de internet proprio em todos os e-mails e hiperlinks utilizados em sua apresentacao ao publico e em comunicacoes com clientes e usuarios, realizadas por meio de sistemas eletronicos ou de aplicativos de mensagens."
+            "caput": "As instituições referidas no art. 1º devem utilizar domínio de internet próprio em todos os e-mails e hiperlinks utilizados em sua apresentação ao público e em comunicações com clientes e usuários, realizadas por meio de sistemas eletrônicos ou de aplicativos de mensagens."
           },
           {
             "id": 7,
             "rotulo": "Art. 7",
-            "caput": "As instituicoes referidas no art. 1 devem fazer constar, em sua apresentacao ao publico, de forma clara:",
+            "caput": "As instituições referidas no art. 1º devem fazer constar, em sua apresentação ao público, de forma clara:",
             "incisos": [
               {
                 "id": "I",
-                "texto": "as atividades especificas objeto de autorizacao pelo Banco Central do Brasil"
+                "texto": "as atividades específicas objeto de autorização pelo Banco Central do Brasil;"
               },
               {
                 "id": "II",
-                "texto": "os servicos financeiros, de ativos virtuais, de consorcio ou de pagamento autorizados"
+                "texto": "os serviços financeiros, de ativos virtuais, de consórcio ou de pagamento autorizados; e"
               },
               {
                 "id": "III",
-                "texto": "o conglomerado prudencial ou o sistema cooperativo a que pertencem, quando aplicavel"
+                "texto": "o conglomerado prudencial ou o sistema cooperativo a que pertencem, quando aplicável."
               }
             ],
             "paragrafos": [
               {
                 "id": "unico",
-                "texto": "O disposto no caput se aplica inclusive quando a apresentacao ao publico for disponibilizada por meio de contratos de correspondentes no pais ou de parcerias."
+                "texto": "O disposto no caput se aplica inclusive quando a apresentação ao público for disponibilizada por meio de contratos de correspondentes no país ou de parcerias."
               }
             ]
           }
@@ -143,33 +143,33 @@
           {
             "id": 8,
             "rotulo": "Art. 8",
-            "caput": "E vedado as instituicoes referidas no art. 1 firmar contratos de correspondente no pais ou estabelecer parcerias para a realizacao de atividades relacionadas a oferta de produtos e servicos financeiros e de pagamento com entidades nao sujeitas a autorizacao de funcionamento pelo Banco Central do Brasil, que utilizem:",
+            "caput": "É vedado às instituições referidas no art. 1º firmar contratos de correspondente no país ou estabelecer parcerias para a realização de atividades relacionadas à oferta de produtos e serviços financeiros e de pagamento com entidades não sujeitas à autorização de funcionamento pelo Banco Central do Brasil, que utilizem:",
             "incisos": [
               {
                 "id": "I",
-                "texto": "em sua nomenclatura, termo que identifique ou caracterize tipo de instituicao sujeita a autorizacao pelo Banco Central do Brasil"
+                "texto": "em sua nomenclatura, termo que identifique ou caracterize tipo de instituição sujeita à autorização pelo Banco Central do Brasil; e"
               },
               {
                 "id": "II",
-                "texto": "em sua apresentacao ao publico, termos que nao deixem claro para os clientes e usuarios a sua condicao de entidade contratada ou parceira da instituicao autorizada a funcionar pelo Banco Central do Brasil"
+                "texto": "em sua apresentação ao público, termos que não deixem claro para os clientes e usuários a sua condição de entidade contratada ou parceira da instituição autorizada a funcionar pelo Banco Central do Brasil."
               }
             ],
             "paragrafos": [
               {
                 "id": "1",
-                "texto": "As instituicoes mencionadas no art. 1 devem adotar medidas para adequar os contratos de correspondentes no pais ou de parcerias, firmados antes da data de entrada em vigor desta Resolucao Conjunta, ao disposto no caput, no prazo de um ano, contado a partir da data de entrada em vigor desta Resolucao Conjunta."
+                "texto": "As instituições mencionadas no art. 1º devem adotar medidas para adequar os contratos de correspondentes no país ou de parcerias, firmados antes da data de entrada em vigor desta Resolução Conjunta, ao disposto no caput, no prazo de um ano, contado a partir da data de entrada em vigor desta Resolução Conjunta."
               },
               {
                 "id": "2",
-                "texto": "O disposto no caput nao se aplica:",
+                "texto": "O disposto no caput não se aplica:",
                 "incisos": [
                   {
                     "id": "I",
-                    "texto": "aos contratos ou parcerias firmados com entidades promotoras de microcredito, ao amparo da legislacao que dispoe sobre o Programa Nacional de Microcredito Produtivo Orientado - PNMPO, e sobre os empreendimentos de economia solidaria e da Politica Nacional de Economia Solidaria"
+                    "texto": "aos contratos ou parcerias firmados com entidades promotoras de microcrédito, ao amparo da legislação que dispõe sobre o Programa Nacional de Microcrédito Produtivo Orientado – PNMPO, e sobre os empreendimentos de economia solidária e da Política Nacional de Economia Solidária; e"
                   },
                   {
                     "id": "II",
-                    "texto": "aos contratos relacionados a servicos acessorios ou operacionais que viabilizam a oferta de produtos e servicos financeiros e de pagamento, a exemplo dos servicos de tecnologia da informacao, infraestrutura, logistica e rede terceirizada de terminais de autoatendimento"
+                    "texto": "aos contratos relacionados a serviços acessórios ou operacionais que viabilizam a oferta de produtos e serviços financeiros e de pagamento, a exemplo dos serviços de tecnologia da informação, infraestrutura, logística e rede terceirizada de terminais de autoatendimento."
                   }
                 ]
               }
@@ -179,73 +179,73 @@
       },
       {
         "id": "V",
-        "titulo": "DO PLANO DE ADEQUACAO",
+        "titulo": "DO PLANO DE ADEQUAÇÃO",
         "artigos": [
           {
             "id": 9,
             "rotulo": "Art. 9",
-            "caput": "As instituicoes referidas no art. 1 devem avaliar sua aderencia ao disposto nesta Resolucao Conjunta.",
+            "caput": "As instituições referidas no art. 1º devem avaliar sua aderência ao disposto nesta Resolução Conjunta.",
             "paragrafos": [
               {
                 "id": "1",
-                "texto": "As instituicoes que estejam em desacordo com o disposto nesta Resolucao Conjunta devem elaborar plano de adequacao."
+                "texto": "As instituições que estejam em desacordo com o disposto nesta Resolução Conjunta devem elaborar plano de adequação."
               },
               {
                 "id": "2",
-                "texto": "O plano de adequacao mencionado no paragrafo 1 deve:",
+                "texto": "O plano de adequação mencionado no § 1º deve:",
                 "incisos": [
                   {
                     "id": "I",
-                    "texto": "compreender, no minimo, os procedimentos e as etapas que serao adotados, bem como o prazo para a instituicao se adequar ao disposto nesta Resolucao Conjunta, com base na complexidade da adequacao"
+                    "texto": "compreender, no mínimo, os procedimentos e as etapas que serão adotados, bem como o prazo para a instituição se adequar ao disposto nesta Resolução Conjunta, com base na complexidade da adequação; e"
                   },
                   {
                     "id": "II",
-                    "texto": "ser elaborado e apresentado ao Banco Central do Brasil no prazo de cento e vinte dias, contado a partir da data da entrada em vigor desta Resolucao Conjunta"
+                    "texto": "ser elaborado e apresentado ao Banco Central do Brasil no prazo de cento e vinte dias, contado a partir da data da entrada em vigor desta Resolução Conjunta."
                   }
                 ]
               },
               {
                 "id": "3",
-                "texto": "O prazo referido no inciso I do paragrafo 2 deve ser de, no maximo, um ano."
+                "texto": "O prazo referido no inciso I do § 2º deve ser de, no máximo, um ano."
               },
               {
                 "id": "4",
-                "texto": "O disposto no paragrafo 1 nao se aplica:",
+                "texto": "O disposto no § 1º não se aplica:",
                 "incisos": [
                   {
                     "id": "I",
-                    "texto": "a situacao em que a adequacao envolve apenas a alteracao do nome empresarial"
+                    "texto": "à situação em que a adequação envolve apenas a alteração do nome empresarial; e"
                   },
                   {
                     "id": "II",
-                    "texto": "a adequacao dos contratos de correspondentes no pais ou de parcerias, que deve observar o disposto no art. 8, paragrafo 1, desta Resolucao Conjunta"
+                    "texto": "à adequação dos contratos de correspondentes no país ou de parcerias, que deve observar o disposto no art. 8º, § 1º, desta Resolução Conjunta."
                   }
                 ]
               },
               {
                 "id": "5",
-                "texto": "As instituicoes de que trata o art. 1 que estejam aderentes ao disposto nesta Resolucao Conjunta, ou que se enquadrem na situacao de que trata o inciso I do paragrafo 4 devem comunicar essa condicao ao Banco Central do Brasil, no prazo de noventa dias, contado a partir da data da entrada em vigor desta Resolucao Conjunta, na forma da regulamentacao especifica."
+                "texto": "As instituições de que trata o art. 1º que estejam aderentes ao disposto nesta Resolução Conjunta, ou que se enquadrem na situação de que trata o inciso I do § 4º devem comunicar essa condição ao Banco Central do Brasil, no prazo de noventa dias, contado a partir da data da entrada em vigor desta Resolução Conjunta, na forma da regulamentação específica."
               }
             ]
           },
           {
             "id": 10,
             "rotulo": "Art. 10",
-            "caput": "A alteracao do nome empresarial, se consistir na unica alteracao necessaria para adequacao ao disposto nesta Resolucao Conjunta, deve:",
+            "caput": "A alteração do nome empresarial, se consistir na única alteração necessária para adequação ao disposto nesta Resolução Conjunta, deve:",
             "incisos": [
               {
                 "id": "I",
-                "texto": "ser efetuada no prazo de um ano, contado a partir da data da entrada em vigor desta Resolucao Conjunta"
+                "texto": "ser efetuada no prazo de um ano, contado a partir da data da entrada em vigor desta Resolução Conjunta; e"
               },
               {
                 "id": "II",
-                "texto": "ser comunicada ao Banco Central do Brasil no prazo de noventa dias apos a sua efetivacao"
+                "texto": "ser comunicada ao Banco Central do Brasil no prazo de noventa dias após a sua efetivação."
               }
             ],
             "paragrafos": [
               {
                 "id": "unico",
-                "texto": "Fica autorizada a alteracao do estatuto ou do contrato social que consista exclusivamente na alteracao do nome empresarial da instituicao para adequacao ao disposto nesta Resolucao Conjunta."
+                "texto": "Fica autorizada a alteração do estatuto ou do contrato social que consista exclusivamente na alteração do nome empresarial da instituição para adequação ao disposto nesta Resolução Conjunta."
               }
             ]
           }
@@ -253,33 +253,33 @@
       },
       {
         "id": "VI",
-        "titulo": "DISPOSICOES GERAIS",
+        "titulo": "DISPOSIÇÕES GERAIS",
         "artigos": [
           {
             "id": 11,
             "rotulo": "Art. 11",
-            "caput": "O disposto nos Capitulos I, II, III e IV desta Resolucao Conjunta aplica-se inclusive aos pedidos de autorizacao ja protocolizados no Banco Central do Brasil."
+            "caput": "O disposto nos Capítulos I, II, III e IV desta Resolução Conjunta aplica-se inclusive aos pedidos de autorização já protocolizados no Banco Central do Brasil."
           }
         ]
       },
       {
         "id": "VII",
-        "titulo": "DISPOSICOES FINAIS",
+        "titulo": "DISPOSIÇÕES FINAIS",
         "artigos": [
           {
             "id": 12,
             "rotulo": "Art. 12",
-            "caput": "O Banco Central do Brasil podera baixar as normas e adotar as medidas necessarias a execucao do disposto nesta Resolucao Conjunta."
+            "caput": "O Banco Central do Brasil poderá baixar as normas e adotar as medidas necessárias à execução do disposto nesta Resolução Conjunta."
           },
           {
             "id": 13,
             "rotulo": "Art. 13",
-            "caput": "Fica revogado o art. 8 da Resolucao CMN no 4.935, de 29 de julho de 2021, publicada no Diario Oficial da Uniao de 2 de agosto de 2021."
+            "caput": "Fica revogado o art. 8º da Resolução CMN nº 4.935, de 29 de julho de 2021, publicada no Diário Oficial da União de 2 de agosto de 2021."
           },
           {
             "id": 14,
             "rotulo": "Art. 14",
-            "caput": "Esta Resolucao Conjunta entra em vigor na data de sua publicacao."
+            "caput": "Esta Resolução Conjunta entra em vigor na data de sua publicação."
           }
         ]
       }
@@ -287,13 +287,13 @@
   },
   "assinaturas": [
     {
-      "nome": "GABRIEL MURICCA GALIPOLO",
+      "nome": "GABRIEL MURICCA GALÍPOLO",
       "cargo": "Presidente do Banco Central do Brasil"
     }
   ],
   "publicacao": {
-    "dou": "1o/12/2025, Secao 1, p. 117/118",
-    "observacao": "Os textos nao substituem a publicacao no DOU e no Sisbacen."
+    "dou": "1º/12/2025, Seção 1, p. 117/118.",
+    "observacao": "Os textos não substituem a publicação no DOU e no Sisbacen."
   },
-  "assunto": "Disciplina a nomenclatura e a forma de apresentacao ao publico das instituicoes autorizadas a funcionar pelo Banco Central do Brasil."
+  "assunto": "Disciplina a nomenclatura e a forma de apresentação ao público das instituições autorizadas a funcionar pelo Banco Central do Brasil."
 }

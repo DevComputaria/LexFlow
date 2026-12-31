@@ -3,7 +3,7 @@
     "tipo": "Resolucao Conjunta",
     "numero": 16,
     "data": "2025-11-28",
-    "ementa": "Dispoe sobre a prestacao de servicos de Banking as a Service - BaaS por parte das instituicoes financeiras, instituicoes de pagamento e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil.",
+    "ementa": "Dispõe sobre a prestação de serviços de Banking as a Service – BaaS por parte das instituições financeiras, instituições de pagamento e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.",
     "publicacao_dou": "2025-12-01",
     "entrada_vigor": "2025-12-01"
   },
@@ -868,7 +868,7 @@
           {
             "id": 25,
             "rotulo": "Art. 25",
-            "caput": "Esta Resolução Conjunta entra em vigor na data de sua publicação. GABRIEL MURICCA GALÍPOLO Presidente do Banco Central do Brasil Exposição de motivos (PDF 714776kb) DOU Publicada no DOU de 1º/12/2025, Seção 1, p. 115-117. Os textos não substituem a publicação no DOU e no Sisbacen."
+            "caput": "Esta Resolução Conjunta entra em vigor na data de sua publicação."
           }
         ]
       }
@@ -883,5 +883,5 @@
   "publicacao": {
     "dou": "1º/12/2025, Seção 1, p. 115-117."
   },
-  "observacao": "Os textos nao substituem a publicacao no DOU e no Sisbacen."
+  "observacao": "Os textos não substituem a publicação no DOU e no Sisbacen."
 }
