@@ -44,11 +44,54 @@
 
 ## Dados disponíveis
 
-| Norma | Regras SBVR | Artigos |
-|---|---|---|
-| Resolução Conjunta nº 16/2025 — Banking as a Service (BaaS) | 81 | 64 |
-| Resolução Conjunta nº 17/2025 — Nomenclatura e Apresentação ao Público | 36 | 21 |
-| **Total** | **117** | **85** |
+| Norma | Regras inventariadas | Capítulos | Artigos | Fragmentos textuais |
+|---|---:|---:|---:|---:|
+| Resolução Conjunta nº 16/2025 — Banking as a Service (BaaS) | 81 | 8 | 25 | 173 |
+| Resolução Conjunta nº 17/2025 — Nomenclatura e Apresentação ao Público | 36 | 7 | 14 | 47 |
+| **Total** | **117** | **15** | **39** | **220** |
+
+Os fragmentos são caputs, parágrafos, incisos, alíneas e itens; não equivalem a
+regras semânticas atômicas. As regras existentes são modelos de origem para
+revisão, não certificação de conformidade SBVR ou regulatória. O
+[roadmap REG-01 a REG-07](https://github.com/DevComputaria/LexFlow/issues/1)
+acompanha a evolução.
+
+### Regenerar e validar a estrutura
+
+O gerador lê o arquivo `resolucao-completa.md` versionado de cada ato, mantém
+a estrutura plana existente, preserva texto, pontuação e conectivos, e
+mantém assinatura/publicação fora dos artigos. Não modifica os YAML de regras
+nem interpreta conjunções, permissões ou condições.
+
+Na raiz do repositório (Python 3.12, sem dependências externas):
+
+```sh
+python bcb-rc-16-28-11-2025/build_json_rc16.py
+python bcb-rc-17-28-11-2025/build_json_rc17.py
+python bcb-rc-16-28-11-2025/build_json_rc16.py --check
+python bcb-rc-17-28-11-2025/build_json_rc17.py --check
+# Regenerar o dataset derivado do UI (requer npm ci no diretório):
+(cd preview-ui && npm run data)
+python -m unittest discover -s tests -v
+```
+
+Para comparar a origem versionada com respostas JSON da API oficial do BCB:
+
+```sh
+for n in 16 17; do
+  curl -fLsS "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+Conjunta&p2=$n" -o "/tmp/rc$n-bcb.json"
+  python scripts/verify_official_snapshot.py "$n" "/tmp/rc$n-bcb.json"
+done
+```
+
+A comparação verifica identidade do ato e textos rotulados na ordem original,
+ignorando somente diferenças de espaços e caracteres invisíveis. A execução
+offline de CI usa a transcrição versionada; o verificador de snapshot é
+explícito e não depende de serviços externos durante CI. O BCB alerta que
+seus textos eletrônicos não substituem DOU/Sisbacen. A conferência de texto
+não dispensa revisão regulatória das regras. Por preservar revisões fixadas,
+os consumidores (PRD as Code) devem atualizar suas referências e hashes em
+PR separado após o merge, não apontar antecipadamente para este incremento.
 
 ### Estrutura de uma regra SBVR (YAML)
 
