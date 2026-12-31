@@ -45,3 +45,21 @@ describe("REG-11 additive semantic catalog selection",()=>{
   expect((await request(app).get("/api/taxonomia/sbvr/bcb-rc-17/not-found?version=reg11")).status).toBe(404);
  });
 });
+describe("REG-12 audited partial revision",()=>{
+ it("is opt-in and retains REG11 and REG04",async()=>{
+  const old=await request(app).get("/api/taxonomia/sbvr?version=reg11");
+  const next=await request(app).get("/api/taxonomia/sbvr?version=reg12");
+  expect(old.status).toBe(200);expect(next.status).toBe(200);
+  expect(next.body.modelos.map((x:any)=>[x.counts.typedFormulations,x.counts.reviewRequired,x.catalogVersion])).toEqual([[162,3,"reg12"],[35,0,"reg12"]]);
+  expect(old.body.modelos.map((x:any)=>x.counts.partial)).toEqual([126,33]);
+ });
+ it("retains every RC17 art 6 review target and pending questions",async()=>{
+  const path="/api/taxonomia/sbvr/bcb-rc-17";
+  const orig=await request(app).get(path+"?version=reg11");
+  const next=await request(app).get(path+"?version=reg12");
+  expect(next.status).toBe(200);
+  expect(next.body.formulations.filter((f:any)=>f.sourceFragment==="art-6-caput")).toEqual(orig.body.formulations.filter((f:any)=>f.sourceFragment==="art-6-caput"));
+  expect(next.body.ambiguities).toEqual(orig.body.ambiguities);
+  expect(next.body.formulations.every((f:any)=>f.reviewStatus==="pending"&&f.promotion==="blocked")).toBe(true);
+ });
+});

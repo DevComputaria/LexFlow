@@ -39,8 +39,8 @@ router.get("/normativa/:id/:fragmento", (req: Request, res: Response) => {
 function semanticVersion(req: Request, res: Response): SemanticVersion | undefined {
   const version=req.query.version;
   if(version===undefined||version==="reg04")return "reg04";
-  if(version==="reg11")return "reg11";
-  res.status(400).json({erro:"version deve ser reg04 ou reg11"});
+  if(version==="reg11"||version==="reg12")return version;
+  res.status(400).json({erro:"version deve ser reg04, reg11 ou reg12"});
   return undefined;
 }
 router.get("/sbvr", (req: Request, res: Response) => {
@@ -53,7 +53,7 @@ router.get("/sbvr/:id", (req: Request,res: Response) => {
   try {
     const c=getSemanticModel(req.params.id as string,version);
     if(!c){res.status(404).json({erro:"Modelo semântico não encontrado"});return;}
-    res.json(version==="reg11"?{...c,catalogVersion:version}:c);
+    res.json(version!=="reg04"?{...c,catalogVersion:version}:c);
   }catch{res.status(503).json({erro:"Modelo semântico indisponível"});}
 });
 router.get("/sbvr/:id/:candidate", (req: Request,res: Response) => {

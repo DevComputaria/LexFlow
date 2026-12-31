@@ -145,3 +145,13 @@ Referência: [LexFlow #5](https://github.com/DevComputaria/LexFlow/issues/5).
   continua default. Testes de mutação e fidelidade, schema e smoke
   de projeção PRD; 38 Python, 86 execuções MCP (43 fonte + compilado),
   34 Preview UI aprovados localmente. Gate strict permanece bloqueado.
+
+## Não publicado — REG-12
+
+- Auditoria versionada das 159 formulações parciais REG-11 (126 RC16, 33 RC17);
+  7 melhorias de condições, escopo e composição, 152 retenções justificadas,
+  1 conceito e 7 tipos de fato novos. Nenhuma promoção para estruturada completa
+  ou aprovação jurídica; 29 perguntas abertas, 32 temporais, 3 caputs sem fórmula.
+- Revisão aditiva de catálogos, pins e revisão de origem, verificador de cobertura
+  da auditoria, testes negativos, API opt-in `version=reg12`. REG-04 e REG-11
+  preservados; alvos ReviewRecord art. 6 RC17 não modificados.
