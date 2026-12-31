@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'BCB: baixar normas e adotar medidas — execução da resolução'
+      semanticRefs:
+      - RC17-art-12-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O Banco Central do Brasil podera baixar as normas e adotar as medidas necessarias a execucao do disposto nesta Resolucao Conjunta."
 keywords: [competencia_regulatoria, poder_normativo, execucao_normativa, bcb]
 vocabulario_conceitos:

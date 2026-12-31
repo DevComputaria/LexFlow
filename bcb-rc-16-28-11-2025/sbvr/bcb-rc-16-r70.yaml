@@ -18,12 +18,22 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: incluindo possibilidade de suspensão e encerramento em casos graves
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: formalizar e prever — mecanismos contratuais e medidas por irregularidades, inclusive suspensão e encerramento
+        em casos graves'
+      semanticRefs:
+      - RC16-art-18-par-1-base
+      - RC16-art-18-par-1-formalize
+      - RC16-art-18-par-1-measures
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Os mecanismos [...] devem estar formalizados contratualmente e prever a adocao de medidas [...] incluindo [...] suspensao [...] e encerramento antecipado [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

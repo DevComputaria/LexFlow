@@ -18,12 +18,29 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: baseado na complexidade da adequação
+      - tipo: condicao_textual_pendente
+        descricao: com base na complexidade da adequação
+      - tipo: condicao_textual_pendente
+        descricao: com base na complexidade da adequação; art. 9 §3
+      - tipo: condicao_textual_pendente
+        descricao: O plano deve conter no minimo os elementos previstos no inciso I.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'plano de adequação: compreender — procedimentos, etapas e prazo'
+      semanticRefs:
+      - RC17-art-9-par-2-inc-I-base
+      - RC17-art-9-par-2-inc-I-steps
+      - RC17-art-9-par-2-inc-I-procedures
+      - RC17-art-9-par-2-inc-I-duration
+      relatedContextCandidateRefs:
+      - RC17-art-9-par-2-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O plano de adequacao [...] deve: I - compreender, no minimo, os procedimentos e as etapas que serao adotados, bem como o prazo para a instituicao se adequar [...], com base na complexidade da adequacao."
 keywords: [plano_de_adequacao, conteudo_minimo, procedimentos, etapas, complexidade]
 vocabulario_conceitos:

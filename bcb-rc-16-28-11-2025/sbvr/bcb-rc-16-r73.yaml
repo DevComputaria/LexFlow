@@ -23,7 +23,13 @@ sbvr:
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'confederação de serviço de cooperativas centrais e administradora de consórcio: atuar — como prestadora ou tomadora'
+      semanticRefs:
+      - RC16-art-19-inc-II-base
+      relatedContextCandidateRefs:
+      - RC16-art-19-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Fica vedado: II - as confederacoes [...] e as administradoras de consorcio atuar como instituicoes prestadoras [...] ou entidades tomadoras [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

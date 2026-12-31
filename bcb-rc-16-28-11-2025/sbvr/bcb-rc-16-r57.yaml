@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: prestadora ou tomadora BaaS
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: designar — diretor responsável'
+      semanticRefs:
+      - RC16-art-13-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "[...] deve designar diretor responsavel pela observancia do disposto nesta Resolucao Conjunta."
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

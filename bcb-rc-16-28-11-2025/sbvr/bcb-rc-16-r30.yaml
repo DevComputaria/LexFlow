@@ -20,12 +20,20 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: exceto tomadora autorizada e regulamentação específica
+      - tipo: referencia_pendente
+        descricao: art-6-inc-VI
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao: formalizar contrato — tomadora com termos característicos SFN/SPB ou similares'
+      semanticRefs:
+      - RC16-art-6-inc-VI-base
+      relatedContextCandidateRefs:
+      - RC16-art-6-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado [...] com entidade tomadora [...] que, em sua nomenclatura, empregue termos caracteristicos [...] exceto em caso de a entidade tomadora ser instituicao autorizada [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

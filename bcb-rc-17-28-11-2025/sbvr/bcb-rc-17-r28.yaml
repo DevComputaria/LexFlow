@@ -18,12 +18,17 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Deve observar os requisitos e prazo do Art. 8o, paragrafo 1o.
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "O disposto no paragrafo 1o nao se aplica: II - a adequacao dos contratos de correspondentes no pais ou de parcerias, que deve observar o disposto no art. 8o, paragrafo 1o, desta Resolucao Conjunta."
 keywords: [dispensa_plano, contratos, correspondentes, parcerias, art8_paragrafo1]
 vocabulario_conceitos:

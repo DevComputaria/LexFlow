@@ -18,12 +18,27 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: como prestadora ou tomadora
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: instituir — mecanismos de acompanhamento e controle'
+      - 'instituicao autorizada: definir — processos, testes e trilhas de auditoria'
+      - 'instituicao autorizada: definir — métricas e indicadores adequados'
+      - 'instituicao autorizada: identificar e corrigir — eventuais deficiências'
+      semanticRefs:
+      - RC16-art-17-caput-base
+      - RC16-art-17-inc-I-base
+      - RC16-art-17-inc-II-base
+      - RC16-art-17-inc-III-base
+      - RC16-art-17-inc-III-detect
+      - RC16-art-17-inc-III-correct
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes financeiras, as instituicoes de pagamento e as demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil, na condicao de prestadoras de servicos de BaaS e de entidades tomadoras de servicos de BaaS, devem instituir mecanismos de acompanhamento e de controle com vistas a assegurar a efetividade do cumprimento do disposto nesta Resolucao Conjunta, incluindo: I - a definicao de processos, testes e trilhas de auditoria; II - a definicao de metricas e indicadores adequados; e III - a identificacao e a correcao de eventuais deficiencias."
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

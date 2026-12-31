@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: tomadora autorizada
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'tomadora autorizada: assumir responsabilidade — aplicação do caput no que couber, inclusive ambientes próprios'
+      semanticRefs:
+      - RC16-art-9-par-unico-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O disposto no caput aplica-se tambem a entidade tomadora [...] que seja instituicao autorizada [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

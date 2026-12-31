@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: adotar — governança e gestão de riscos compatíveis com exposições'
+      semanticRefs:
+      - RC16-art-7-inc-I-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "a adocao de praticas de governanca corporativa e de gestao de riscos compativeis [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

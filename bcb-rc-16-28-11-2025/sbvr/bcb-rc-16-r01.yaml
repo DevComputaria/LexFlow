@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "Esta Resolucao Conjunta dispoe sobre a prestacao de servicos de Banking as a Service - BaaS [...] por instituicoes [...] autorizadas a funcionar pelo Banco Central do Brasil."
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

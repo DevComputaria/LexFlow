@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao: ofertar como BaaS — serviços não previstos'
+      semanticRefs:
+      - RC16-art-4-par-6-inc-III-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "III - nao pode ser objeto de oferta a clientes como prestacao de servico de BaaS"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

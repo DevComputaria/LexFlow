@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: obrigação do inciso IX
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'tomadora: abranger comunicação — incidentes de segurança e medidas de prevenção, mitigação e solução'
+      semanticRefs:
+      - RC16-art-8-par-5-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A obrigacao [...] deve abranger a comunicacao de incidentes de violacao da seguranca [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

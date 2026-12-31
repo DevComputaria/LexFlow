@@ -18,12 +18,24 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: literalmente ou por semelhança morfológica/fonética
+      - tipo: referencia_pendente
+        descricao: art-3-par-1
+      - tipo: referencia_pendente
+        descricao: art-3-par-2
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: utilizar — termo na nomenclatura que sugira atividade ou tipo não autorizado'
+      semanticRefs:
+      - RC17-art-3-caput-base
+      relatedContextCandidateRefs:
+      - RC17-art-3-par-1-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado [...] utilizar, em sua nomenclatura, termo que sugira, literalmente ou por semelhanca morfologica ou fonetica, atividade ou tipo de instituicao para a qual nao tenha autorizacao de funcionamento especifica."
 keywords: [vedacao, nomenclatura, semelhanca_morfologica, semelhanca_fonetica, autorizacao_especifica]
 vocabulario_conceitos:

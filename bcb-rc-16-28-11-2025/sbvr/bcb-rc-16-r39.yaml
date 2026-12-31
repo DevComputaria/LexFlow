@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: a critério da prestadora
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'prestadora: verificar capacidade — certificação comprovada ou atestado de auditoria independente'
+      semanticRefs:
+      - RC16-art-7-par-5-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A capacidade [...] pode, a criterio da instituicao prestadora [...], ser verificada mediante [...] certificacoes [...] ou atestada por auditoria independente."
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

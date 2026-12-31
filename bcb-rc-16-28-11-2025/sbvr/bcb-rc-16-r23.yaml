@@ -20,12 +20,17 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: ambas autorizadas pelo BCB
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora e tomadora: aplicar — obrigações do caput a ambas'
+      semanticRefs:
+      - RC16-art-5-par-1-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "o disposto no caput se aplica a ambas"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

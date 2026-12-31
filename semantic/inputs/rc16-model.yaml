@@ -1,0 +1,4608 @@
+concepts:
+  C-INSTITUICAO:
+    designation: instituição referida no art. 1º
+    definition: Instituição financeira, instituição de pagamento ou outra instituição autorizada a funcionar pelo BCB no âmbito da RC16.
+  C-PRESTADORA:
+    designation: instituição prestadora de BaaS
+    definition: Instituição do art. 1º que firma contrato para prestar ao cliente serviços do art. 4º por intermédio de tomadora.
+  C-TOMADORA:
+    designation: entidade tomadora de BaaS
+    definition: Pessoa jurídica legalmente estabelecida no Brasil para cujos clientes são disponibilizados serviços do art. 4º nos termos
+      de contrato com prestadora.
+  C-CLIENTE:
+    designation: cliente de BaaS
+    definition: Pessoa natural ou jurídica com relação contratual com a prestadora quanto a serviços do art. 4º e com a tomadora quanto
+      a outros serviços.
+  C-CONTRATO:
+    designation: contrato de BaaS
+    definition: Contrato de disponibilização de serviços do art. 4º entre prestadora e tomadora.
+  C-PROPOSTA:
+    designation: proposta de contratação de BaaS
+    definition: Contrato proposto ainda sujeito à análise das vedações e condições de contratação.
+  C-SERVICO:
+    designation: serviço no âmbito de BaaS
+    definition: Serviço financeiro ou de pagamento proposto ou contratado na relação de BaaS.
+  C-CONTA:
+    designation: conta
+    definition: Conta de depósito ou de pagamento pertinente à prestação de serviços do art. 4º.
+  C-TRANSACAO:
+    designation: transação de pagamento
+    definition: Transação referente à prestação dos serviços de pagamento tratados no art. 4º, II.
+  C-OPERACAO-CREDITO:
+    designation: operação de crédito
+    definition: Operação de crédito contratada na relação de prestação de serviços do art. 4º, IV.
+  C-DILIGENCIA:
+    designation: avaliação de capacidade da tomadora
+    definition: Avaliação realizada pela prestadora, relativa ao art. 7º, II.
+  C-PROCEDIMENTO:
+    designation: procedimento do art. 7º
+    definition: Procedimento de governança, riscos ou verificação de capacidade exigido no âmbito do art. 7º.
+  C-RECURSO-GESTAO:
+    designation: recurso de gestão
+    definition: Recurso utilizado para monitoramento dos serviços prestados pela tomadora.
+  C-TAREFA-ACESSORIA:
+    designation: tarefa acessória
+    definition: Tarefa acessória realizada pela tomadora para procedimentos de responsabilidade da prestadora.
+  C-MECANISMO:
+    designation: mecanismo de acompanhamento e controle
+    definition: Mecanismo do art. 17 para acompanhamento e controle da efetividade da resolução.
+  C-DEFICIENCIA:
+    designation: deficiência de controle
+    definition: Deficiência relacionada à efetividade dos mecanismos de acompanhamento e controle.
+  C-AUDITORIA-INTERNA:
+    designation: auditoria interna
+    definition: Função de auditoria interna da instituição referida no art. 17.
+  C-DOCUMENTACAO-PROCEDIMENTOS:
+    designation: documentação dos procedimentos do art. 7º, § 1º
+    definition: Documentação que integra a classe de retenção do art. 21, I, a.
+  C-REGISTRO-CONTROLE:
+    designation: registro de aplicação de mecanismo
+    definition: Dado, registro ou informação referente à aplicação dos mecanismos do Capítulo VII.
+  C-INSTITUICAO-CANDIDATA:
+    designation: entidade institucional candidata a BaaS
+    definition: Entidade cujo tipo institucional e papel pretendido são avaliados segundo art. 19; não presume autorização.
+  C-DIRETOR:
+    designation: diretor responsável
+    definition: Diretor indicado pela instituição conforme o art. 13.
+  C-DEMANDA:
+    designation: demanda de cliente
+    definition: Demanda relativa aos serviços do art. 4º prestados ao cliente.
+  C-TARIFA:
+    designation: tarifa de serviço
+    definition: Tarifa incidente em serviço do art. 4º no âmbito de prestação de BaaS.
+  C-VALOR-SERVICO:
+    designation: valor relacionado a serviço BaaS
+    definition: Valor vinculado a serviço prestado pela prestadora ao cliente.
+  C-CANAL:
+    designation: superfície de relacionamento
+    definition: Canal, interface, contrato, documento ou instrumento de pagamento relacionado aos serviços BaaS.
+  C-PORTABILIDADE:
+    designation: pedido de portabilidade de crédito
+    definition: Pedido de portabilidade de operação originada em BaaS conforme interesse do cliente.
+  C-INFORMACAO:
+    designation: informação do serviço
+    definition: Dado ou informação referente aos serviços prestados no âmbito do art. 4º.
+  C-LIMITACAO:
+    designation: limitação da prestação
+    definition: Limitação que possa afetar a prestação dos serviços ou a observância da legislação e regulamentação.
+  C-INCIDENTE:
+    designation: incidente de segurança
+    definition: Incidente de violação da segurança dos dados e informações dos serviços prestados.
+  C-TERCEIRIZACAO:
+    designation: contratação de terceiro
+    definition: Contratação de terceiro pela tomadora para processamento ou armazenamento de dados ou informações.
+  C-DETERMINACAO-BCB:
+    designation: determinação fundamentada do BCB
+    definition: Decisão supervisora explícita do BCB referente ao contrato, nos termos do art. 24.
+factTypes:
+  F-PARTES-CONTRATO:
+    reading: contrato vincula a prestadora e a tomadora
+    roles:
+      contrato: C-CONTRATO
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-PARTES-PROPOSTA:
+    reading: proposta vincula a prestadora e a tomadora
+    roles:
+      proposta: C-PROPOSTA
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-SERVICO-CONTRATO:
+    reading: contrato compreende serviço
+    roles:
+      contrato: C-CONTRATO
+      servico: C-SERVICO
+  F-SERVICO-PRESTADORA:
+    reading: prestadora presta serviço de BaaS
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-SERVICO-PARTES:
+    reading: prestadora disponibiliza serviço por tomadora
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      servico: C-SERVICO
+  F-REGULADA-TOMADORA:
+    reading: tomadora é instituição autorizada pelo BCB
+    roles:
+      tomadora: C-TOMADORA
+  F-SERVICO-INC-I:
+    reading: serviço está classificado no art. 4º, I
+    roles:
+      servico: C-SERVICO
+  F-SERVICO-INC-II:
+    reading: serviço está classificado no art. 4º, II
+    roles:
+      servico: C-SERVICO
+  F-SERVICO-INC-IV:
+    reading: serviço está classificado no art. 4º, IV
+    roles:
+      servico: C-SERVICO
+  F-SERVICO-ESPECIFICADO:
+    reading: serviço pertence a categoria aplicável do art. 4º, I a V
+    roles:
+      servico: C-SERVICO
+  F-ESCOPO-NAO-VAZIO:
+    reading: contrato possui ao menos um serviço especificado
+    roles:
+      contrato: C-CONTRATO
+  F-ESCOPO-SOMENTE-ART4:
+    reading: todos os serviços do contrato pertencem às categorias aplicáveis do art. 4º
+    roles:
+      contrato: C-CONTRATO
+  F-AUTORIZACAO-SERVICO:
+    reading: prestadora tem autorização de funcionamento pertinente ao serviço
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-SEGMENTO-ROL-EXAUSTIVO:
+    reading: disciplina do segmento da prestadora contempla rol exaustivo
+    roles:
+      prestadora: C-PRESTADORA
+  F-SERVICO-ROL-SEGMENTO:
+    reading: serviço integra o rol regulatório do segmento da prestadora
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-LEGISLACAO-SERVICO-OBSERVADA:
+    reading: prestadora observa legislação e regulamentação vigentes para o desempenho do serviço
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-PRESTADORA-INSTITUICAO-ART1:
+    reading: prestadora pertence às instituições referidas no art. 1º
+    roles:
+      prestadora: C-PRESTADORA
+  F-CANAL-ELETRONICO-INTEGRADO:
+    reading: serviço usa canal eletrônico com integração de sistemas, plataformas, interfaces ou processos entre prestadora e tomadora
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      servico: C-SERVICO
+  F-PROCEDIMENTO-CONTRATUAL-OBSERVADO:
+    reading: partes observam procedimentos contratuais e regulação vigente na integração do serviço
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      servico: C-SERVICO
+  F-CONTA-SERVICO:
+    reading: conta está vinculada ao serviço do cliente na prestadora
+    roles:
+      conta: C-CONTA
+      servico: C-SERVICO
+      cliente: C-CLIENTE
+      prestadora: C-PRESTADORA
+  F-CONTA-TITULARIDADE:
+    reading: conta é de titularidade do cliente na prestadora
+    roles:
+      conta: C-CONTA
+      cliente: C-CLIENTE
+      prestadora: C-PRESTADORA
+  F-COMPATIBILIDADE-ARRANJO:
+    reading: prestação do serviço é compatível com normas do arranjo e do serviço de pagamento referente à transação
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-TRANSACAO-CONTEXTO:
+    reading: transação se refere ao serviço de pagamento do cliente na prestadora
+    roles:
+      transacao: C-TRANSACAO
+      servico: C-SERVICO
+      cliente: C-CLIENTE
+      prestadora: C-PRESTADORA
+  F-ORIGEM-CONTA-CLIENTE:
+    reading: origem da transação é conta de titularidade do cliente na prestadora
+    roles:
+      transacao: C-TRANSACAO
+      cliente: C-CLIENTE
+      prestadora: C-PRESTADORA
+  F-DESTINO-CONTA-CLIENTE:
+    reading: destino da transação é conta de titularidade do cliente na prestadora
+    roles:
+      transacao: C-TRANSACAO
+      cliente: C-CLIENTE
+      prestadora: C-PRESTADORA
+  F-CREDITO-CONTEXTO:
+    reading: operação contratada com a prestadora corresponde ao serviço do cliente
+    roles:
+      operacao: C-OPERACAO-CREDITO
+      servico: C-SERVICO
+      cliente: C-CLIENTE
+      prestadora: C-PRESTADORA
+  F-CLIENTE-DEVEDOR:
+    reading: cliente é devedor da operação de crédito contratada com a prestadora
+    roles:
+      cliente: C-CLIENTE
+      operacao: C-OPERACAO-CREDITO
+      prestadora: C-PRESTADORA
+  F-OFERTA-BAAS:
+    reading: serviço é ofertado a clientes como BaaS pela instituição
+    roles:
+      instituicao: C-INSTITUICAO
+      servico: C-SERVICO
+  F-POLITICAS-RISCO-BAAS:
+    reading: políticas, estratégias e estruturas de riscos da instituição contêm regras e critérios de BaaS
+    roles:
+      instituicao: C-INSTITUICAO
+  F-APROVACAO-ORGAO:
+    reading: aprovação das políticas, estratégias e estruturas de riscos é do conselho de administração ou, se inexistente, da diretoria
+    roles:
+      instituicao: C-INSTITUICAO
+  F-FORMALIZA-PROPOSTA:
+    reading: prestadora formaliza contrato correspondente à proposta
+    roles:
+      prestadora: C-PRESTADORA
+      proposta: C-PROPOSTA
+  F-FINALIDADE-CORRESPONDENTE:
+    reading: proposta tem finalidade de atuação da tomadora em nome da prestadora na forma da regulamentação de correspondentes
+    roles:
+      proposta: C-PROPOSTA
+  F-MESMO-CONGLOMERADO:
+    reading: prestadora e tomadora integram o mesmo conglomerado prudencial
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-TOMADORA-ART1:
+    reading: tomadora é instituição referida no art. 1º
+    roles:
+      tomadora: C-TOMADORA
+  F-VIGENTE-OUTRA-VISTA:
+    reading: tomadora possui contrato BaaS vigente para serviços de contas de depósitos à vista ou pagamentos por essas contas em outra
+      prestadora, distinta da prestadora da proposta
+    roles:
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+  F-VIGENTE-OUTRA-POUPANCA:
+    reading: tomadora possui contrato BaaS vigente para serviços de contas de depósitos de poupança ou pagamentos por essas contas em
+      outra prestadora, distinta da prestadora da proposta
+    roles:
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+  F-VIGENTE-OUTRA-PREPAGA:
+    reading: tomadora possui contrato BaaS vigente para serviços de contas de pagamento pré-pagas ou pagamentos por essas contas em
+      outra prestadora, distinta da prestadora da proposta
+    roles:
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+  F-VIGENTE-OUTRA-POSPAGA:
+    reading: tomadora possui contrato BaaS vigente para serviços de contas de pagamento pós-pagas ou pagamentos por essas contas em
+      outra prestadora, distinta da prestadora da proposta
+    roles:
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+  F-TERMO-SFN-SPB:
+    reading: tomadora emprega termo característico ou expressão similar de instituição do SFN/SPB em sua nomenclatura
+    roles:
+      tomadora: C-TOMADORA
+  F-NOMENCLATURA-REGRA-ESPECIFICA:
+    reading: tomadora observa a regulamentação específica aplicável à sua nomenclatura
+    roles:
+      tomadora: C-TOMADORA
+  F-DILIGENCIA-CONTEXTO:
+    reading: avaliação corresponde à capacidade da tomadora no contrato sob responsabilidade da prestadora
+    roles:
+      avaliacao: C-DILIGENCIA
+      contrato: C-CONTRATO
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-EXIGE-CERTIFICACAO:
+    reading: prestadora exige certificação da tomadora na avaliação
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-RELATORIO-EXISTENTE:
+    reading: existem relatórios independentes relativos a procedimentos e controles da tomadora
+    roles:
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-CONF-CONTRATUAL:
+    reading: prestadora verifica na avaliação capacidade da tomadora de assegurar conformidade contratual com legislação e regulamentação
+      em vigor
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-TRANSFERENCIA-DADOS:
+    reading: prestadora verifica na avaliação capacidade da tomadora de assegurar acesso a informações da efetividade da transferência
+      de dados dos serviços
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-CERTIFICACAO:
+    reading: prestadora verifica na avaliação aderência da tomadora às certificações exigidas, observado art. 23, III
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-RELATORIOS:
+    reading: prestadora verifica na avaliação capacidade de assegurar acesso a relatórios independentes existentes sobre procedimentos
+      e controles, observado art. 23, IV
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-RECURSOS-MONITORAMENTO:
+    reading: prestadora verifica na avaliação provimento de informações e recursos de gestão adequados ao monitoramento dos serviços
+      da tomadora
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-QUALIDADE-ACESSOS:
+    reading: prestadora verifica na avaliação qualidade dos controles de acesso para proteção de dados pessoais e informações dos serviços
+      da tomadora
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-CAPACIDADE-FIN-TECNICA:
+    reading: prestadora verifica na avaliação capacidade financeira e técnica da tomadora para execução dos serviços contratuais
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-CONFIDENCIALIDADE:
+    reading: prestadora verifica na avaliação capacidade da tomadora de assegurar confidencialidade de dados e informações dos serviços
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-INTEGRIDADE:
+    reading: prestadora verifica na avaliação capacidade da tomadora de assegurar integridade de dados e informações dos serviços
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-DISPONIBILIDADE:
+    reading: prestadora verifica na avaliação capacidade da tomadora de assegurar disponibilidade de dados e informações dos serviços
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-DIL-RECUPERACAO:
+    reading: prestadora verifica na avaliação capacidade da tomadora de assegurar recuperação de dados e informações dos serviços
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      avaliacao: C-DILIGENCIA
+  F-PROCEDIMENTOS-PRE-DURANTE:
+    reading: contrato possui procedimentos mínimos implementados antes da contratação e mantidos durante prestação
+    roles:
+      contrato: C-CONTRATO
+  F-GOVERNANCA-RISCO-COMPATIVEL:
+    reading: contrato possui práticas de governança e gestão de riscos compatíveis com exposições da contratação
+    roles:
+      contrato: C-CONTRATO
+  F-CAPACIDADE-GESTAO:
+    reading: prestadora possui recursos e competências para gestão contratual, análise de informações e uso dos recursos de monitoramento
+    roles:
+      prestadora: C-PRESTADORA
+  F-PROCEDIMENTOS-COMPATIVEIS:
+    reading: procedimento é compatível com natureza, porte, complexidade, criticidade, relevância, estrutura, risco e modelo da tomadora
+    roles:
+      procedimento: C-PROCEDIMENTO
+  F-DOCUMENTADO:
+    reading: procedimento e informações da verificação estão documentados
+    roles:
+      procedimento: C-PROCEDIMENTO
+  F-ATUALIZADO-PERMANENTE:
+    reading: procedimento e informações da verificação são mantidos permanentemente atualizados
+    roles:
+      procedimento: C-PROCEDIMENTO
+  F-RECURSO-CONTEXTO:
+    reading: recurso de gestão é provido à prestadora pela tomadora para os serviços
+    roles:
+      recurso: C-RECURSO-GESTAO
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-ACESSO-DISPONIBILIDADE:
+    reading: recurso oferece acesso da prestadora a dados e informações de disponibilidade em plataformas ou sistemas eletrônicos da
+      tomadora
+    roles:
+      recurso: C-RECURSO-GESTAO
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-CRITERIO-PRESTADORA-ALTERNATIVO:
+    reading: prestadora escolhe a via alternativa de verificação da capacidade na avaliação
+    roles:
+      prestadora: C-PRESTADORA
+      avaliacao: C-DILIGENCIA
+  F-ADERENCIA-CERTIFICACAO-COMPROVADA:
+    reading: capacidade da tomadora é verificada na avaliação por aderência comprovada às certificações exigidas
+    roles:
+      avaliacao: C-DILIGENCIA
+      tomadora: C-TOMADORA
+  F-CAPACIDADE-ATESTADA-AUDITORIA:
+    reading: capacidade da tomadora é atestada na avaliação mediante auditoria independente
+    roles:
+      avaliacao: C-DILIGENCIA
+      tomadora: C-TOMADORA
+  F-CLAUSULA-OBJETO:
+    reading: contrato prevê o objeto contratual
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-PAPEIS:
+    reading: contrato prevê papéis e responsabilidades das partes
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-REMUNERACAO:
+    reading: contrato prevê forma de remuneração entre tomadora e prestadora
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-SEGURANCA-DADOS:
+    reading: contrato prevê medidas de segurança da recepção e armazenamento pela tomadora dos dados de serviços ofertados e fornecidos
+      pelos clientes
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ACESSO-PRESTADORA:
+    reading: contrato prevê acesso da prestadora aos itens enumerados no inciso V
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ACESSO-CONFORMIDADE:
+    reading: contrato prevê acesso da prestadora a informações da tomadora para verificar inciso IV e art. 6º
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ACESSO-CERT-REL:
+    reading: contrato prevê acesso da prestadora às informações de certificações e relatórios previstos no art. 7º, II, d/e
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ACESSO-MONITORAMENTO:
+    reading: contrato prevê acesso da prestadora a informações e recursos de gestão adequados ao monitoramento do art. 7º, II, f
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-NOTIFICACAO-TERCEIRO:
+    reading: contrato prevê obrigação de notificação prévia pela tomadora à prestadora sobre terceiro que processe/armazene dados considerados
+      relevantes pela prestadora
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ACESSO-BCB:
+    reading: contrato prevê permissão de acesso do BCB ao contrato, documentação, informações dos serviços e procedimentos/códigos de
+      acesso
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-DETERMINACAO-BCB:
+    reading: contrato prevê possibilidade de medidas pela prestadora em decorrência de determinação do BCB
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INFORMAR-LIMITACOES:
+    reading: contrato prevê obrigação de a tomadora manter a prestadora permanentemente informada de limitações que afetem serviço ou
+      regulação
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-DEMANDAS:
+    reading: contrato prevê procedimentos para tratamento de demandas encaminhadas pelo cliente
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-VEDACAO-COBRANCA:
+    reading: contrato prevê vedação à tomadora de cobrança em seu nome de remuneração por produtos/serviços ofertados pela prestadora
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-CIENCIA-PENALIDADES:
+    reading: contrato prevê declaração de ciência da tomadora quanto a penalidades previstas nas Leis 7.492/1986 e 13.506/2017 por operações
+      privativas ou vedadas por conta própria
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ENCERRAMENTO-ANTECIPADO:
+    reading: contrato prevê causas e consequências de encerramento antecipado
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-VEDACAO-VALORES:
+    reading: contrato prevê vedação à tomadora de pagamentos, recebimentos e depósitos em conta própria de valores relacionados a serviços
+      da prestadora ao cliente
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-VEDACAO-SUBCONTRATACAO:
+    reading: contrato prevê vedação à subcontratação pela tomadora dos serviços do art. 4º
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INFO-NAO-EM-NOME:
+    reading: contrato prevê deveres de ambas as partes informarem ao cliente que tomadora não atua em nome da prestadora para os serviços
+      do art. 4º
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INFO-NAO-AUTORIZADA:
+    reading: contrato prevê obrigação de a tomadora informar ao cliente que não é autorizada pelo BCB quando aplicável
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ESCLARECIMENTOS:
+    reading: contrato prevê responsabilidades por esclarecimentos sobre serviços, portabilidade e cessão previstas nas alíneas do inciso
+      III
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INFO-SERVICO:
+    reading: contrato prevê esclarecimentos sobre serviços prestados, inclusive se contrato encerrado, observado § 6º
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INFO-PORTABILIDADE:
+    reading: contrato prevê esclarecimentos sobre procedimentos para portabilidade dos créditos contratados com prestadora conforme
+      interesse do cliente
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INFO-CESSAO:
+    reading: contrato prevê esclarecimentos em cessão sobre exercício de direitos, identificação e contato do cessionário e eventual
+      relação mantida com prestadora
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-COMPARTILHAMENTO:
+    reading: contrato prevê compartilhamento de dados e informações de clientes e serviços necessários às responsabilidades do Capítulo
+      V
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-OBRIGACOES-TOMADORA:
+    reading: contrato prevê deveres da tomadora das alíneas a e b
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INSUMOS-KYC:
+    reading: contrato prevê dever de a tomadora prover informações para identificação, qualificação, perfil de risco, fraude e PLD-FT
+      sob responsabilidade da prestadora
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-INFO-TARIFA:
+    reading: contrato prevê dever da tomadora de prestar ao cliente informações claras e precisas sobre cobrança de tarifas da prestadora
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-ACESSO-REGIME:
+    reading: contrato prevê dever de a tomadora conceder pleno acesso do responsável pelo regime aos contratos, acordos, documentação,
+      informações e procedimentos/códigos em sua posse, no caso de regime de resolução
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-AVISO-REGIME:
+    reading: contrato prevê dever de notificar responsável pelo regime da intenção de interrupção com pelo menos 30 dias de antecedência
+      da data prevista
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-EXTENSAO-REGIME:
+    reading: contrato prevê dever da tomadora de aceitar eventual pedido do responsável pelo regime de prazo adicional de 30 dias para
+      interrupção
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-AVISO-INADIMPLEMENTO:
+    reading: contrato prevê aplicação da notificação prévia também quando interrupção motivada por descumprimento da remuneração pactuada
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-CONTINUIDADE-ENCERRAMENTO:
+    reading: contrato prevê previsão de continuidade ou não dos serviços ao cliente pela prestadora em encerramento da relação contratual
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-TRANSPARENCIA-ENCERRAMENTO:
+    reading: contrato prevê dever de a tomadora esclarecer ao cliente as consequências da continuidade ou não da prestação em encerramento
+    roles:
+      contrato: C-CONTRATO
+  F-CLAUSULA-OPCAO-ENCERRAMENTO:
+    reading: contrato prevê opção de o cliente encerrar relacionamento, no que couber, com prestadora ou tomadora
+    roles:
+      contrato: C-CONTRATO
+  F-OBJETO-ATENDIMENTO-CORRESPONDENTE:
+    reading: objeto contratual inclui atendimento pela tomadora em nome da prestadora na forma da regulamentação de correspondentes
+    roles:
+      contrato: C-CONTRATO
+  F-TERCEIRO-CONTEXTO:
+    reading: contratação de terceiro é da tomadora no contexto do contrato com prestadora
+    roles:
+      terceiro: C-TERCEIRIZACAO
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+      contrato: C-CONTRATO
+  F-TERCEIRO-PROCESSA-DADOS-RELEVANTES:
+    reading: terceiro processa ou armazena dados ou informações considerados relevantes pela prestadora
+    roles:
+      terceiro: C-TERCEIRIZACAO
+      prestadora: C-PRESTADORA
+  F-NOTIFICADO-PREVIAMENTE:
+    reading: tomadora notifica a prestadora antes da contratação de terceiro
+    roles:
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+      terceiro: C-TERCEIRIZACAO
+  F-LIMITACAO-CONTEXTO:
+    reading: limitação concerne aos serviços da prestadora executados com a tomadora
+    roles:
+      limitacao: C-LIMITACAO
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-INFORMADA-LIMITACAO:
+    reading: tomadora mantém prestadora permanentemente informada sobre limitação
+    roles:
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+      limitacao: C-LIMITACAO
+  F-TARIFA-SERVICO-PRESTADORA:
+    reading: tarifa se refere a serviço ofertado pela prestadora ao cliente
+    roles:
+      tarifa: C-TARIFA
+      prestadora: C-PRESTADORA
+  F-COBRANCA-PROPRIA:
+    reading: tomadora cobra em seu nome tarifa, comissão ou remuneração por serviço ofertado pela prestadora
+    roles:
+      tomadora: C-TOMADORA
+      tarifa: C-TARIFA
+      prestadora: C-PRESTADORA
+  F-VALOR-PRESTADORA:
+    reading: valor refere-se a serviço prestado pela prestadora ao cliente no contrato
+    roles:
+      valor: C-VALOR-SERVICO
+      prestadora: C-PRESTADORA
+      contrato: C-CONTRATO
+  F-VALOR-PROPRIO-PAGAMENTO:
+    reading: tomadora realiza transação de pagamento em conta própria de valor referente a serviço da prestadora
+    roles:
+      tomadora: C-TOMADORA
+      valor: C-VALOR-SERVICO
+  F-VALOR-PROPRIO-RECEBIMENTO:
+    reading: tomadora realiza recebimento em conta própria de valor referente a serviço da prestadora
+    roles:
+      tomadora: C-TOMADORA
+      valor: C-VALOR-SERVICO
+  F-VALOR-PROPRIO-DEPOSITO:
+    reading: tomadora realiza depósito em conta própria de valor referente a serviço da prestadora
+    roles:
+      tomadora: C-TOMADORA
+      valor: C-VALOR-SERVICO
+  F-SUBCONTRATA-SERVICO:
+    reading: tomadora subcontrata serviço do art. 4º compreendido pelo contrato
+    roles:
+      tomadora: C-TOMADORA
+      servico: C-SERVICO
+  F-PORTABILIDADE-CONTEXTO:
+    reading: pedido concerne operação de crédito originada nos termos do contrato conforme interesse do cliente
+    roles:
+      pedido: C-PORTABILIDADE
+      contrato: C-CONTRATO
+  F-BARREIRA-PORTABILIDADE:
+    reading: relação BaaS serve de barreira ao pedido de portabilidade
+    roles:
+      contrato: C-CONTRATO
+      pedido: C-PORTABILIDADE
+  F-RELEVANCIA-CRITERIOS:
+    reading: parâmetros de relevância de terceirização são contemplados nos critérios de contratação do art. 5º
+    roles:
+      prestadora: C-PRESTADORA
+  F-CLASSIFICACAO-NUVEM-EXISTE:
+    reading: prestadora tem classificação de relevância de serviços de processamento, armazenamento de dados e computação em nuvem
+    roles:
+      prestadora: C-PRESTADORA
+  F-CLASSIFICACAO-NUVEM-CONSIDERADA:
+    reading: prestadora considera a classificação existente de relevância de serviços de processamento/armazenamento/nuvem para parâmetros
+      de notificação
+    roles:
+      prestadora: C-PRESTADORA
+  F-INCIDENTE-CONTEXTO:
+    reading: incidente refere-se a dados e informações dos serviços prestados pela tomadora
+    roles:
+      incidente: C-INCIDENTE
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+  F-INCIDENTE-COMUNICADO:
+    reading: tomadora comunica à prestadora incidente e medidas de prevenção, mitigação e solução
+    roles:
+      incidente: C-INCIDENTE
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+  F-GARANTIA-CONFIABILIDADE:
+    reading: prestadora garante confiabilidade dos serviços de BaaS
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-GARANTIA-INTEGRIDADE:
+    reading: prestadora garante integridade dos serviços de BaaS
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-GARANTIA-DISPONIBILIDADE:
+    reading: prestadora garante disponibilidade dos serviços de BaaS
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-GARANTIA-SEGURANCA:
+    reading: prestadora garante segurança dos serviços de BaaS
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-GARANTIA-SIGILO:
+    reading: prestadora garante sigilo dos serviços de BaaS
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-GARANTIA-REGULACAO:
+    reading: prestadora garante observância da legislação e regulamentação aplicáveis dos serviços de BaaS
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-RESP-TOMADORA-ART9:
+    reading: tomadora assume as responsabilidades do art. 9º na medida aplicável inclusive em ambientes próprios
+    roles:
+      tomadora: C-TOMADORA
+      servico: C-SERVICO
+  F-RESP-KYC:
+    reading: prestadora responde pela política, procedimentos e controles de identificação e qualificação dos clientes e análise do
+      perfil de risco
+    roles:
+      prestadora: C-PRESTADORA
+  F-RESP-FRAUDE:
+    reading: prestadora responde pela política, procedimentos e controles de prevenção de fraudes
+    roles:
+      prestadora: C-PRESTADORA
+  F-RESP-PLD-FT:
+    reading: prestadora responde pela política, procedimentos e controles de prevenção à lavagem de dinheiro e financiamento do terrorismo
+    roles:
+      prestadora: C-PRESTADORA
+  F-TAREFA-CONTEXTO:
+    reading: tarefa acessória é relativa ao serviço prestado por prestadora por intermédio da tomadora
+    roles:
+      tarefa: C-TAREFA-ACESSORIA
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-DELEGA-ACESSORIA:
+    reading: prestadora vale-se da tomadora para executar tarefa acessória
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      tarefa: C-TAREFA-ACESSORIA
+  F-RESPONSABILIDADES-PRESERVADAS:
+    reading: responsabilidades da prestadora permanecem preservadas na execução da tarefa acessória pela tomadora
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      tarefa: C-TAREFA-ACESSORIA
+  F-PROVE-FERRAMENTAS:
+    reading: prestadora provê à tomadora procedimentos, mecanismos e ferramentas para a tarefa acessória
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      tarefa: C-TAREFA-ACESSORIA
+  F-TAREFA-CREDITO:
+    reading: tarefa acessória se refere à oferta, contratação, administração ou cobrança de operações de crédito do art. 4º, IV
+    roles:
+      tarefa: C-TAREFA-ACESSORIA
+  F-SIGILO-BANCARIO-LC105:
+    reading: prestadora observa dever de sigilo bancário da LC 105 ao prover tarefa acessória de crédito
+    roles:
+      prestadora: C-PRESTADORA
+      tarefa: C-TAREFA-ACESSORIA
+  F-DISPONIBILIZA-ACESSO-SCR:
+    reading: prestadora disponibiliza à tomadora acesso ao SCR em tarefa acessória
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      tarefa: C-TAREFA-ACESSORIA
+  F-FORNECE-DADOS-SCR:
+    reading: prestadora fornece à tomadora informações provenientes do SCR em tarefa acessória
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      tarefa: C-TAREFA-ACESSORIA
+  F-COOPERACAO-TOMADORA:
+    reading: prestadora adota mecanismos de cooperação da tomadora na aderência a políticas, procedimentos e controles do art. 10
+    roles:
+      prestadora: C-PRESTADORA
+  F-CREDITO-REGULACAO-CONTROLES:
+    reading: prestadora observa regulamentação de operações de crédito, controles internos e gerenciamento de riscos para o serviço
+    roles:
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-INSTITUICAO-PAPEL-BAAS:
+    reading: instituição atua como prestadora ou tomadora de BaaS
+    roles:
+      instituicao: C-INSTITUICAO
+  F-DIRETOR-DESIGNADO:
+    reading: instituição possui diretor designado como responsável pela observância da resolução
+    roles:
+      instituicao: C-INSTITUICAO
+  F-OUTRAS-FUNCOES:
+    reading: diretor responsável desempenha outras funções na instituição
+    roles:
+      diretor: C-DIRETOR
+      instituicao: C-INSTITUICAO
+  F-SEM-CONFLITO:
+    reading: acúmulo de funções do diretor não configura conflito de interesses
+    roles:
+      diretor: C-DIRETOR
+      instituicao: C-INSTITUICAO
+  F-DIRETOR-INSTITUICAO:
+    reading: diretor é o responsável designado pela instituição
+    roles:
+      diretor: C-DIRETOR
+      instituicao: C-INSTITUICAO
+  F-CANAL-SERVICO:
+    reading: superfície é disponibilizada ao cliente ou relacionada a serviço contratado
+    roles:
+      canal: C-CANAL
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-PRESTADORA-IDENTIFICADA:
+    reading: superfície apresenta identificação da prestadora de forma acessível e visível ao cliente
+    roles:
+      canal: C-CANAL
+      prestadora: C-PRESTADORA
+  F-FLUXO-INFORMACAO:
+    reading: informação é repassada pela tomadora à prestadora e/ou clientes no contexto do serviço do art. 4º
+    roles:
+      informacao: C-INFORMACAO
+      tomadora: C-TOMADORA
+      prestadora: C-PRESTADORA
+  F-QUALIDADE-TEMPESTIVIDADE:
+    reading: prestadora assegura qualidade e tempestividade da informação
+    roles:
+      prestadora: C-PRESTADORA
+      informacao: C-INFORMACAO
+  F-POLITICA-RELACIONAMENTO:
+    reading: prestadora assegura aderência dos serviços BaaS à política institucional de relacionamento com clientes e usuários conforme
+      regulação
+    roles:
+      prestadora: C-PRESTADORA
+  F-TARIFA-CONTEXTO:
+    reading: tarifa refere-se a serviço do art. 4º prestado pela instituição no âmbito de contrato de BaaS
+    roles:
+      tarifa: C-TARIFA
+      prestadora: C-PRESTADORA
+      servico: C-SERVICO
+  F-TARIFA-PERMITIDA:
+    reading: tarifa aplicada é permitida na regulação vigente para instituições autorizadas no serviço
+    roles:
+      tarifa: C-TARIFA
+      servico: C-SERVICO
+  F-TARIFA-INFORMACAO-TOMADORA:
+    reading: prestadora assegura à tomadora informações claras e precisas sobre tarifas cobradas aos clientes
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-DEMANDA-CONTEXTO:
+    reading: demanda de cliente refere-se aos serviços do art. 4º prestados pela prestadora
+    roles:
+      demanda: C-DEMANDA
+      prestadora: C-PRESTADORA
+  F-RESP-DEMANDA:
+    reading: prestadora é responsável pelo atendimento da demanda do cliente
+    roles:
+      prestadora: C-PRESTADORA
+      demanda: C-DEMANDA
+  F-DELEGA-DEMANDA:
+    reading: prestadora vale-se da tomadora para atender demanda de cliente
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+      demanda: C-DEMANDA
+  F-MECANISMO-INSTITUICAO:
+    reading: mecanismo de acompanhamento e controle pertence à instituição
+    roles:
+      mecanismo: C-MECANISMO
+      instituicao: C-INSTITUICAO
+  F-MECANISMOS-INSTITUIDOS:
+    reading: instituição institui mecanismos de acompanhamento e controle para a efetividade da resolução
+    roles:
+      instituicao: C-INSTITUICAO
+  F-MEC-PROCESSOS:
+    reading: mecanismo possui processos e testes definidos
+    roles:
+      mecanismo: C-MECANISMO
+  F-MEC-TRILHAS:
+    reading: mecanismo possui trilhas de auditoria definidas
+    roles:
+      mecanismo: C-MECANISMO
+  F-MEC-METRICAS:
+    reading: mecanismo possui métricas e indicadores adequados definidos
+    roles:
+      mecanismo: C-MECANISMO
+  F-DEFICIENCIA-MECANISMO:
+    reading: deficiência encontra-se relacionada à aplicação do mecanismo de acompanhamento e controle
+    roles:
+      deficiencia: C-DEFICIENCIA
+      mecanismo: C-MECANISMO
+  F-DEFICIENCIA-IDENTIFICADA:
+    reading: instituição identifica deficiência relativa ao mecanismo
+    roles:
+      instituicao: C-INSTITUICAO
+      deficiencia: C-DEFICIENCIA
+  F-DEFICIENCIA-CORRIGIDA:
+    reading: instituição corrige deficiência relativa ao mecanismo
+    roles:
+      instituicao: C-INSTITUICAO
+      deficiencia: C-DEFICIENCIA
+  F-AUDITORIA-INSTITUICAO:
+    reading: auditoria interna pertence à instituição
+    roles:
+      auditoria: C-AUDITORIA-INTERNA
+      instituicao: C-INSTITUICAO
+  F-TESTE-ANUAL:
+    reading: mecanismo é submetido a testes periódicos de frequência mínima anual pela auditoria interna da instituição
+    roles:
+      mecanismo: C-MECANISMO
+      auditoria: C-AUDITORIA-INTERNA
+  F-CONTROLE-QUALIDADE:
+    reading: prestadora institui mecanismos de controle da qualidade da atuação da tomadora
+    roles:
+      prestadora: C-PRESTADORA
+  F-INDICADORES-ATENDIMENTO:
+    reading: prestadora considera indicadores de qualidade de atendimento, inclusive demandas e reclamações registradas
+    roles:
+      prestadora: C-PRESTADORA
+  F-PARAMETROS-SLA:
+    reading: prestadora considera parâmetros de acordos de nível de serviço dos sistemas utilizados ou integrados pela tomadora
+    roles:
+      prestadora: C-PRESTADORA
+  F-CRITERIO-INDICADORES:
+    reading: indicadores e medidas do art. 18 estão contemplados nos critérios de contratação do art. 5º da prestadora
+    roles:
+      prestadora: C-PRESTADORA
+  F-CONTROLE-QUALIDADE-CONTRATUAL:
+    reading: mecanismos de controle da qualidade são formalizados no contrato de BaaS
+    roles:
+      contrato: C-CONTRATO
+  F-MEDIDAS-IRREGULARIDADE:
+    reading: contrato prevê medidas por irregularidades ou inobservância dos padrões dos indicadores, incluindo possibilidade de suspensão
+      e encerramento antecipado em casos graves
+    roles:
+      contrato: C-CONTRATO
+  F-TIPO-COOPERATIVA:
+    reading: entidade é cooperativa de crédito
+    roles:
+      entidade: C-INSTITUICAO-CANDIDATA
+  F-TIPO-ARRENDAMENTO:
+    reading: entidade é sociedade de arrendamento mercantil
+    roles:
+      entidade: C-INSTITUICAO-CANDIDATA
+  F-TIPO-CONFEDERACAO:
+    reading: entidade é confederação de serviço constituída por cooperativas centrais de crédito
+    roles:
+      entidade: C-INSTITUICAO-CANDIDATA
+  F-TIPO-CONSORCIO:
+    reading: entidade é administradora de consórcio
+    roles:
+      entidade: C-INSTITUICAO-CANDIDATA
+  F-ATUA-PRESTADORA:
+    reading: entidade atua como instituição prestadora de BaaS
+    roles:
+      entidade: C-INSTITUICAO-CANDIDATA
+  F-ATUA-TOMADORA:
+    reading: entidade atua como entidade tomadora de BaaS
+    roles:
+      entidade: C-INSTITUICAO-CANDIDATA
+  F-CONTRATO-VIGENTE:
+    reading: contrato BaaS encontra-se vigente
+    roles:
+      contrato: C-CONTRATO
+  F-INFO-TOMADORA-BCB:
+    reading: prestadora mantém informações da tomadora contratada atualizadas perante o BCB na forma definida na regulamentação vigente
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-INFO-TOMADORA-SITE:
+    reading: prestadora mantém informações atualizadas da tomadora em seu sítio eletrônico, em formato legível e lugar visível, com
+      identificação e informações dos serviços
+    roles:
+      prestadora: C-PRESTADORA
+      tomadora: C-TOMADORA
+  F-DOC-PROCEDIMENTOS-CONTRATO:
+    reading: documentação dos procedimentos refere-se ao contrato
+    roles:
+      documentacao: C-DOCUMENTACAO-PROCEDIMENTOS
+      contrato: C-CONTRATO
+  F-INSTITUICAO-CONTRATO:
+    reading: instituição é parte ou responsável pela guarda do contrato de prestação de BaaS
+    roles:
+      instituicao: C-INSTITUICAO
+      contrato: C-CONTRATO
+  F-REGISTRO-APLICACAO:
+    reading: registro refere-se a uma aplicação dos mecanismos do Capítulo VII pela instituição
+    roles:
+      registro: C-REGISTRO-CONTROLE
+      instituicao: C-INSTITUICAO
+  F-DOC-RETIDO-5:
+    reading: instituição mantém à disposição do BCB documentação de procedimentos pelo prazo mínimo de cinco anos contado da extinção
+      do contrato
+    roles:
+      instituicao: C-INSTITUICAO
+      documentacao: C-DOCUMENTACAO-PROCEDIMENTOS
+      contrato: C-CONTRATO
+  F-CONTRATO-RETIDO-5:
+    reading: instituição mantém à disposição do BCB o contrato pelo prazo mínimo de cinco anos contado da sua extinção
+    roles:
+      instituicao: C-INSTITUICAO
+      contrato: C-CONTRATO
+  F-REGISTRO-RETIDO-10:
+    reading: instituição mantém à disposição do BCB registro pelo prazo mínimo de dez anos contado de cada aplicação do mecanismo
+    roles:
+      instituicao: C-INSTITUICAO
+      registro: C-REGISTRO-CONTROLE
+  F-CONTRATO-VIGENTE-ENTRADA:
+    reading: contrato de serviços abrangidos estava vigente na entrada em vigor da resolução
+    roles:
+      contrato: C-CONTRATO
+  F-INSTITUICAO-ADEQUADA-PRAZO:
+    reading: instituição adequa-se quanto ao contrato abrangido à regulamentação até 31/12/2026
+    roles:
+      instituicao: C-INSTITUICAO
+      contrato: C-CONTRATO
+  F-DECISAO-PARTE-CONTRATO:
+    reading: decisão fundamentada do BCB refere-se a contrato da prestadora parte
+    roles:
+      decisao: C-DETERMINACAO-BCB
+      prestadora: C-PRESTADORA
+      contrato: C-CONTRATO
+  F-MANIFESTACAO-PRECEDE:
+    reading: manifestação da prestadora parte no contrato precede a decisão do BCB
+    roles:
+      prestadora: C-PRESTADORA
+      decisao: C-DETERMINACAO-BCB
+formulations:
+  RC16-art-4-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-ESCOPO-NAO-VAZIO
+        bindings:
+          contrato: c
+      - op: fact
+        fact: F-ESCOPO-SOMENTE-ART4
+        bindings:
+          contrato: c
+    completeness: partial
+    limitations:
+    - A classificação de serviços inovadores e atos complementares é externa ao modelo; não se presume que a lista esteja congelada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-02.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-4-par-1-inc-I-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-AUTORIZACAO-SERVICO
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: structured-draft
+    limitations:
+    - Autorização efetiva depende de evidência regulatória vigente.
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-4-par-1-inc-I-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-SERVICO-ROL-SEGMENTO
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: structured-draft
+    limitations:
+    - Condição do rol exaustivo e enquadramento do segmento precisam ser demonstrados; não se assume rol para todo segmento.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SERVICO-PRESTADORA
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-SEGMENTO-ROL-EXAUSTIVO
+        bindings:
+          prestadora: p
+  RC16-art-4-par-1-inc-I-al-c-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-LEGISLACAO-SERVICO-OBSERVADA
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - É uma referência normativa externa; obrigações concretas das demais normas não foram traduzidas.
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-4-par-1-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PRESTADORA-INSTITUICAO-ART1
+        bindings:
+          prestadora: p
+      - op: fact
+        fact: F-AUTORIZACAO-SERVICO
+        bindings:
+          prestadora: p
+          servico: s
+      - op: implies
+        antecedent:
+          op: fact
+          fact: F-SEGMENTO-ROL-EXAUSTIVO
+          bindings:
+            prestadora: p
+        consequent:
+          op: fact
+          fact: F-SERVICO-ROL-SEGMENTO
+          bindings:
+            prestadora: p
+            servico: s
+      - op: fact
+        fact: F-LEGISLACAO-SERVICO-OBSERVADA
+        bindings:
+          prestadora: p
+          servico: s
+    completeness: partial
+    limitations:
+    - As normas de segmento e autorizações precisam de resolução e evidência independentes.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-4-par-1-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-CANAL-ELETRONICO-INTEGRADO
+        bindings:
+          prestadora: p
+          tomadora: t
+          servico: s
+      - op: fact
+        fact: F-PROCEDIMENTO-CONTRATUAL-OBSERVADO
+        bindings:
+          prestadora: p
+          tomadora: t
+          servico: s
+    completeness: partial
+    limitations:
+    - Não define arquitetura técnica única nem resolve toda a regulação aplicável ao canal.
+    when:
+      op: fact
+      fact: F-SERVICO-PARTES
+      bindings:
+        prestadora: p
+        tomadora: t
+        servico: s
+  RC16-art-4-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-CONTA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    - kind: forall
+      variable: c
+      concept: C-CLIENTE
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-CONTA-TITULARIDADE
+      bindings:
+        conta: a
+        cliente: c
+        prestadora: p
+    completeness: structured-draft
+    limitations:
+    - Relação conta-serviço-cliente e titularidade são fatos separados; não se assume identidade pela ausência de dados.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-CONTA-SERVICO
+        bindings:
+          conta: a
+          servico: s
+          cliente: c
+          prestadora: p
+      - op: fact
+        fact: F-SERVICO-INC-I
+        bindings:
+          servico: s
+  RC16-art-4-par-3-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-COMPATIBILIDADE-ARRANJO
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - A compatibilidade exige resolver as normas do arranjo e do serviço; nenhum teste universal é definido.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-03.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SERVICO-PRESTADORA
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-SERVICO-INC-II
+        bindings:
+          servico: s
+  RC16-art-4-par-4-base:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TRANSACAO
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    - kind: forall
+      variable: c
+      concept: C-CLIENTE
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: any
+      operands:
+      - op: fact
+        fact: F-ORIGEM-CONTA-CLIENTE
+        bindings:
+          transacao: t
+          cliente: c
+          prestadora: p
+      - op: fact
+        fact: F-DESTINO-CONTA-CLIENTE
+        bindings:
+          transacao: t
+          cliente: c
+          prestadora: p
+    completeness: structured-draft
+    limitations:
+    - O disjuntivo preserva origem ou destino; a comprovação dos extremos e o alcance do termo exclusivamente requerem revisão contextual.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TRANSACAO-CONTEXTO
+        bindings:
+          transacao: t
+          servico: s
+          cliente: c
+          prestadora: p
+      - op: fact
+        fact: F-SERVICO-INC-II
+        bindings:
+          servico: s
+  RC16-art-4-par-5-base:
+    quantifiers:
+    - kind: forall
+      variable: o
+      concept: C-OPERACAO-CREDITO
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    - kind: forall
+      variable: c
+      concept: C-CLIENTE
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-CLIENTE-DEVEDOR
+      bindings:
+        cliente: c
+        operacao: o
+        prestadora: p
+    completeness: structured-draft
+    limitations:
+    - Os fatos são predicados declarados; não demonstram evidência de aplicação nem aprovação jurídica.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-CREDITO-CONTEXTO
+        bindings:
+          operacao: o
+          servico: s
+          cliente: c
+          prestadora: p
+      - op: fact
+        fact: F-SERVICO-INC-IV
+        bindings:
+          servico: s
+  RC16-art-4-par-6-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-OFERTA-BAAS
+      bindings:
+        instituicao: i
+        servico: s
+    completeness: partial
+    limitations:
+    - A classificação negativa do serviço deve ser demonstrada; não é ausência de cadastro.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-02.'
+    when:
+      op: not
+      operand:
+        op: fact
+        fact: F-SERVICO-ESPECIFICADO
+        bindings:
+          servico: s
+  RC16-art-5-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-INSTITUICAO
+    assertion:
+      op: fact
+      fact: F-POLITICAS-RISCO-BAAS
+      bindings:
+        instituicao: x
+    completeness: partial
+    limitations:
+    - Não demonstra efetividade do gerenciamento de riscos.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-5-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-INSTITUICAO
+    assertion:
+      op: fact
+      fact: F-APROVACAO-ORGAO
+      bindings:
+        instituicao: x
+    completeness: partial
+    limitations:
+    - Órgão competente e inexistência de conselho são fatos externos; a disjunção é condicional, não escolha livre.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: diretoria quando inexistir
+      conselho.'
+  RC16-art-6-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-PROPOSTA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-FORMALIZA-PROPOSTA
+      bindings:
+        prestadora: p
+        proposta: c
+    completeness: partial
+    limitations:
+    - A caracterização de atuação em nome da prestadora é matéria da regulamentação de correspondentes.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-04.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-PROPOSTA
+        bindings:
+          proposta: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-FINALIDADE-CORRESPONDENTE
+        bindings:
+          proposta: c
+  RC16-art-6-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-PROPOSTA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-FORMALIZA-PROPOSTA
+      bindings:
+        prestadora: p
+        proposta: c
+    completeness: partial
+    limitations:
+    - Art. 6º, parágrafo único, é exceção cumulativa e restrita aos incisos II a V; não autoriza automaticamente a contratação. Vigência,
+      escopo e conglomerado exigem comprovação. O texto explicita a categoria do contrato vigente com outra prestadora; a composição
+      do escopo da nova proposta não recebe condição adicional sem revisão.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-PROPOSTA
+        bindings:
+          proposta: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-VIGENTE-OUTRA-VISTA
+        bindings:
+          tomadora: t
+          prestadora: p
+    unless:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TOMADORA-ART1
+        bindings:
+          tomadora: t
+      - op: fact
+        fact: F-MESMO-CONGLOMERADO
+        bindings:
+          prestadora: p
+          tomadora: t
+  RC16-art-6-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-PROPOSTA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-FORMALIZA-PROPOSTA
+      bindings:
+        prestadora: p
+        proposta: c
+    completeness: partial
+    limitations:
+    - Art. 6º, parágrafo único, é exceção cumulativa e restrita aos incisos II a V; não autoriza automaticamente a contratação. Vigência,
+      escopo e conglomerado exigem comprovação. O texto explicita a categoria do contrato vigente com outra prestadora; a composição
+      do escopo da nova proposta não recebe condição adicional sem revisão.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-PROPOSTA
+        bindings:
+          proposta: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-VIGENTE-OUTRA-POUPANCA
+        bindings:
+          tomadora: t
+          prestadora: p
+    unless:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TOMADORA-ART1
+        bindings:
+          tomadora: t
+      - op: fact
+        fact: F-MESMO-CONGLOMERADO
+        bindings:
+          prestadora: p
+          tomadora: t
+  RC16-art-6-inc-IV-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-PROPOSTA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-FORMALIZA-PROPOSTA
+      bindings:
+        prestadora: p
+        proposta: c
+    completeness: partial
+    limitations:
+    - Art. 6º, parágrafo único, é exceção cumulativa e restrita aos incisos II a V; não autoriza automaticamente a contratação. Vigência,
+      escopo e conglomerado exigem comprovação. O texto explicita a categoria do contrato vigente com outra prestadora; a composição
+      do escopo da nova proposta não recebe condição adicional sem revisão.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-PROPOSTA
+        bindings:
+          proposta: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-VIGENTE-OUTRA-PREPAGA
+        bindings:
+          tomadora: t
+          prestadora: p
+    unless:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TOMADORA-ART1
+        bindings:
+          tomadora: t
+      - op: fact
+        fact: F-MESMO-CONGLOMERADO
+        bindings:
+          prestadora: p
+          tomadora: t
+  RC16-art-6-inc-V-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-PROPOSTA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-FORMALIZA-PROPOSTA
+      bindings:
+        prestadora: p
+        proposta: c
+    completeness: partial
+    limitations:
+    - Art. 6º, parágrafo único, é exceção cumulativa e restrita aos incisos II a V; não autoriza automaticamente a contratação. Vigência,
+      escopo e conglomerado exigem comprovação. O texto explicita a categoria do contrato vigente com outra prestadora; a composição
+      do escopo da nova proposta não recebe condição adicional sem revisão.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-PROPOSTA
+        bindings:
+          proposta: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-VIGENTE-OUTRA-POSPAGA
+        bindings:
+          tomadora: t
+          prestadora: p
+    unless:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TOMADORA-ART1
+        bindings:
+          tomadora: t
+      - op: fact
+        fact: F-MESMO-CONGLOMERADO
+        bindings:
+          prestadora: p
+          tomadora: t
+  RC16-art-6-inc-VI-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-PROPOSTA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-FORMALIZA-PROPOSTA
+      bindings:
+        prestadora: p
+        proposta: c
+    completeness: partial
+    limitations:
+    - Não define termos característicos nem limiar de similaridade; a exceção depende cumulativamente de autorização e da regulamentação
+      específica.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-05.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-PROPOSTA
+        bindings:
+          proposta: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-TERMO-SFN-SPB
+        bindings:
+          tomadora: t
+    unless:
+      op: all
+      operands:
+      - op: fact
+        fact: F-REGULADA-TOMADORA
+        bindings:
+          tomadora: t
+      - op: fact
+        fact: F-NOMENCLATURA-REGRA-ESPECIFICA
+        bindings:
+          tomadora: t
+  RC16-art-7-inc-II-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-CONF-CONTRATUAL
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - Profundidade, evidência e suficiência da verificação são critérios externos e pendentes; não presume que a capacidade foi demonstrada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-TRANSFERENCIA-DADOS
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - Profundidade, evidência e suficiência da verificação são critérios externos e pendentes; não presume que a capacidade foi demonstrada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-d-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-CERTIFICACAO
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - Profundidade, evidência e suficiência da verificação são critérios externos e pendentes; não presume que a capacidade foi demonstrada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DILIGENCIA-CONTEXTO
+        bindings:
+          avaliacao: a
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-EXIGE-CERTIFICACAO
+        bindings:
+          prestadora: p
+          tomadora: t
+          avaliacao: a
+  RC16-art-7-inc-II-al-e-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-RELATORIOS
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - Profundidade, evidência e suficiência da verificação são critérios externos e pendentes; não presume que a capacidade foi demonstrada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DILIGENCIA-CONTEXTO
+        bindings:
+          avaliacao: a
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-RELATORIO-EXISTENTE
+        bindings:
+          tomadora: t
+          avaliacao: a
+  RC16-art-7-inc-II-al-f-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-RECURSOS-MONITORAMENTO
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - Profundidade, evidência e suficiência da verificação são critérios externos e pendentes; não presume que a capacidade foi demonstrada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-g-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-QUALIDADE-ACESSOS
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - Profundidade, evidência e suficiência da verificação são critérios externos e pendentes; não presume que a capacidade foi demonstrada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-h-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-CAPACIDADE-FIN-TECNICA
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - Profundidade, evidência e suficiência da verificação são critérios externos e pendentes; não presume que a capacidade foi demonstrada.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-c-confidentiality:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-CONFIDENCIALIDADE
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - O predicado é a verificação de capacidade para a dimensão nomeada; não prova propriedade técnica real.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-c-integrity:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-INTEGRIDADE
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - O predicado é a verificação de capacidade para a dimensão nomeada; não prova propriedade técnica real.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-c-availability:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-DISPONIBILIDADE
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - O predicado é a verificação de capacidade para a dimensão nomeada; não prova propriedade técnica real.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-c-recovery:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-DIL-RECUPERACAO
+      bindings:
+        prestadora: p
+        tomadora: t
+        avaliacao: a
+    completeness: partial
+    limitations:
+    - O predicado é a verificação de capacidade para a dimensão nomeada; não prova propriedade técnica real.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-inc-II-al-c-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DIL-CONFIDENCIALIDADE
+        bindings:
+          prestadora: p
+          tomadora: t
+          avaliacao: a
+      - op: fact
+        fact: F-DIL-INTEGRIDADE
+        bindings:
+          prestadora: p
+          tomadora: t
+          avaliacao: a
+      - op: fact
+        fact: F-DIL-DISPONIBILIDADE
+        bindings:
+          prestadora: p
+          tomadora: t
+          avaliacao: a
+      - op: fact
+        fact: F-DIL-RECUPERACAO
+        bindings:
+          prestadora: p
+          tomadora: t
+          avaliacao: a
+    completeness: partial
+    limitations:
+    - As quatro dimensões precisam de evidências distintas e critérios revisados.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: fact
+      fact: F-DILIGENCIA-CONTEXTO
+      bindings:
+        avaliacao: a
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-7-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-PROCEDIMENTOS-PRE-DURANTE
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - As dimensões mínimas são detalhadas nos incisos; a ordem temporal depende de evidência.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: antes da contratação e
+      durante prestação.'
+  RC16-art-7-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-GOVERNANCA-RISCO-COMPATIVEL
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Não fixa critérios ou limiares de compatibilidade.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-11.'
+  RC16-art-7-par-3-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-CAPACIDADE-GESTAO
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - Suficiência da capacidade não é decidida pelo modelo.
+  RC16-art-7-par-4-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PROCEDIMENTO
+    assertion:
+      op: fact
+      fact: F-PROCEDIMENTOS-COMPATIVEIS
+      bindings:
+        procedimento: x
+    completeness: partial
+    limitations:
+    - Perfil e compatibilidade exigem avaliação contextual.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-11.'
+  RC16-art-7-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PROCEDIMENTO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DOCUMENTADO
+        bindings:
+          procedimento: x
+      - op: fact
+        fact: F-ATUALIZADO-PERMANENTE
+        bindings:
+          procedimento: x
+    completeness: partial
+    limitations:
+    - Não se inventa intervalo periódico para a atualização permanente.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: permanentemente.'
+  RC16-art-7-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: r
+      concept: C-RECURSO-GESTAO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: fact
+      fact: F-ACESSO-DISPONIBILIDADE
+      bindings:
+        recurso: r
+        prestadora: p
+        tomadora: t
+    completeness: structured-draft
+    limitations:
+    - Os fatos são predicados declarados; não demonstram evidência de aplicação nem aprovação jurídica.
+    when:
+      op: fact
+      fact: F-RECURSO-CONTEXTO
+      bindings:
+        recurso: r
+        prestadora: p
+        tomadora: t
+  RC16-art-7-par-5-base:
+    quantifiers:
+    - kind: forall
+      variable: a
+      concept: C-DILIGENCIA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    assertion:
+      op: any
+      operands:
+      - op: fact
+        fact: F-ADERENCIA-CERTIFICACAO-COMPROVADA
+        bindings:
+          avaliacao: a
+          tomadora: t
+      - op: fact
+        fact: F-CAPACIDADE-ATESTADA-AUDITORIA
+        bindings:
+          avaliacao: a
+          tomadora: t
+    completeness: partial
+    limitations:
+    - É faculdade a critério da prestadora, não obrigação de obter certificação ou auditoria; escopo e suficiência exigem revisão.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-06.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DILIGENCIA-CONTEXTO
+        bindings:
+          avaliacao: a
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-CRITERIO-PRESTADORA-ALTERNATIVO
+        bindings:
+          prestadora: p
+          avaliacao: a
+  RC16-art-8-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-OBJETO
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-PAPEIS
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-REMUNERACAO
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-IV-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-SEGURANCA-DADOS
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-V-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ACESSO-PRESTADORA
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-8-inc-V-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ACESSO-CONFORMIDADE
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-V-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ACESSO-CERT-REL
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-V-al-c-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ACESSO-MONITORAMENTO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-VI-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-NOTIFICACAO-TERCEIRO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: relevância considerada
+      pela prestadora.'
+  RC16-art-8-inc-VII-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ACESSO-BCB
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-VIII-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-DETERMINACAO-BCB
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-IX-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INFORMAR-LIMITACOES
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-8-inc-X-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-DEMANDAS
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-XI-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-VEDACAO-COBRANCA
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-8-inc-XII-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-CIENCIA-PENALIDADES
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-XIII-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ENCERRAMENTO-ANTECIPADO
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+  RC16-art-8-inc-XIV-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-VEDACAO-VALORES
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-8-inc-XV-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-VEDACAO-SUBCONTRATACAO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre conteúdo da cláusula; não afirma execução, suficiência da redação ou conformidade material.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-8-par-2-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INFO-NAO-EM-NOME
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+  RC16-art-8-par-2-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INFO-NAO-AUTORIZADA
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: conforme o caso.'
+  RC16-art-8-par-2-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ESCLARECIMENTOS
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-8-par-2-inc-III-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INFO-SERVICO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: art. 8 §6.'
+  RC16-art-8-par-2-inc-III-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INFO-PORTABILIDADE
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: conforme interesse do cliente.'
+  RC16-art-8-par-2-inc-III-al-c-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INFO-CESSAO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: quando houver cessão de
+      crédito.'
+  RC16-art-8-par-2-inc-IV-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-COMPARTILHAMENTO
+      bindings:
+        contrato: x
+    completeness: structured-draft
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+  RC16-art-8-par-2-inc-V-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-OBRIGACOES-TOMADORA
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-09.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-8-par-2-inc-V-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INSUMOS-KYC
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-09.'
+  RC16-art-8-par-2-inc-V-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-INFO-TARIFA
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-09.'
+  RC16-art-8-par-6-inc-I-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-ACESSO-REGIME
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: regime de resolução.'
+  RC16-art-8-par-6-inc-I-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-AVISO-REGIME
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-16.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: regime de resolução.'
+  RC16-art-8-par-6-inc-I-al-b-item-1-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-EXTENSAO-REGIME
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-16.'
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: pedido do responsável pelo
+      regime.'
+  RC16-art-8-par-6-inc-I-al-b-item-2-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-AVISO-INADIMPLEMENTO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-16.'
+  RC16-art-8-par-6-inc-II-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-CONTINUIDADE-ENCERRAMENTO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: encerramento.'
+  RC16-art-8-par-6-inc-II-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-TRANSPARENCIA-ENCERRAMENTO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: encerramento.'
+  RC16-art-8-par-6-inc-II-al-c-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CLAUSULA-OPCAO-ENCERRAMENTO
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - Predicado sobre presença e conteúdo normativo da cláusula condicionada; não verifica a ocorrência do evento nem execução.
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: encerramento; no que couber.'
+  RC16-art-8-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-OBJETO-ATENDIMENTO-CORRESPONDENTE
+      bindings:
+        contrato: x
+    completeness: partial
+    limitations:
+    - A caracterização de atuação em nome é questão interpretativa; afirmação descreve o objeto proibido.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-04.'
+  RC16-art-8-inc-VI-embedded:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: z
+      concept: C-TERCEIRIZACAO
+    assertion:
+      op: fact
+      fact: F-NOTIFICADO-PREVIAMENTE
+      bindings:
+        tomadora: t
+        prestadora: p
+        terceiro: z
+    completeness: partial
+    limitations:
+    - Obrigação a prever em contrato, modelada separadamente da presença da cláusula; relevância depende da avaliação da prestadora
+      e art. 8º, §4º.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TERCEIRO-CONTEXTO
+        bindings:
+          terceiro: z
+          tomadora: t
+          prestadora: p
+          contrato: c
+      - op: fact
+        fact: F-TERCEIRO-PROCESSA-DADOS-RELEVANTES
+        bindings:
+          terceiro: z
+          prestadora: p
+  RC16-art-8-inc-IX-embedded:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: l
+      concept: C-LIMITACAO
+    assertion:
+      op: fact
+      fact: F-INFORMADA-LIMITACAO
+      bindings:
+        tomadora: t
+        prestadora: p
+        limitacao: l
+    completeness: partial
+    limitations:
+    - Não fixa frequência de atualização ou protocolo; obrigação a prever contratualmente.
+    when:
+      op: fact
+      fact: F-LIMITACAO-CONTEXTO
+      bindings:
+        limitacao: l
+        prestadora: p
+        tomadora: t
+  RC16-art-8-inc-XI-embedded:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: v
+      concept: C-TARIFA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-COBRANCA-PROPRIA
+      bindings:
+        tomadora: t
+        tarifa: v
+        prestadora: p
+    completeness: structured-draft
+    limitations:
+    - Vedação a prever contratualmente; não se confunde com remuneração entre as partes.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-TARIFA-SERVICO-PRESTADORA
+        bindings:
+          tarifa: v
+          prestadora: p
+  RC16-art-8-inc-XIV-payment:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: v
+      concept: C-VALOR-SERVICO
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-VALOR-PROPRIO-PAGAMENTO
+      bindings:
+        tomadora: t
+        valor: v
+    completeness: structured-draft
+    limitations:
+    - Vedação a prever contratualmente; a identificação do valor e da conta própria precisa de evidência.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-VALOR-PRESTADORA
+        bindings:
+          valor: v
+          prestadora: p
+          contrato: c
+  RC16-art-8-inc-XIV-receipt:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: v
+      concept: C-VALOR-SERVICO
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-VALOR-PROPRIO-RECEBIMENTO
+      bindings:
+        tomadora: t
+        valor: v
+    completeness: structured-draft
+    limitations:
+    - Vedação a prever contratualmente; a identificação do valor e da conta própria precisa de evidência.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-VALOR-PRESTADORA
+        bindings:
+          valor: v
+          prestadora: p
+          contrato: c
+  RC16-art-8-inc-XIV-deposit:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: v
+      concept: C-VALOR-SERVICO
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-VALOR-PROPRIO-DEPOSITO
+      bindings:
+        tomadora: t
+        valor: v
+    completeness: structured-draft
+    limitations:
+    - Vedação a prever contratualmente; a identificação do valor e da conta própria precisa de evidência.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-VALOR-PRESTADORA
+        bindings:
+          valor: v
+          prestadora: p
+          contrato: c
+  RC16-art-8-inc-XV-embedded:
+    quantifiers:
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-SUBCONTRATA-SERVICO
+      bindings:
+        tomadora: t
+        servico: s
+    completeness: structured-draft
+    limitations:
+    - Não confundir subcontratação do serviço do art. 4º com processamento/armazenamento de dados previsto no inciso VI.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-SERVICO-CONTRATO
+        bindings:
+          contrato: c
+          servico: s
+      - op: fact
+        fact: F-SERVICO-ESPECIFICADO
+        bindings:
+          servico: s
+  RC16-art-8-par-3-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    - kind: forall
+      variable: s
+      concept: C-PORTABILIDADE
+    assertion:
+      op: fact
+      fact: F-BARREIRA-PORTABILIDADE
+      bindings:
+        contrato: c
+        pedido: s
+    completeness: partial
+    limitations:
+    - Não se estabelece definição completa de barreira indevida.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-08.'
+    when:
+      op: fact
+      fact: F-PORTABILIDADE-CONTEXTO
+      bindings:
+        pedido: s
+        contrato: c
+  RC16-art-8-par-4-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-RELEVANCIA-CRITERIOS
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - Critérios concretos de relevância são externos ao modelo.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-07.'
+  RC16-art-8-par-4-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-CLASSIFICACAO-NUVEM-CONSIDERADA
+      bindings:
+        prestadora: p
+    completeness: partial
+    limitations:
+    - Não obriga criar classificação inexistente; critérios adotados dependem da regulamentação aplicável.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-07.'
+    when:
+      op: fact
+      fact: F-CLASSIFICACAO-NUVEM-EXISTE
+      bindings:
+        prestadora: p
+  RC16-art-8-par-5-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INCIDENTE
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-INCIDENTE-COMUNICADO
+      bindings:
+        incidente: i
+        tomadora: t
+        prestadora: p
+    completeness: structured-draft
+    limitations:
+    - Não se fixa prazo de comunicação ou taxonomia de incidentes não previstos no recorte.
+    when:
+      op: fact
+      fact: F-INCIDENTE-CONTEXTO
+      bindings:
+        incidente: i
+        tomadora: t
+        prestadora: p
+  RC16-art-9-caput-reliability:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-GARANTIA-CONFIABILIDADE
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - O predicado descreve a dimensão de responsabilidade; não define métrica ou critério suficiente para demonstrá-la.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-9-caput-integrity:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-GARANTIA-INTEGRIDADE
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - O predicado descreve a dimensão de responsabilidade; não define métrica ou critério suficiente para demonstrá-la.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-9-caput-availability:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-GARANTIA-DISPONIBILIDADE
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - O predicado descreve a dimensão de responsabilidade; não define métrica ou critério suficiente para demonstrá-la.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-9-caput-security:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-GARANTIA-SEGURANCA
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - O predicado descreve a dimensão de responsabilidade; não define métrica ou critério suficiente para demonstrá-la.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-9-caput-confidentiality:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-GARANTIA-SIGILO
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - O predicado descreve a dimensão de responsabilidade; não define métrica ou critério suficiente para demonstrá-la.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-9-caput-regulation:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-GARANTIA-REGULACAO
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - O predicado descreve a dimensão de responsabilidade; não define métrica ou critério suficiente para demonstrá-la.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-9-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-GARANTIA-CONFIABILIDADE
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-GARANTIA-INTEGRIDADE
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-GARANTIA-DISPONIBILIDADE
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-GARANTIA-SEGURANCA
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-GARANTIA-SIGILO
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-GARANTIA-REGULACAO
+        bindings:
+          prestadora: p
+          servico: s
+    completeness: partial
+    limitations:
+    - As propriedades e a regulação aplicável exigem critérios e evidências independentes; o modelo não prova garantia técnica.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: fact
+      fact: F-SERVICO-PRESTADORA
+      bindings:
+        prestadora: p
+        servico: s
+  RC16-art-9-par-unico-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-RESP-TOMADORA-ART9
+      bindings:
+        tomadora: t
+        servico: s
+    completeness: partial
+    limitations:
+    - O alcance de no que couber e os ambientes próprios precisam de revisão por responsabilidade.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-12.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SERVICO-PARTES
+        bindings:
+          prestadora: p
+          tomadora: t
+          servico: s
+      - op: fact
+        fact: F-REGULADA-TOMADORA
+        bindings:
+          tomadora: t
+  RC16-art-10-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-RESP-KYC
+      bindings:
+        prestadora: p
+    completeness: structured-draft
+    limitations:
+    - Responsabilidade da prestadora é distinta da evidência de eficácia do controle.
+  RC16-art-10-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-RESP-FRAUDE
+      bindings:
+        prestadora: p
+    completeness: structured-draft
+    limitations:
+    - Responsabilidade da prestadora é distinta da evidência de eficácia do controle.
+  RC16-art-10-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-RESP-PLD-FT
+      bindings:
+        prestadora: p
+    completeness: structured-draft
+    limitations:
+    - Responsabilidade da prestadora é distinta da evidência de eficácia do controle.
+  RC16-art-10-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-RESP-KYC
+        bindings:
+          prestadora: p
+      - op: fact
+        fact: F-RESP-FRAUDE
+        bindings:
+          prestadora: p
+      - op: fact
+        fact: F-RESP-PLD-FT
+        bindings:
+          prestadora: p
+    completeness: partial
+    limitations:
+    - As obrigações materiais de normas de KYC, fraude e PLD-FT não foram convertidas neste recorte.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-10-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: x
+      concept: C-TAREFA-ACESSORIA
+    assertion:
+      op: fact
+      fact: F-DELEGA-ACESSORIA
+      bindings:
+        prestadora: p
+        tomadora: t
+        tarefa: x
+    completeness: structured-draft
+    limitations:
+    - Faculdade condicionada, não obrigação de delegar nem transferência de responsabilidade.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TAREFA-CONTEXTO
+        bindings:
+          tarefa: x
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-RESPONSABILIDADES-PRESERVADAS
+        bindings:
+          prestadora: p
+          tomadora: t
+          tarefa: x
+  RC16-art-10-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: x
+      concept: C-TAREFA-ACESSORIA
+    assertion:
+      op: fact
+      fact: F-PROVE-FERRAMENTAS
+      bindings:
+        prestadora: p
+        tomadora: t
+        tarefa: x
+    completeness: structured-draft
+    limitations:
+    - O recorte não define mecanismos/ferramentas concretos nem comprova seu uso.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TAREFA-CONTEXTO
+        bindings:
+          tarefa: x
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-DELEGA-ACESSORIA
+        bindings:
+          prestadora: p
+          tomadora: t
+          tarefa: x
+  RC16-art-10-par-3-secrecy:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: x
+      concept: C-TAREFA-ACESSORIA
+    assertion:
+      op: fact
+      fact: F-SIGILO-BANCARIO-LC105
+      bindings:
+        prestadora: p
+        tarefa: x
+    completeness: partial
+    limitations:
+    - Dever de sigilo depende da LC 105 e sua aplicação contextual.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TAREFA-CONTEXTO
+        bindings:
+          tarefa: x
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-TAREFA-CREDITO
+        bindings:
+          tarefa: x
+  RC16-art-10-par-3-scr-access:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: x
+      concept: C-TAREFA-ACESSORIA
+    assertion:
+      op: fact
+      fact: F-DISPONIBILIZA-ACESSO-SCR
+      bindings:
+        prestadora: p
+        tomadora: t
+        tarefa: x
+    completeness: structured-draft
+    limitations:
+    - Conduta proibida explicitada; comprovação de acesso e de origem do dado são fatos distintos.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TAREFA-CONTEXTO
+        bindings:
+          tarefa: x
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-TAREFA-CREDITO
+        bindings:
+          tarefa: x
+  RC16-art-10-par-3-scr-data:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: x
+      concept: C-TAREFA-ACESSORIA
+    assertion:
+      op: fact
+      fact: F-FORNECE-DADOS-SCR
+      bindings:
+        prestadora: p
+        tomadora: t
+        tarefa: x
+    completeness: structured-draft
+    limitations:
+    - Conduta proibida explicitada; comprovação de acesso e de origem do dado são fatos distintos.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TAREFA-CONTEXTO
+        bindings:
+          tarefa: x
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-TAREFA-CREDITO
+        bindings:
+          tarefa: x
+  RC16-art-10-par-3-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: x
+      concept: C-TAREFA-ACESSORIA
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SIGILO-BANCARIO-LC105
+        bindings:
+          prestadora: p
+          tarefa: x
+      - op: not
+        operand:
+          op: fact
+          fact: F-DISPONIBILIZA-ACESSO-SCR
+          bindings:
+            prestadora: p
+            tomadora: t
+            tarefa: x
+      - op: not
+        operand:
+          op: fact
+          fact: F-FORNECE-DADOS-SCR
+          bindings:
+            prestadora: p
+            tomadora: t
+            tarefa: x
+    completeness: partial
+    limitations:
+    - Agregado obrigatório inclui não realização das condutas proibidas. A regulação de sigilo exige revisão.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-TAREFA-CONTEXTO
+        bindings:
+          tarefa: x
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-TAREFA-CREDITO
+        bindings:
+          tarefa: x
+  RC16-art-11-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-COOPERACAO-TOMADORA
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - Aderência efetiva e mecanismos concretos não são demonstrados.
+  RC16-art-12-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-CREDITO-REGULACAO-CONTROLES
+      bindings:
+        prestadora: p
+        servico: s
+    completeness: partial
+    limitations:
+    - Regulamentação externa não decomposta; não prova conformidade com normas de crédito.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SERVICO-PRESTADORA
+        bindings:
+          prestadora: p
+          servico: s
+      - op: fact
+        fact: F-SERVICO-INC-IV
+        bindings:
+          servico: s
+  RC16-art-13-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    assertion:
+      op: fact
+      fact: F-DIRETOR-DESIGNADO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: fact
+      fact: F-INSTITUICAO-PAPEL-BAAS
+      bindings:
+        instituicao: i
+  RC16-art-13-par-unico-base:
+    quantifiers:
+    - kind: forall
+      variable: d
+      concept: C-DIRETOR
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    assertion:
+      op: fact
+      fact: F-OUTRAS-FUNCOES
+      bindings:
+        diretor: d
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Critério de conflito não está formalizado; não presumir ausência na falta de avaliação.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-13.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DIRETOR-INSTITUICAO
+        bindings:
+          diretor: d
+          instituicao: i
+      - op: fact
+        fact: F-SEM-CONFLITO
+        bindings:
+          diretor: d
+          instituicao: i
+  RC16-art-14-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    - kind: forall
+      variable: z
+      concept: C-CANAL
+    assertion:
+      op: fact
+      fact: F-PRESTADORA-IDENTIFICADA
+      bindings:
+        canal: z
+        prestadora: p
+    completeness: partial
+    limitations:
+    - Não define métrica de acessibilidade ou visibilidade; precisa de evidência por superfície.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-14.'
+    when:
+      op: fact
+      fact: F-CANAL-SERVICO
+      bindings:
+        canal: z
+        prestadora: p
+        servico: s
+  RC16-art-14-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INFORMACAO
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-QUALIDADE-TEMPESTIVIDADE
+      bindings:
+        prestadora: p
+        informacao: i
+    completeness: partial
+    limitations:
+    - Qualidade e tempestividade requerem métricas aplicáveis; não se fixa SLA.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-14.'
+    when:
+      op: fact
+      fact: F-FLUXO-INFORMACAO
+      bindings:
+        informacao: i
+        tomadora: t
+        prestadora: p
+  RC16-art-14-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-POLITICA-RELACIONAMENTO
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - A regulação e a política aplicável devem ser consultadas.
+  RC16-art-15-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    - kind: forall
+      variable: v
+      concept: C-TARIFA
+    assertion:
+      op: fact
+      fact: F-TARIFA-PERMITIDA
+      bindings:
+        tarifa: v
+        servico: s
+    completeness: partial
+    limitations:
+    - Tabela regulatória vigente de tarifas precisa de resolução externa.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: fact
+      fact: F-TARIFA-CONTEXTO
+      bindings:
+        tarifa: v
+        prestadora: p
+        servico: s
+  RC16-art-15-par-unico-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-TARIFA-INFORMACAO-TOMADORA
+      bindings:
+        prestadora: p
+        tomadora: t
+    completeness: partial
+    limitations:
+    - Não define métricas de clareza e precisão.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-09.'
+    when:
+      op: fact
+      fact: F-PARTES-CONTRATO
+      bindings:
+        contrato: c
+        prestadora: p
+        tomadora: t
+  RC16-art-16-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: d
+      concept: C-DEMANDA
+    assertion:
+      op: fact
+      fact: F-RESP-DEMANDA
+      bindings:
+        prestadora: p
+        demanda: d
+    completeness: partial
+    limitations:
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: fact
+      fact: F-DEMANDA-CONTEXTO
+      bindings:
+        demanda: d
+        prestadora: p
+  RC16-art-16-par-unico-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: d
+      concept: C-DEMANDA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-DELEGA-DEMANDA
+      bindings:
+        prestadora: p
+        tomadora: t
+        demanda: d
+    completeness: structured-draft
+    limitations:
+    - Faculdade de atendimento por tomadora não exime a prestadora de responsabilidade.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-DEMANDA-CONTEXTO
+        bindings:
+          demanda: d
+          prestadora: p
+      - op: fact
+        fact: F-RESP-DEMANDA
+        bindings:
+          prestadora: p
+          demanda: d
+  RC16-art-17-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    assertion:
+      op: fact
+      fact: F-MECANISMOS-INSTITUIDOS
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Mecanismos devem abranger os incisos; a existência não demonstra efetividade.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: fact
+      fact: F-INSTITUICAO-PAPEL-BAAS
+      bindings:
+        instituicao: i
+  RC16-art-17-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: m
+      concept: C-MECANISMO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEC-PROCESSOS
+        bindings:
+          mecanismo: m
+      - op: fact
+        fact: F-MEC-TRILHAS
+        bindings:
+          mecanismo: m
+    completeness: structured-draft
+    limitations:
+    - Processos, testes e trilhas são artefatos de controle, não prova de eficácia.
+  RC16-art-17-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: m
+      concept: C-MECANISMO
+    assertion:
+      op: fact
+      fact: F-MEC-METRICAS
+      bindings:
+        mecanismo: m
+    completeness: partial
+    limitations:
+    - Adequação das métricas e indicadores não possui limiar único.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+  RC16-art-17-inc-III-detect:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: m
+      concept: C-MECANISMO
+    - kind: forall
+      variable: d
+      concept: C-DEFICIENCIA
+    assertion:
+      op: fact
+      fact: F-DEFICIENCIA-IDENTIFICADA
+      bindings:
+        instituicao: i
+        deficiencia: d
+    completeness: partial
+    limitations:
+    - Sem pressupor prazo ou critério de correção não previsto; a deficiência deve ser identificada e tratada com evidência.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MECANISMO-INSTITUICAO
+        bindings:
+          mecanismo: m
+          instituicao: i
+      - op: fact
+        fact: F-DEFICIENCIA-MECANISMO
+        bindings:
+          deficiencia: d
+          mecanismo: m
+  RC16-art-17-inc-III-correct:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: m
+      concept: C-MECANISMO
+    - kind: forall
+      variable: d
+      concept: C-DEFICIENCIA
+    assertion:
+      op: fact
+      fact: F-DEFICIENCIA-CORRIGIDA
+      bindings:
+        instituicao: i
+        deficiencia: d
+    completeness: partial
+    limitations:
+    - Sem pressupor prazo ou critério de correção não previsto; a deficiência deve ser identificada e tratada com evidência.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MECANISMO-INSTITUICAO
+        bindings:
+          mecanismo: m
+          instituicao: i
+      - op: fact
+        fact: F-DEFICIENCIA-MECANISMO
+        bindings:
+          deficiencia: d
+          mecanismo: m
+  RC16-art-17-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: m
+      concept: C-MECANISMO
+    - kind: forall
+      variable: d
+      concept: C-DEFICIENCIA
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DEFICIENCIA-IDENTIFICADA
+        bindings:
+          instituicao: i
+          deficiencia: d
+      - op: fact
+        fact: F-DEFICIENCIA-CORRIGIDA
+        bindings:
+          instituicao: i
+          deficiencia: d
+    completeness: partial
+    limitations:
+    - O agrupamento não fixa critério de efetividade nem prazos.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MECANISMO-INSTITUICAO
+        bindings:
+          mecanismo: m
+          instituicao: i
+      - op: fact
+        fact: F-DEFICIENCIA-MECANISMO
+        bindings:
+          deficiencia: d
+          mecanismo: m
+  RC16-art-17-par-unico-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: m
+      concept: C-MECANISMO
+    - kind: forall
+      variable: a
+      concept: C-AUDITORIA-INTERNA
+    assertion:
+      op: fact
+      fact: F-TESTE-ANUAL
+      bindings:
+        mecanismo: m
+        auditoria: a
+    completeness: partial
+    limitations:
+    - Frequência mínima anual representada como metadado temporal; o calendário, evidência e teste da periodicidade não são calculados.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MECANISMO-INSTITUICAO
+        bindings:
+          mecanismo: m
+          instituicao: i
+      - op: fact
+        fact: F-AUDITORIA-INSTITUICAO
+        bindings:
+          auditoria: a
+          instituicao: i
+  RC16-art-18-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-CONTROLE-QUALIDADE
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - Efetividade depende de indicadores e parâmetros adequados.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-18-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-INDICADORES-ATENDIMENTO
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - Não define métricas, agregação ou limiar estatístico.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+  RC16-art-18-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-PARAMETROS-SLA
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - Acordos e níveis concretos são contratuais.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+  RC16-art-18-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: x
+      concept: C-PRESTADORA
+    assertion:
+      op: fact
+      fact: F-CRITERIO-INDICADORES
+      bindings:
+        prestadora: x
+    completeness: partial
+    limitations:
+    - A política e sua versão precisam de comprovação.
+  RC16-art-18-par-1-formalize:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CONTROLE-QUALIDADE-CONTRATUAL
+      bindings:
+        contrato: c
+    completeness: partial
+    limitations:
+    - Predicado de cláusula contratual, não autorização automática de medida; gravidade e padrões exigem revisão.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+  RC16-art-18-par-1-measures:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-MEDIDAS-IRREGULARIDADE
+      bindings:
+        contrato: c
+    completeness: partial
+    limitations:
+    - Predicado de cláusula contratual, não autorização automática de medida; gravidade e padrões exigem revisão.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+    - 'Condição de origem preservada na leitura ou metadado, ainda sem predicado de aplicabilidade separado: incluindo possibilidade
+      de suspensão e encerramento em casos graves.'
+  RC16-art-18-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-CONTROLE-QUALIDADE-CONTRATUAL
+        bindings:
+          contrato: c
+      - op: fact
+        fact: F-MEDIDAS-IRREGULARIDADE
+        bindings:
+          contrato: c
+    completeness: partial
+    limitations:
+    - Predicado de cláusula contratual, não autorização automática de medida; gravidade e padrões exigem revisão.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-15.'
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+  RC16-art-19-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: e
+      concept: C-INSTITUICAO-CANDIDATA
+    assertion:
+      op: fact
+      fact: F-ATUA-PRESTADORA
+      bindings:
+        entidade: e
+    completeness: structured-draft
+    limitations:
+    - Tipo institucional deve estar comprovado; a vedação é restrita ao papel de prestadora neste inciso. Outro tipo não implica elegibilidade.
+    when:
+      op: any
+      operands:
+      - op: fact
+        fact: F-TIPO-COOPERATIVA
+        bindings:
+          entidade: e
+      - op: fact
+        fact: F-TIPO-ARRENDAMENTO
+        bindings:
+          entidade: e
+  RC16-art-19-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: e
+      concept: C-INSTITUICAO-CANDIDATA
+    assertion:
+      op: any
+      operands:
+      - op: fact
+        fact: F-ATUA-PRESTADORA
+        bindings:
+          entidade: e
+      - op: fact
+        fact: F-ATUA-TOMADORA
+        bindings:
+          entidade: e
+    completeness: structured-draft
+    limitations:
+    - Os dois papéis estão vedados; tipo desconhecido ou outro tipo não confirma elegibilidade.
+    when:
+      op: any
+      operands:
+      - op: fact
+        fact: F-TIPO-CONFEDERACAO
+        bindings:
+          entidade: e
+      - op: fact
+        fact: F-TIPO-CONSORCIO
+        bindings:
+          entidade: e
+  RC16-art-20-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-INFO-TOMADORA-BCB
+      bindings:
+        prestadora: p
+        tomadora: t
+    completeness: partial
+    limitations:
+    - Forma do reporte depende de regulamentação externa.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-CONTRATO-VIGENTE
+        bindings:
+          contrato: c
+  RC16-art-20-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-INFO-TOMADORA-SITE
+      bindings:
+        prestadora: p
+        tomadora: t
+    completeness: partial
+    limitations:
+    - Não se presume atualização, visibilidade ou legibilidade sem prova do sítio.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-CONTRATO-VIGENTE
+        bindings:
+          contrato: c
+  RC16-art-20-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: t
+      concept: C-TOMADORA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-INFO-TOMADORA-BCB
+        bindings:
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-INFO-TOMADORA-SITE
+        bindings:
+          prestadora: p
+          tomadora: t
+    completeness: partial
+    limitations:
+    - Duas destinações distintas; forma de reporte externo pendente.
+    - O candidato é agrupador; sua formulação representa o recorte indicado, não substitui as partes decomponíveis.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PARTES-CONTRATO
+        bindings:
+          contrato: c
+          prestadora: p
+          tomadora: t
+      - op: fact
+        fact: F-CONTRATO-VIGENTE
+        bindings:
+          contrato: c
+  RC16-art-21-inc-I-al-a-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: d
+      concept: C-DOCUMENTACAO-PROCEDIMENTOS
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-DOC-RETIDO-5
+      bindings:
+        instituicao: i
+        documentacao: d
+        contrato: c
+    completeness: partial
+    limitations:
+    - Período mínimo e evento são metadados; apuração de data, retenções complementares e manutenção à disposição exigem revisão.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-16.'
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-DOC-PROCEDIMENTOS-CONTRATO
+        bindings:
+          documentacao: d
+          contrato: c
+      - op: fact
+        fact: F-INSTITUICAO-CONTRATO
+        bindings:
+          instituicao: i
+          contrato: c
+  RC16-art-21-inc-I-al-b-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-CONTRATO-RETIDO-5
+      bindings:
+        instituicao: i
+        contrato: c
+    completeness: partial
+    limitations:
+    - Período mínimo a partir da extinção; não autoriza descarte automático.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-16.'
+    when:
+      op: fact
+      fact: F-INSTITUICAO-CONTRATO
+      bindings:
+        instituicao: i
+        contrato: c
+  RC16-art-21-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: r
+      concept: C-REGISTRO-CONTROLE
+    assertion:
+      op: fact
+      fact: F-REGISTRO-RETIDO-10
+      bindings:
+        instituicao: i
+        registro: r
+    completeness: partial
+    limitations:
+    - Cada aplicação inicia sua própria contagem; verificar datas, preservação e regras adicionais.
+    - 'Revisão obrigatória das ambiguidades de origem: RC16-A-16.'
+    when:
+      op: fact
+      fact: F-REGISTRO-APLICACAO
+      bindings:
+        registro: r
+        instituicao: i
+  RC16-art-22-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INSTITUICAO
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-INSTITUICAO-ADEQUADA-PRAZO
+      bindings:
+        instituicao: i
+        contrato: c
+    completeness: partial
+    limitations:
+    - O prazo expresso não demonstra conteúdo adequado; a entrada em vigor decorre do art. 25 e publicação DOU; alcance material precisa
+      de revisão.
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-INSTITUICAO-CONTRATO
+        bindings:
+          instituicao: i
+          contrato: c
+      - op: fact
+        fact: F-CONTRATO-VIGENTE-ENTRADA
+        bindings:
+          contrato: c
+  RC16-art-24-par-unico-base:
+    quantifiers:
+    - kind: forall
+      variable: d
+      concept: C-DETERMINACAO-BCB
+    - kind: forall
+      variable: p
+      concept: C-PRESTADORA
+    - kind: forall
+      variable: c
+      concept: C-CONTRATO
+    assertion:
+      op: fact
+      fact: F-MANIFESTACAO-PRECEDE
+      bindings:
+        prestadora: p
+        decisao: d
+    completeness: structured-draft
+    limitations:
+    - Representa sequência de manifestação; não valida o mérito da decisão supervisora.
+    when:
+      op: fact
+      fact: F-DECISAO-PARTE-CONTRATO
+      bindings:
+        decisao: d
+        prestadora: p
+        contrato: c
+temporal:
+  RC16-art-8-par-6-inc-I-al-b-base:
+  - relation: minimum
+    amount: P30D
+    event: Data prevista para interrupção do serviço, contagem retroativa da notificação prévia ao responsável pelo regime
+    date: null
+    evidenceFragment: art-8-par-6-inc-I-al-b
+    note: Antecedência mínima de trinta dias, no regime de resolução. Não fixa calendário operacional.
+  RC16-art-8-par-6-inc-I-al-b-item-1-base:
+  - relation: extension
+    amount: P30D
+    event: Pedido eventual de prazo adicional feito pelo responsável pelo regime para interrupção do serviço
+    date: null
+    evidenceFragment: art-8-par-6-inc-I-al-b-item-1
+    note: Extensão de trinta dias condicionada a pedido eventual do responsável.
+  RC16-art-8-par-6-inc-I-al-b-item-2-base:
+  - relation: minimum
+    amount: P30D
+    event: Data prevista para interrupção motivada pelo descumprimento da remuneração pactuada
+    date: null
+    evidenceFragment: art-8-par-6-inc-I-al-b
+    note: Requisito de notificação prévia continua aplicável ao motivo do item 2; duração vem da alínea b, não do próprio item.
+  RC16-art-17-par-unico-base:
+  - relation: periodicity
+    amount: P1Y
+    event: Testes periódicos dos mecanismos pela auditoria interna da instituição
+    date: null
+    evidenceFragment: art-17-par-unico
+    note: Frequência mínima anual; sem inferir data inicial, ciclo civil ou data específica de vencimento.
+  RC16-art-21-inc-I-base:
+  - relation: minimum
+    amount: P5Y
+    event: Extinção do contrato, eventos especificados nas alíneas a e b
+    date: null
+    evidenceFragment: art-21-inc-I
+    note: Inciso define prazo mínimo, evento inicial é explicitado nas alíneas; não implica permissão de descarte.
+  RC16-art-21-inc-I-al-a-base:
+  - relation: minimum
+    amount: P5Y
+    event: Extinção do contrato associado à documentação de procedimentos do art. 7º §1º
+    date: null
+    evidenceFragment: art-21-inc-I-al-a
+    note: Cinco anos do inciso I; alínea a define o evento inicial.
+  RC16-art-21-inc-I-al-b-base:
+  - relation: minimum
+    amount: P5Y
+    event: Extinção do contrato do art. 8º
+    date: null
+    evidenceFragment: art-21-inc-I-al-b
+    note: Cinco anos do inciso I; alínea b define o evento inicial.
+  RC16-art-21-inc-II-base:
+  - relation: minimum
+    amount: P10Y
+    event: Cada aplicação dos mecanismos de acompanhamento e controle do Capítulo VII
+    date: null
+    evidenceFragment: art-21-inc-II
+    note: Cada aplicação inicia contagem própria; não autoriza descarte automático.
+  RC16-art-22-caput-base:
+  - relation: deadline
+    amount: null
+    event: Adequação das instituições com contrato abrangido vigente na entrada em vigor
+    date: '2026-12-31'
+    evidenceFragment: art-22-caput
+    note: Prazo expresso da resolução de referência; não comprova adequação ou vigência atual.
+  - relation: effective
+    amount: null
+    event: Entrada em vigor na data da publicação, contexto para selecionar contratos vigentes
+    date: '2025-12-01'
+    evidenceFragment: art-25-caput
+    note: Art.25 estabelece vigência na publicação; data da publicação DOU consta no manifesto de origem do catálogo, não da data de
+      assinatura.

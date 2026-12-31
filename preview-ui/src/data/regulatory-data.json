@@ -1229,9 +1229,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1289,14 +1291,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "na prestação de BaaS"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: observar — disposições da resolução"
+            ],
+            "semanticRefs": [
+              "RC16-art-2-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1359,9 +1372,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1424,9 +1439,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1489,9 +1506,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1554,9 +1573,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1625,9 +1646,11 @@
           },
           "demand": {
             "modalidade": "proibicao",
-            "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+            "proibicoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1696,9 +1719,6 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ],
             "objeto_da_obrigacao": {
               "tipo": "escopo_servicos_baas",
               "referencia": "Art. 4o, caput, incisos I a V",
@@ -1737,7 +1757,18 @@
                   "referencia_complementar": "art_23_caput_inciso_II"
                 }
               ]
-            }
+            },
+            "obrigacoes": [
+              "contrato BaaS: restringir — escopo a um ou mais serviços enumerados"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-caput-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-4-par-1-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1806,9 +1837,11 @@
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1877,9 +1910,11 @@
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -1948,9 +1983,11 @@
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2019,9 +2056,11 @@
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2090,9 +2129,11 @@
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2150,14 +2191,33 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "se disciplina contemple rol exaustivo"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: restringir — prestação às instituições do art. 1",
+              "prestadora: observar — autorização concedida pelo BCB",
+              "prestadora: observar — rol regulatório do segmento",
+              "prestadora: observar — legislação e regulamentação aplicáveis"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-par-1-inc-I-base",
+              "RC16-art-4-par-1-inc-I-al-a-base",
+              "RC16-art-4-par-1-inc-I-al-b-base",
+              "RC16-art-4-par-1-inc-I-al-c-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-4-par-1-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2215,14 +2275,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "procedimentos contratuais e regulação vigente"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora e tomadora: utilizar — canal eletrônico integrado"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-par-1-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-4-par-1-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2280,14 +2353,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços de conta do inciso I"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "conta: ter titularidade — cliente na prestadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-par-2-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2351,14 +2435,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços do inciso II"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: observar — compatibilidade com normas do arranjo e serviço de pagamento"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-par-3-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2416,14 +2511,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços do inciso II"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "transação de pagamento: restringir origem ou destino — contas do cliente na prestadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-par-4-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2481,14 +2587,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços do inciso IV"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "cliente: ser devedor — operação de crédito contratada com a prestadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-par-5-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2557,9 +2674,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2629,8 +2748,14 @@
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: ofertar como BaaS — serviços não previstos"
+            ],
+            "semanticRefs": [
+              "RC16-art-4-par-6-inc-III-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2694,8 +2819,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: assegurar — regras e critérios de BaaS nas políticas, estratégias e estruturas de risco"
+            ],
+            "semanticRefs": [
+              "RC16-art-5-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2756,16 +2887,22 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "ambas autorizadas pelo BCB"
               }
             ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora e tomadora: aplicar — obrigações do caput a ambas"
+            ],
+            "semanticRefs": [
+              "RC16-art-5-par-1-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2825,14 +2962,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "diretoria quando inexistir conselho"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "conselho de administração ou diretoria: aprovar — políticas, estratégias e estruturas"
+            ],
+            "semanticRefs": [
+              "RC16-art-5-par-2-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2902,8 +3050,16 @@
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: formalizar contrato — tomadora atuar em nome da prestadora como correspondente"
+            ],
+            "semanticRefs": [
+              "RC16-art-6-inc-I-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-6-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -2961,14 +3117,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-6-par-unico"
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: formalizar contrato — tomadora com contrato vigente de depósitos à vista e pagamentos em outra prestadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-6-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-6-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3026,14 +3195,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-6-par-unico"
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: formalizar contrato — tomadora com contrato vigente de poupança e pagamentos em outra prestadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-6-inc-III-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-6-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3091,14 +3273,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-6-par-unico"
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: formalizar contrato — tomadora com contrato vigente de contas pré-pagas e pagamentos em outra prestadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-6-inc-IV-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-6-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3156,14 +3351,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-6-par-unico"
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: formalizar contrato — tomadora com contrato vigente de contas pós-pagas e pagamentos em outra prestadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-6-inc-V-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-6-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3230,16 +3438,28 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "exceto tomadora autorizada e regulamentação específica"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-6-inc-VI"
               }
             ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: formalizar contrato — tomadora com termos característicos SFN/SPB ou similares"
+            ],
+            "semanticRefs": [
+              "RC16-art-6-inc-VI-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-6-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3302,16 +3522,20 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "revisao_pendente",
+                "descricao": "Dispositivo art-6-par-unico; condição ainda requer formalização."
               }
             ]
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC16-art-6-caput-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3371,14 +3595,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "antes da contratação e durante prestação"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: implementar — procedimentos mínimos"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3442,8 +3677,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: adotar — governança e gestão de riscos compatíveis com exposições"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-inc-I-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3507,14 +3748,53 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "quando exigidas pela prestadora; art. 23 III"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "caso existentes; art. 23 IV"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "legislação específica"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: verificar — capacidade da tomadora nas dimensões enumeradas",
+              "prestadora: verificar capacidade — conformidade contratual com legislação e regulação",
+              "prestadora: verificar capacidade — acesso a informações sobre efetividade da transferência de dados",
+              "prestadora: verificar capacidade — confidencialidade, integridade, disponibilidade e recuperação de dados",
+              "prestadora: verificar capacidade — aderência a certificações",
+              "prestadora: verificar capacidade — acesso a relatórios independentes",
+              "prestadora: verificar capacidade — informações e recursos de gestão para monitoramento",
+              "prestadora: verificar capacidade — qualidade dos controles de acesso e proteção de dados",
+              "prestadora: verificar capacidade — capacidade financeira e técnica da tomadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-inc-II-base",
+              "RC16-art-7-inc-II-al-a-base",
+              "RC16-art-7-inc-II-al-b-base",
+              "RC16-art-7-inc-II-al-c-base",
+              "RC16-art-7-inc-II-al-c-confidentiality",
+              "RC16-art-7-inc-II-al-c-integrity",
+              "RC16-art-7-inc-II-al-c-availability",
+              "RC16-art-7-inc-II-al-c-recovery",
+              "RC16-art-7-inc-II-al-d-base",
+              "RC16-art-7-inc-II-al-e-base",
+              "RC16-art-7-inc-II-al-f-base",
+              "RC16-art-7-inc-II-al-g-base",
+              "RC16-art-7-inc-II-al-h-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3572,14 +3852,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "permanentemente"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: documentar e atualizar — procedimentos e informações da verificação"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-par-1-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3643,8 +3934,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "recursos de gestão: conter — acesso da prestadora a dados de disponibilidade nos sistemas da tomadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-par-2-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3708,8 +4005,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: possuir — recursos e competências de gestão do contrato"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-par-3-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3773,8 +4076,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "procedimentos da prestadora: ser compatíveis — natureza, porte, complexidade, criticidade, relevância, estrutura, risco e modelo da tomadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-par-4-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3838,14 +4147,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "a critério da prestadora"
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: verificar capacidade — certificação comprovada ou atestado de auditoria independente"
+            ],
+            "semanticRefs": [
+              "RC16-art-7-par-5-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3903,14 +4223,85 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "relevância considerada pela prestadora"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "permanentemente"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "quando se referir aos serviços da prestadora"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "nos serviços BaaS"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "contrato BaaS: prever — cláusulas mínimas dos incisos",
+              "contrato BaaS: prever — objeto contratual",
+              "contrato BaaS: prever — papéis e responsabilidades",
+              "contrato BaaS: prever — forma de remuneração entre tomadora e prestadora",
+              "contrato BaaS: prever — medidas de segurança para recepção e armazenamento dos dados na tomadora",
+              "contrato BaaS: prever — acesso da prestadora aos itens enumerados",
+              "contrato BaaS: prever acesso — informações da tomadora para verificação do inciso IV e art. 6",
+              "contrato BaaS: prever acesso — certificações e relatórios do art. 7 II d/e",
+              "contrato BaaS: prever acesso — informações e recursos de monitoramento do art. 7 II f",
+              "contrato BaaS: prever obrigação — notificação prévia pela tomadora da contratação de terceiro para dados relevantes",
+              "contrato BaaS: prever permissão — acesso do BCB ao contrato, documentação, informações e códigos",
+              "contrato BaaS: prever possibilidade — medidas pela prestadora por determinação do BCB",
+              "contrato BaaS: prever obrigação — informação permanente da tomadora sobre limitações",
+              "contrato BaaS: prever — procedimentos de tratamento de demandas do cliente",
+              "contrato BaaS: prever vedação — cobrança em nome próprio pela tomadora de remuneração por serviços da prestadora",
+              "contrato BaaS: prever declaração — ciência da tomadora sobre penalidades por operações privativas ou vedadas",
+              "contrato BaaS: prever — causas e consequências de encerramento antecipado",
+              "contrato BaaS: prever vedação — pagamentos, recebimentos e depósitos em conta própria da tomadora ligados a serviços da prestadora",
+              "contrato BaaS: prever vedação — subcontratação pela tomadora dos serviços do art. 4"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-caput-base",
+              "RC16-art-8-inc-I-base",
+              "RC16-art-8-inc-II-base",
+              "RC16-art-8-inc-III-base",
+              "RC16-art-8-inc-IV-base",
+              "RC16-art-8-inc-V-base",
+              "RC16-art-8-inc-V-al-a-base",
+              "RC16-art-8-inc-V-al-b-base",
+              "RC16-art-8-inc-V-al-c-base",
+              "RC16-art-8-inc-VI-base",
+              "RC16-art-8-inc-VI-embedded",
+              "RC16-art-8-inc-VII-base",
+              "RC16-art-8-inc-VIII-base",
+              "RC16-art-8-inc-IX-base",
+              "RC16-art-8-inc-IX-embedded",
+              "RC16-art-8-inc-X-base",
+              "RC16-art-8-inc-XI-base",
+              "RC16-art-8-inc-XI-embedded",
+              "RC16-art-8-inc-XII-base",
+              "RC16-art-8-inc-XIII-base",
+              "RC16-art-8-inc-XIV-base",
+              "RC16-art-8-inc-XIV-payment",
+              "RC16-art-8-inc-XIV-receipt",
+              "RC16-art-8-inc-XIV-deposit",
+              "RC16-art-8-inc-XV-base",
+              "RC16-art-8-inc-XV-embedded"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-8-par-2-base",
+              "RC16-art-8-par-2-inc-V-base",
+              "RC16-art-8-par-4-base",
+              "RC16-art-8-par-6-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -3980,8 +4371,14 @@
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "partes contratantes: incluir no objeto contratual — atendimento em nome da prestadora como correspondente"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-1-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4039,14 +4436,51 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "conforme o caso"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "art. 8 §6"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "conforme interesse do cliente"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "quando houver cessão de crédito"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "contrato BaaS: prever deveres — partes informarem ao cliente que tomadora não atua em nome da prestadora",
+              "contrato BaaS: prever obrigação — tomadora informar que não é instituição autorizada",
+              "contrato BaaS: prever responsabilidades — esclarecimentos ao cliente sobre serviços, portabilidade e cessão",
+              "contrato BaaS: prever esclarecimentos — serviços prestados inclusive encerramento",
+              "contrato BaaS: prever esclarecimentos — procedimentos para portabilidade de crédito",
+              "contrato BaaS: prever esclarecimentos — cessão, exercício de direitos, identificação e contato do cessionário e eventual relação com prestadora",
+              "contrato BaaS: prever compartilhamento — dados necessários à responsabilidade das partes no Cap. V"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-2-inc-I-base",
+              "RC16-art-8-par-2-inc-II-base",
+              "RC16-art-8-par-2-inc-III-base",
+              "RC16-art-8-par-2-inc-III-al-a-base",
+              "RC16-art-8-par-2-inc-III-al-b-base",
+              "RC16-art-8-par-2-inc-III-al-c-base",
+              "RC16-art-8-par-2-inc-IV-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-8-par-2-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4116,8 +4550,19 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "contrato BaaS: prever obrigação — tomadora prover informações para KYC, risco, fraude e PLD-FT",
+              "contrato BaaS: prever obrigação — tomadora divulgar tarifas claras e precisas ao cliente"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-2-inc-V-base",
+              "RC16-art-8-par-2-inc-V-al-a-base",
+              "RC16-art-8-par-2-inc-V-al-b-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-8-par-2-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4181,14 +4626,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "interesse do cliente"
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "relação BaaS: servir de barreira — portabilidade de crédito"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-3-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4255,16 +4711,25 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "quando existente"
               }
             ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: contemplar — parâmetros nos critérios de contratação art. 5",
+              "prestadora: considerar — classificação de relevância de serviços de nuvem/processamento"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-4-base",
+              "RC16-art-8-par-4-inc-I-base",
+              "RC16-art-8-par-4-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4324,14 +4789,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "obrigação do inciso IX"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "tomadora: abranger comunicação — incidentes de segurança e medidas de prevenção, mitigação e solução"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-5-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4392,16 +4868,34 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "regime de resolução"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "pedido do responsável pelo regime"
               }
             ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "contrato BaaS: prever obrigação — pleno acesso do responsável pelo regime ao acervo/códigos em posse da tomadora",
+              "contrato BaaS: prever obrigação — notificação de intenção de interrupção ao responsável, mínimo 30 dias antes",
+              "contrato BaaS: prever obrigação — tomadora aceitar pedido de extensão por 30 dias",
+              "contrato BaaS: prever aplicação — notificação prévia mesmo por inadimplemento de remuneração"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-6-inc-I-al-a-base",
+              "RC16-art-8-par-6-inc-I-al-b-base",
+              "RC16-art-8-par-6-inc-I-al-b-item-1-base",
+              "RC16-art-8-par-6-inc-I-al-b-item-2-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-8-par-6-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4461,14 +4955,35 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "encerramento"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "encerramento; no que couber"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "contrato BaaS: prever — continuidade ou não dos serviços ao cliente",
+              "contrato BaaS: prever obrigação — transparência pela tomadora das consequências ao cliente",
+              "contrato BaaS: prever opção — cliente encerrar relacionamento com prestadora ou tomadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-8-par-6-inc-II-al-a-base",
+              "RC16-art-8-par-6-inc-II-al-b-base",
+              "RC16-art-8-par-6-inc-II-al-c-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-8-par-6-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4532,8 +5047,20 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: garantir — confiabilidade, integridade, disponibilidade, segurança, sigilo e conformidade regulatória"
+            ],
+            "semanticRefs": [
+              "RC16-art-9-caput-base",
+              "RC16-art-9-caput-reliability",
+              "RC16-art-9-caput-integrity",
+              "RC16-art-9-caput-availability",
+              "RC16-art-9-caput-security",
+              "RC16-art-9-caput-confidentiality",
+              "RC16-art-9-caput-regulation"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4591,14 +5118,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "tomadora autorizada"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "tomadora autorizada: assumir responsabilidade — aplicação do caput no que couber, inclusive ambientes próprios"
+            ],
+            "semanticRefs": [
+              "RC16-art-9-par-unico-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4662,8 +5200,20 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: responder por — políticas, procedimentos e controles enumerados",
+              "prestadora: responder por — identificação, qualificação e perfil de risco de clientes",
+              "prestadora: responder por — prevenção de fraudes",
+              "prestadora: responder por — prevenção à lavagem de dinheiro e financiamento do terrorismo"
+            ],
+            "semanticRefs": [
+              "RC16-art-10-caput-base",
+              "RC16-art-10-inc-I-base",
+              "RC16-art-10-inc-II-base",
+              "RC16-art-10-inc-III-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4721,14 +5271,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "sem prejuízo de responsabilidades"
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: valer-se da tomadora — tarefas acessórias"
+            ],
+            "semanticRefs": [
+              "RC16-art-10-par-1-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4792,8 +5353,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: prover — procedimentos, mecanismos e ferramentas para tarefas acessórias"
+            ],
+            "semanticRefs": [
+              "RC16-art-10-par-2-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4854,16 +5421,23 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "tarefas acessórias de crédito"
               }
             ]
           },
           "demand": {
             "modalidade": "proibicao",
-            "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+            "proibicoes": [],
+            "semanticRefs": [
+              "RC16-art-10-par-3-base",
+              "RC16-art-10-par-3-secrecy",
+              "RC16-art-10-par-3-scr-access",
+              "RC16-art-10-par-3-scr-data"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4929,8 +5503,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: adotar — mecanismos de cooperação da tomadora para aderência ao art. 10"
+            ],
+            "semanticRefs": [
+              "RC16-art-11-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -4988,14 +5568,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços do art. 4 IV"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: cumprir — regulamentação de crédito, controles internos e riscos"
+            ],
+            "semanticRefs": [
+              "RC16-art-12-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5053,14 +5644,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "prestadora ou tomadora BaaS"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: designar — diretor responsável"
+            ],
+            "semanticRefs": [
+              "RC16-art-13-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5121,16 +5723,26 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "sem conflito de interesses"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-13-caput"
               }
             ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "diretor responsável: desempenhar — outras funções na instituição"
+            ],
+            "semanticRefs": [
+              "RC16-art-13-par-unico-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5196,8 +5808,16 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: assegurar identificação — informações acessíveis e visíveis nas superfícies do cliente"
+            ],
+            "semanticRefs": [
+              "RC16-art-14-inc-I-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-14-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5255,14 +5875,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços art. 4"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: assegurar — qualidade e tempestividade dos dados da tomadora à prestadora e clientes"
+            ],
+            "semanticRefs": [
+              "RC16-art-14-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-14-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5326,8 +5959,16 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: assegurar — aderência à política institucional de relacionamento"
+            ],
+            "semanticRefs": [
+              "RC16-art-14-inc-III-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-14-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5388,16 +6029,20 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "revisao_pendente",
+                "descricao": "Dispositivo art-14-par-unico, art-14-par-unico-inc-I, art-14-par-unico-inc-II; condição ainda requer formalização."
               }
             ]
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC16-art-14-caput-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5457,14 +6102,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços art. 4 em BaaS"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: aplicar — tarifas permitidas na regulação às instituições autorizadas"
+            ],
+            "semanticRefs": [
+              "RC16-art-15-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5528,14 +6184,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "art. 8 §2 V b"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: assegurar informações — tarifas de forma clara e precisa à tomadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-15-par-unico-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5593,14 +6260,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "serviços art. 4"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: atender — demandas de seus clientes"
+            ],
+            "semanticRefs": [
+              "RC16-art-16-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5658,14 +6336,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "sem eximir responsabilidade"
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: valer-se da tomadora — atendimento de demandas"
+            ],
+            "semanticRefs": [
+              "RC16-art-16-par-unico-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5723,14 +6412,33 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "como prestadora ou tomadora"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: instituir — mecanismos de acompanhamento e controle",
+              "instituicao autorizada: definir — processos, testes e trilhas de auditoria",
+              "instituicao autorizada: definir — métricas e indicadores adequados",
+              "instituicao autorizada: identificar e corrigir — eventuais deficiências"
+            ],
+            "semanticRefs": [
+              "RC16-art-17-caput-base",
+              "RC16-art-17-inc-I-base",
+              "RC16-art-17-inc-II-base",
+              "RC16-art-17-inc-III-base",
+              "RC16-art-17-inc-III-detect",
+              "RC16-art-17-inc-III-correct"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5788,14 +6496,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "frequência mínima anual"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "auditoria interna: testar — mecanismos de acompanhamento e controle"
+            ],
+            "semanticRefs": [
+              "RC16-art-17-par-unico-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5859,8 +6578,18 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: instituir — controle de qualidade da atuação da tomadora",
+              "prestadora: considerar — indicadores de qualidade de atendimento, demandas e reclamações",
+              "prestadora: considerar — parâmetros de níveis de serviço dos sistemas da tomadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-18-caput-base",
+              "RC16-art-18-inc-I-base",
+              "RC16-art-18-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5918,14 +6647,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "incluindo possibilidade de suspensão e encerramento em casos graves"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: formalizar e prever — mecanismos contratuais e medidas por irregularidades, inclusive suspensão e encerramento em casos graves"
+            ],
+            "semanticRefs": [
+              "RC16-art-18-par-1-base",
+              "RC16-art-18-par-1-formalize",
+              "RC16-art-18-par-1-measures"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -5989,8 +6731,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: contemplar — indicadores e medidas nos critérios de contratação do art. 5"
+            ],
+            "semanticRefs": [
+              "RC16-art-18-par-2-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6054,8 +6802,16 @@
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "cooperativa de crédito e sociedade arrendamento mercantil: atuar — como prestadora de BaaS"
+            ],
+            "semanticRefs": [
+              "RC16-art-19-inc-I-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-19-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6119,8 +6875,16 @@
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "confederação de serviço de cooperativas centrais e administradora de consórcio: atuar — como prestadora ou tomadora"
+            ],
+            "semanticRefs": [
+              "RC16-art-19-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-19-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6178,14 +6942,29 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "forma definida na regulamentação vigente"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prestadora: manter atualizadas — informações sobre tomadoras com contratos vigentes",
+              "prestadora: atualizar informações — perante BCB",
+              "prestadora: atualizar informações — sítio próprio, identificação e serviços, visível e legível"
+            ],
+            "semanticRefs": [
+              "RC16-art-20-caput-base",
+              "RC16-art-20-inc-I-base",
+              "RC16-art-20-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6243,14 +7022,40 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "mínimo 5 anos"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "mínimo 5 anos da extinção do contrato"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "mínimo 10 anos de cada aplicação"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: manter à disposição — dados e documentos para BCB",
+              "instituicao: reter — documentação dos procedimentos art. 7 §1",
+              "instituicao: reter — contratos art. 8",
+              "instituicao: reter — dados, registros e informações mecanismos Cap. VII"
+            ],
+            "semanticRefs": [
+              "RC16-art-21-caput-base",
+              "RC16-art-21-inc-I-base",
+              "RC16-art-21-inc-I-al-a-base",
+              "RC16-art-21-inc-I-al-b-base",
+              "RC16-art-21-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6308,14 +7113,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "contrato vigente na entrada em vigor; até 31/12/2026"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao: adequar-se — regulamentação"
+            ],
+            "semanticRefs": [
+              "RC16-art-22-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6379,8 +7195,30 @@
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "BCB: adotar medidas — execução e disciplinamento de aspectos enumerados",
+              "BCB: detalhar — escopo serviços art. 4",
+              "BCB: acrescentar — serviços de sua competência ao escopo BaaS",
+              "BCB: disciplinar — exigência de certificações e requisitos técnicos das tomadoras",
+              "BCB: disciplinar — escopo do relatório especializado art. 7 II e",
+              "BCB: adequar — mecanismos do Cap. VII",
+              "BCB: disciplinar — forma de disponibilização das informações art. 20",
+              "BCB: disciplinar — requisitos técnicos e procedimentos operacionais das prestadoras"
+            ],
+            "semanticRefs": [
+              "RC16-art-23-caput-base",
+              "RC16-art-23-inc-I-base",
+              "RC16-art-23-inc-II-base",
+              "RC16-art-23-inc-III-base",
+              "RC16-art-23-inc-IV-base",
+              "RC16-art-23-inc-V-base",
+              "RC16-art-23-inc-VI-base",
+              "RC16-art-23-inc-VII-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-23-par-unico-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6438,14 +7276,32 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "regulamentação caput I"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "detalhamento caput I"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "BCB: detalhar — serviços necessários e adequados à compatibilidade BaaS",
+              "BCB: considerar — eficiência dos requisitos de integração"
+            ],
+            "semanticRefs": [
+              "RC16-art-23-par-unico-base",
+              "RC16-art-23-par-unico-inc-I-base",
+              "RC16-art-23-par-unico-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6509,14 +7365,40 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "decisão fundamentada"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "inobservância da norma e referência textual à limitação da atuação do BCB; composição a revisar"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "casos que afetem segurança e higidez SFN/SPB"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-24-par-unico"
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "BCB: vetar ou restringir — contratação e fixar prazo de adequação",
+              "BCB: determinar suspensão ou encerramento — contrato BaaS"
+            ],
+            "semanticRefs": [
+              "RC16-art-24-caput-base",
+              "RC16-art-24-inc-I-base",
+              "RC16-art-24-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6574,14 +7456,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "decisão do art. 24"
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "BCB: preceder decisão de manifestação — prestadora parte no contrato"
+            ],
+            "semanticRefs": [
+              "RC16-art-24-par-unico-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC16-art-24-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6644,9 +7539,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6714,9 +7611,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6790,8 +7689,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: utilizar — termos no nome empresarial com referência clara ao objeto da autorização"
+            ],
+            "semanticRefs": [
+              "RC17-art-2-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6860,14 +7765,35 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "literalmente ou por semelhança morfológica/fonética"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-3-par-1"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-3-par-2"
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: utilizar — termo na nomenclatura que sugira atividade ou tipo não autorizado"
+            ],
+            "semanticRefs": [
+              "RC17-art-3-caput-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-3-par-1-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -6938,16 +7864,24 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Deve ficar claro para o cliente o tipo de instituicao do conglomerado."
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Deve observar o disposto no Art. 2o."
               }
             ]
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC17-art-3-par-1-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7012,14 +7946,23 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Regra aplicavel a instituicoes integrantes de conglomerado prudencial."
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
-            "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+            "proibicoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC17-art-3-par-1-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7083,14 +8026,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplicavel a cooperativa de credito e demais instituicoes de sistema cooperativo."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "cooperativa de crédito e demais integrantes do sistema: utilizar — termo identificador do sistema cooperativo na nomenclatura"
+            ],
+            "semanticRefs": [
+              "RC17-art-3-par-2-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7172,8 +8126,14 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: utilizar — termos que esclareçam tipo autorizado na apresentação pública"
+            ],
+            "semanticRefs": [
+              "RC17-art-4-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7241,14 +8201,33 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-5-par-1"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-5-par-2"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-5-par-3"
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
             "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: utilizar — termos sugestivos de atividade/tipo sem autorização específica na apresentação pública"
+            ],
+            "semanticRefs": [
+              "RC17-art-5-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7316,14 +8295,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "A instituicao deve integrar conglomerado prudencial."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao integrante de conglomerado: utilizar — termo de atividade, tipo ou nomenclatura de instituição autorizada integrante"
+            ],
+            "semanticRefs": [
+              "RC17-art-5-par-1-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7393,14 +8383,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "O termo ou nomenclatura deve ser de instituicao integrante do conglomerado."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "conglomerado prudencial: utilizar — termo ou nomenclatura de instituição autorizada integrante"
+            ],
+            "semanticRefs": [
+              "RC17-art-5-par-2-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7470,14 +8471,25 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplicavel a cooperativa de credito e demais instituicoes de sistema cooperativo."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "cooperativa de crédito e demais integrantes do sistema: utilizar — termo identificador do sistema cooperativo"
+            ],
+            "semanticRefs": [
+              "RC17-art-5-par-3-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7553,14 +8565,35 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "apresentação e comunicação eletrônica"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "comunicações eletrônicas e apresentação pública"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Abrange todos os e-mails e hiperlinks utilizados."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: utilizar — domínio próprio em e-mails e hiperlinks"
+            ],
+            "semanticRefs": [
+              "RC17-art-6-caput-base",
+              "RC17-art-6-caput-email",
+              "RC17-art-6-caput-link"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7635,14 +8668,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "A informacao deve estar de forma clara."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: informar — atividades específicas autorizadas"
+            ],
+            "semanticRefs": [
+              "RC17-art-7-inc-I-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-7-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7718,14 +8764,27 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "A informacao deve estar de forma clara."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: informar — serviços financeiros, ativos virtuais, consórcio e pagamento autorizados"
+            ],
+            "semanticRefs": [
+              "RC17-art-7-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-7-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7803,16 +8862,28 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "quando aplicável"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplicar quando houver pertencimento a conglomerado ou sistema cooperativo."
               }
             ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: informar — conglomerado ou sistema cooperativo"
+            ],
+            "semanticRefs": [
+              "RC17-art-7-inc-III-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-7-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7885,16 +8956,20 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplicacao inclusive em canais operados por correspondentes e parceiros."
               }
             ]
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC17-art-7-caput-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -7965,14 +9040,23 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Contratos e parcerias para oferta de produtos e servicos financeiros e de pagamento."
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
-            "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+            "proibicoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC17-art-8-caput-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8043,14 +9127,23 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Contratos e parcerias para oferta de produtos e servicos financeiros e de pagamento."
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
-            "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+            "proibicoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC17-art-8-caput-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8114,14 +9207,31 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "um ano da entrada em vigor"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplica-se a contratos/parcerias firmados antes da vigencia."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: adequar — contratos e parcerias anteriores à vigência"
+            ],
+            "semanticRefs": [
+              "RC17-art-8-par-1-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-8-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8186,14 +9296,23 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Contrato/parceria deve estar ao amparo da legislacao indicada no inciso I."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC17-art-8-caput-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8264,14 +9383,23 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "O contrato deve ter objeto acessorio ou operacional que viabilize a oferta."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [
+              "RC17-art-8-caput-base"
+            ],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8341,8 +9469,16 @@
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: avaliar — aderência à resolução"
+            ],
+            "semanticRefs": [
+              "RC17-art-9-caput-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-9-par-2-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8407,16 +9543,34 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "em desacordo com a resolução"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "A instituicao deve estar em desacordo com a resolucao."
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-9-par-4-inc-I"
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-9-par-4-inc-II"
               }
             ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: elaborar — plano de adequação"
+            ],
+            "semanticRefs": [
+              "RC17-art-9-par-1-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8487,14 +9641,42 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "baseado na complexidade da adequação"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "com base na complexidade da adequação"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "com base na complexidade da adequação; art. 9 §3"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "O plano deve conter no minimo os elementos previstos no inciso I."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "plano de adequação: compreender — procedimentos, etapas e prazo"
+            ],
+            "semanticRefs": [
+              "RC17-art-9-par-2-inc-I-base",
+              "RC17-art-9-par-2-inc-I-steps",
+              "RC17-art-9-par-2-inc-I-procedures",
+              "RC17-art-9-par-2-inc-I-duration"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-9-par-2-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8558,14 +9740,33 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "120 dias da entrada em vigor"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplicavel quando houver obrigacao de plano de adequacao."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: elaborar e apresentar — plano ao BCB"
+            ],
+            "semanticRefs": [
+              "RC17-art-9-par-2-inc-II-base",
+              "RC17-art-9-par-2-inc-II-prepare",
+              "RC17-art-9-par-2-inc-II-submit"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-9-par-2-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8628,14 +9829,29 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "prazo do inciso I §2"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "O prazo do plano nao pode exceder um ano."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "prazo do plano: limitar — duração máxima de um ano"
+            ],
+            "semanticRefs": [
+              "RC17-art-9-par-3-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8701,16 +9917,18 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "A unica alteracao necessaria deve ser o nome empresarial."
               }
             ]
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8775,14 +9993,21 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Deve observar os requisitos e prazo do Art. 8o, paragrafo 1o."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
-            "permissoes": [
-              "cumprimento_da_regra"
-            ]
+            "permissoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8852,14 +10077,29 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "90 dias da entrada em vigor; forma específica"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Instituicao aderente ou na hipotese de alteracao apenas do nome empresarial."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: comunicar ao BCB — condição de aderência ou mudança exclusiva de nome"
+            ],
+            "semanticRefs": [
+              "RC17-art-9-par-5-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -8925,16 +10165,32 @@
             "existe": true,
             "regras": [
               {
-                "tipo": "condicao_normativa",
-                "descricao": "Aplicar condicoes expressas na regra e na fonte normativa."
+                "tipo": "condicao_textual_pendente",
+                "descricao": "um ano da entrada em vigor"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplicavel apenas quando a alteracao do nome for a unica alteracao necessaria."
+              },
+              {
+                "tipo": "referencia_pendente",
+                "descricao": "art-10-inc-II"
               }
             ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: efetuar — alteração do nome empresarial"
+            ],
+            "semanticRefs": [
+              "RC17-art-10-inc-I-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-10-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -9003,14 +10259,31 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "90 dias após efetivação"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "A alteracao do nome empresarial deve ter sido efetivada."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
             "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: comunicar ao BCB — alteração do nome empresarial"
+            ],
+            "semanticRefs": [
+              "RC17-art-10-inc-II-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-10-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -9074,14 +10347,31 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "exclusivamente mudança de nome para adequação"
+              },
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Alteracao societaria deve ser exclusivamente para mudanca do nome empresarial."
+              }
+            ]
           },
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "instituicao autorizada: alterar — estatuto ou contrato social"
+            ],
+            "semanticRefs": [
+              "RC17-art-10-par-unico-base"
+            ],
+            "relatedContextCandidateRefs": [
+              "RC17-art-10-caput-base"
+            ],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -9150,14 +10440,21 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Aplica-se aos pedidos de autorizacao ja em tramitacao no BCB."
+              }
+            ]
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -9227,8 +10524,14 @@
           "demand": {
             "modalidade": "permissao",
             "permissoes": [
-              "cumprimento_da_regra"
-            ]
+              "BCB: baixar normas e adotar medidas — execução da resolução"
+            ],
+            "semanticRefs": [
+              "RC17-art-12-caput-base"
+            ],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": false,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -9289,14 +10592,21 @@
             ]
           },
           "condition": {
-            "existe": false,
-            "regras": []
+            "existe": true,
+            "regras": [
+              {
+                "tipo": "condicao_textual_pendente",
+                "descricao": "Eficacia da revogacao a partir da entrada em vigor da Resolucao Conjunta no 17."
+              }
+            ]
           },
           "demand": {
             "modalidade": "proibicao",
-            "proibicoes": [
-              "cumprimento_da_regra"
-            ]
+            "proibicoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },
@@ -9364,9 +10674,11 @@
           },
           "demand": {
             "modalidade": "obrigacao",
-            "obrigacoes": [
-              "cumprimento_da_regra"
-            ]
+            "obrigacoes": [],
+            "semanticRefs": [],
+            "relatedContextCandidateRefs": [],
+            "contextOnly": true,
+            "reviewStatus": "pending"
           }
         }
       },

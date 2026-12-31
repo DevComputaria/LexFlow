@@ -23,7 +23,27 @@ sbvr:
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'BCB: adotar medidas — execução e disciplinamento de aspectos enumerados'
+      - 'BCB: detalhar — escopo serviços art. 4'
+      - 'BCB: acrescentar — serviços de sua competência ao escopo BaaS'
+      - 'BCB: disciplinar — exigência de certificações e requisitos técnicos das tomadoras'
+      - 'BCB: disciplinar — escopo do relatório especializado art. 7 II e'
+      - 'BCB: adequar — mecanismos do Cap. VII'
+      - 'BCB: disciplinar — forma de disponibilização das informações art. 20'
+      - 'BCB: disciplinar — requisitos técnicos e procedimentos operacionais das prestadoras'
+      semanticRefs:
+      - RC16-art-23-caput-base
+      - RC16-art-23-inc-I-base
+      - RC16-art-23-inc-II-base
+      - RC16-art-23-inc-III-base
+      - RC16-art-23-inc-IV-base
+      - RC16-art-23-inc-V-base
+      - RC16-art-23-inc-VI-base
+      - RC16-art-23-inc-VII-base
+      relatedContextCandidateRefs:
+      - RC16-art-23-par-unico-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O Banco Central do Brasil podera adotar [...] as medidas necessarias [...] o que inclui disciplinar os seguintes aspectos: I [...] VII [...]"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

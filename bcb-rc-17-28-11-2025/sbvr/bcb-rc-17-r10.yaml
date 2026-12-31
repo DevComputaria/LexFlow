@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: O termo ou nomenclatura deve ser de instituicao integrante do conglomerado.
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'conglomerado prudencial: utilizar — termo ou nomenclatura de instituição autorizada integrante'
+      semanticRefs:
+      - RC17-art-5-par-2-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E permitido ao conglomerado prudencial utilizar, em sua apresentacao ao publico, termo ou nomenclatura de uma das instituicoes autorizadas [...] que integrem o conglomerado."
 keywords: [conglomerado_prudencial, permissao, apresentacao_ao_publico, nomenclatura]
 vocabulario_conceitos:

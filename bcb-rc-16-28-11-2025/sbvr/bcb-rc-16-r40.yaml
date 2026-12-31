@@ -18,12 +18,73 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: relevância considerada pela prestadora
+      - tipo: condicao_textual_pendente
+        descricao: permanentemente
+      - tipo: condicao_textual_pendente
+        descricao: quando se referir aos serviços da prestadora
+      - tipo: condicao_textual_pendente
+        descricao: nos serviços BaaS
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'contrato BaaS: prever — cláusulas mínimas dos incisos'
+      - 'contrato BaaS: prever — objeto contratual'
+      - 'contrato BaaS: prever — papéis e responsabilidades'
+      - 'contrato BaaS: prever — forma de remuneração entre tomadora e prestadora'
+      - 'contrato BaaS: prever — medidas de segurança para recepção e armazenamento dos dados na tomadora'
+      - 'contrato BaaS: prever — acesso da prestadora aos itens enumerados'
+      - 'contrato BaaS: prever acesso — informações da tomadora para verificação do inciso IV e art. 6'
+      - 'contrato BaaS: prever acesso — certificações e relatórios do art. 7 II d/e'
+      - 'contrato BaaS: prever acesso — informações e recursos de monitoramento do art. 7 II f'
+      - 'contrato BaaS: prever obrigação — notificação prévia pela tomadora da contratação de terceiro para dados relevantes'
+      - 'contrato BaaS: prever permissão — acesso do BCB ao contrato, documentação, informações e códigos'
+      - 'contrato BaaS: prever possibilidade — medidas pela prestadora por determinação do BCB'
+      - 'contrato BaaS: prever obrigação — informação permanente da tomadora sobre limitações'
+      - 'contrato BaaS: prever — procedimentos de tratamento de demandas do cliente'
+      - 'contrato BaaS: prever vedação — cobrança em nome próprio pela tomadora de remuneração por serviços da prestadora'
+      - 'contrato BaaS: prever declaração — ciência da tomadora sobre penalidades por operações privativas ou vedadas'
+      - 'contrato BaaS: prever — causas e consequências de encerramento antecipado'
+      - 'contrato BaaS: prever vedação — pagamentos, recebimentos e depósitos em conta própria da tomadora ligados a serviços da
+        prestadora'
+      - 'contrato BaaS: prever vedação — subcontratação pela tomadora dos serviços do art. 4'
+      semanticRefs:
+      - RC16-art-8-caput-base
+      - RC16-art-8-inc-I-base
+      - RC16-art-8-inc-II-base
+      - RC16-art-8-inc-III-base
+      - RC16-art-8-inc-IV-base
+      - RC16-art-8-inc-V-base
+      - RC16-art-8-inc-V-al-a-base
+      - RC16-art-8-inc-V-al-b-base
+      - RC16-art-8-inc-V-al-c-base
+      - RC16-art-8-inc-VI-base
+      - RC16-art-8-inc-VI-embedded
+      - RC16-art-8-inc-VII-base
+      - RC16-art-8-inc-VIII-base
+      - RC16-art-8-inc-IX-base
+      - RC16-art-8-inc-IX-embedded
+      - RC16-art-8-inc-X-base
+      - RC16-art-8-inc-XI-base
+      - RC16-art-8-inc-XI-embedded
+      - RC16-art-8-inc-XII-base
+      - RC16-art-8-inc-XIII-base
+      - RC16-art-8-inc-XIV-base
+      - RC16-art-8-inc-XIV-payment
+      - RC16-art-8-inc-XIV-receipt
+      - RC16-art-8-inc-XIV-deposit
+      - RC16-art-8-inc-XV-base
+      - RC16-art-8-inc-XV-embedded
+      relatedContextCandidateRefs:
+      - RC16-art-8-par-2-base
+      - RC16-art-8-par-2-inc-V-base
+      - RC16-art-8-par-4-base
+      - RC16-art-8-par-6-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O contrato [...] deve prever, no minimo [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

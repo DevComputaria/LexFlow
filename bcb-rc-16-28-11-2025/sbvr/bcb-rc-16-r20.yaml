@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "A celebracao de contrato [...] para servicos [...] nao previstos [...] I - nao se sujeita ao regramento [...] II - nao consiste na prestacao de servico de BaaS"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: diretoria quando inexistir conselho
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'conselho de administração ou diretoria: aprovar — políticas, estratégias e estruturas'
+      semanticRefs:
+      - RC16-art-5-par-2-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As politicas, estrategias e estruturas devem ser aprovadas pelo conselho de administracao ou [...] pela diretoria"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

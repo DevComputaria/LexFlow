@@ -18,12 +18,22 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: 90 dias após efetivação
+      - tipo: condicao_textual_pendente
+        descricao: A alteracao do nome empresarial deve ter sido efetivada.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: comunicar ao BCB — alteração do nome empresarial'
+      semanticRefs:
+      - RC17-art-10-inc-II-base
+      relatedContextCandidateRefs:
+      - RC17-art-10-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A alteracao do nome empresarial [...] deve: II - ser comunicada ao Banco Central do Brasil no prazo de noventa dias apos a sua efetivacao."
 keywords: [comunicacao_ao_bcb, alteracao_nome_empresarial, prazo_90_dias]
 vocabulario_conceitos:

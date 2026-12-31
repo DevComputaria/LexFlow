@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: decisão do art. 24
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'BCB: preceder decisão de manifestação — prestadora parte no contrato'
+      semanticRefs:
+      - RC16-art-24-par-unico-base
+      relatedContextCandidateRefs:
+      - RC16-art-24-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A decisao do Banco Central do Brasil devera ser precedida de manifestacao da instituicao prestadora [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: frequência mínima anual
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'auditoria interna: testar — mecanismos de acompanhamento e controle'
+      semanticRefs:
+      - RC16-art-17-par-unico-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "[...] devem ser submetidos a testes periodicos, de frequencia minima anual, pela auditoria interna [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

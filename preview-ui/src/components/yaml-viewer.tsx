@@ -41,6 +41,12 @@ function buildYaml(regra: RegraDetalhada): string {
     lines.push("      regras: []");
     lines.push("    demand:");
     lines.push(`      modalidade: "${regra.sbvr.scd.demand.modalidade}"`);
+    if (regra.sbvr.scd.demand.reviewStatus) {
+      lines.push(`      reviewStatus: ${regra.sbvr.scd.demand.reviewStatus}`);
+      lines.push(`      contextOnly: ${regra.sbvr.scd.demand.contextOnly ?? false}`);
+      lines.push(`      semanticRefs: ${JSON.stringify(regra.sbvr.scd.demand.semanticRefs ?? [])}`);
+      lines.push(`      relatedContextCandidateRefs: ${JSON.stringify(regra.sbvr.scd.demand.relatedContextCandidateRefs ?? [])}`);
+    }
     if (regra.sbvr.scd.demand.obrigacoes?.length) {
       lines.push(`      obrigacoes: [${regra.sbvr.scd.demand.obrigacoes.map((o: string) => `"${o}"`).join(", ")}]`);
     }
@@ -174,14 +180,17 @@ function VisualView({ regra, sbvr }: { regra: RegraDetalhada; sbvr: any }) {
                 ))}
               </div>
             ) : (
-              <p className="text-xs text-[var(--text-muted)]">Sem condição associada. Regra de aplicação direta.</p>
+              <p className="text-xs text-[var(--text-muted)]">Nenhuma condição registrada nesta projeção; não implica aplicação direta.</p>
             )}
           </Section>
 
           <Section
             icon={sbvr.scd.demand.modalidade === "proibicao" ? Ban : sbvr.scd.demand.modalidade === "permissao" ? FileCheck : CheckCircle}
-            title={`Demanda — ${sbvr.scd.demand.modalidade ? MODALIDADE_LABEL[regra.modalidade] : "Ação"}`}
+            title={sbvr.scd.demand.contextOnly ? "Contexto normativo — sem demanda autônoma" : `Demanda — ${sbvr.scd.demand.modalidade ? MODALIDADE_LABEL[regra.modalidade] : "Ação"}`}
           >
+            {sbvr.scd.demand.reviewStatus === "pending" && (
+              <p className="text-xs text-[var(--text-muted)]">Projeção em rascunho; formulação e aprovação regulatória pendentes.</p>
+            )}
             {sbvr.scd.demand.obrigacoes?.length > 0 && (
               <ul className="space-y-1">
                 {sbvr.scd.demand.obrigacoes.map((o: string, i: number) => (

@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: possuir — recursos e competências de gestão do contrato'
+      semanticRefs:
+      - RC16-art-7-par-3-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] deve possuir recursos e competencias necessarios para a adequada gestao do contrato [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

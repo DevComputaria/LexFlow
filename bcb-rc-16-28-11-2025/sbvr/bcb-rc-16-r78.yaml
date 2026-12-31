@@ -18,12 +18,24 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: regulamentação caput I
+      - tipo: condicao_textual_pendente
+        descricao: detalhamento caput I
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'BCB: detalhar — serviços necessários e adequados à compatibilidade BaaS'
+      - 'BCB: considerar — eficiência dos requisitos de integração'
+      semanticRefs:
+      - RC16-art-23-par-unico-base
+      - RC16-art-23-par-unico-inc-I-base
+      - RC16-art-23-par-unico-inc-II-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Na regulamentacao [...] o Banco Central do Brasil devera observar [...] I [...] II [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

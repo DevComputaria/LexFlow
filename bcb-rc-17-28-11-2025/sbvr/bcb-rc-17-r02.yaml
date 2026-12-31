@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: utilizar — termos no nome empresarial com referência clara ao objeto da autorização'
+      semanticRefs:
+      - RC17-art-2-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] devem utilizar, em seu nome empresarial, termos que estabelecam clara referencia ao objeto da autorizacao para funcionamento concedida pelo Banco Central do Brasil."
 keywords: [nome_empresarial, referencia_clara, autorizacao_funcionamento, bcb]
 vocabulario_conceitos:

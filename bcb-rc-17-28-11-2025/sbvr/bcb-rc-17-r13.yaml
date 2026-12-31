@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: A informacao deve estar de forma clara.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: informar — atividades específicas autorizadas'
+      semanticRefs:
+      - RC17-art-7-inc-I-base
+      relatedContextCandidateRefs:
+      - RC17-art-7-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] devem fazer constar, em sua apresentacao ao publico, de forma clara: I - as atividades especificas objeto de autorizacao pelo Banco Central do Brasil."
 keywords: [apresentacao_ao_publico, atividades_especificas, autorizacao_bcb, clareza]
 vocabulario_conceitos:

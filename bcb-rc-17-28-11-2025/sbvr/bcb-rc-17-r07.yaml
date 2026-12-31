@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: utilizar — termos que esclareçam tipo autorizado na apresentação pública'
+      semanticRefs:
+      - RC17-art-4-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] devem utilizar, em sua apresentacao ao publico, termos que deixem claro aos clientes e usuarios o tipo de instituicao objeto da autorizacao para funcionamento concedida pelo Banco Central do Brasil."
 keywords: [apresentacao_ao_publico, clareza, clientes, usuarios, tipo_instituicao]
 vocabulario_conceitos:

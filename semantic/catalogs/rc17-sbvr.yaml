@@ -1,0 +1,5134 @@
+schemaVersion: lexflow-sbvr-draft/v1
+status: draft
+reviewStatus: pending
+semanticClaim: SBVR-inspired typed draft subset; no OMG conformance, legal approval or automatic compliance
+source:
+  catalogPath: normative/catalogs/rc17-normative-catalog.yaml
+  catalogSha256: 035594798bc0d3a636b8ab7de2596c31e93993e65a44cf895d243aae9eec3e36
+  navigator:
+    navigatorCommit: d90a70467029428b11d4e0d101d40e6b4a8b9c98
+    navigatorManifestPath: docs/provenance/v1/2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.manifest.json
+    navigatorManifestSha256: c4ce649cc00e6eac18fa6476c8b13483d6a9a09722e1ba5f378bfbf180176cf6
+    act:
+      id: br/bcb-cmn/resolucao-conjunta/2025/17/2025-11-28
+      jurisdiction: BR
+      issuers:
+      - BCB
+      - CMN
+      type: Resolução Conjunta
+      number: 17
+      actYear: 2025
+      actDate: '2025-11-28'
+      bcbId: 52767
+    source:
+      documentKey: 2025/normativos_52767
+      archiveYear: 2025
+      feedId: normativos_52767
+      officialUrl: https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20Conjunta&numero=17
+      apiUrl: https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=Resolu%C3%A7%C3%A3o+Conjunta&p2=17
+      feedTimestamp: '2025-11-28T10:33:18-03:00'
+      capturedAt: '2026-10-12T18:37:20.078266+00:00'
+      legacyPath: docs/2025/normativos_52767/normativa.json
+      representation: navigator-archived-plain-text
+      textField: conteudo.texto
+    revision:
+      id: sha256:c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d
+      snapshotSha256: c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d
+      gitBlobSha1: f7c0112634d3a2498e9f57b4cad397a2aae81e0f
+      snapshotBytes: 11859
+      contentSha256: ed4a56df9db4cea256f8504245fd2e4b1ab82364da3717eb962f9f3cc1b45252
+      textSha256: 37b4eee8419efb3e7fd3bf1da27ec784a910b65beebf764c64426fbae3c221eb
+      bcbReportedVersion: 1.0
+      snapshotFile: c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.snapshot.json
+    dates:
+      publishedInDou: '2025-12-01'
+      douRaw: Publicada no DOU de 1º/12/2025, Seção 1, p. 117/118.
+      effectiveFrom: '2025-12-01'
+      effectiveFromEvidence: art-14-caput
+      effectiveFromBasis: publication-explicit-in-text
+    legacyCrosswalk:
+      repository: DevComputaria/prd-as-code
+      revision: 165985cc408e9347b2e9a1594373cf787c58a15e
+      path: examples/regulatory/rc-17-2025/structural-coverage.json
+      scope: 'Historical PRD as Code PR #8 locator/rule crosswalk, checked against corrected Navigator locators; no runtime
+        dependency on PRD.'
+counts:
+  clauses: 47
+  legacyRules: 36
+  candidates: 35
+  typedFormulations: 34
+  structuredDraft: 2
+  partial: 32
+  reviewRequired: 1
+  ambiguities: 13
+  temporalRecords: 22
+vocabulary:
+  legacyConcepts:
+    LEGACY-instituicao-autorizada-instituicao-autorizada-a--b05898eca9:
+      designation: instituicao autorizada
+      definition: instituicao autorizada a funcionar pelo BCB.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-nomenclatura-nome-empresarial-nome-fantasia-marc-71ba8e6d70:
+      designation: nomenclatura
+      definition: nome empresarial, nome fantasia, marca e dominio de internet.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-termo-palavra-fragmento-de-palavra-expressao-ou--599aeb6a91:
+      designation: termo
+      definition: palavra, fragmento de palavra, expressao ou frase, em portugues ou lingua estrangeira.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-apresentacao-ao-publico-conteudo-de-canais-de-co-05b427ae64:
+      designation: apresentacao ao publico
+      definition: conteudo de canais de comunicacao e atendimento a clientes e usuarios.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-autorizacao-de-funcionamento-especifica-autoriza-77804f2a9f:
+      designation: autorizacao de funcionamento especifica
+      definition: autorizacao para atividade ou tipo institucional especifico.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-conglomerado-prudencial-conjunto-de-instituicoes-1bcaf381b2:
+      designation: conglomerado prudencial
+      definition: conjunto de instituicoes integrantes de conglomerado para fins prudenciais.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-sistema-cooperativo-sistema-ao-qual-cooperativa--bf725fc939:
+      designation: sistema cooperativo
+      definition: sistema ao qual cooperativa de credito e instituicoes relacionadas pertencem.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-correspondente-no-pais-entidade-contratada-para--1b81adbdc3:
+      designation: correspondente no pais
+      definition: entidade contratada para atuar como correspondente.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-parceria-relacao-contratual-para-atividades-liga-c69f2f9a74:
+      designation: parceria
+      definition: relacao contratual para atividades ligadas a oferta de produtos e servicos.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-entidade-nao-autorizada-entidade-nao-sujeita-a-a-f2a1a2298d:
+      designation: entidade nao autorizada
+      definition: entidade nao sujeita a autorizacao de funcionamento pelo BCB.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-plano-de-adequacao-plano-para-tratar-desconformi-602c1d7a39:
+      designation: plano de adequacao
+      definition: plano para tratar desconformidades.
+      sourceOccurrences:
+      - document: sbvr-bcb-rc-17-28-11-2025.md
+        section: '3.1'
+    LEGACY-instituicao-autorizada-instituicao-autorizada-a--65098d4867:
+      designation: instituicao autorizada
+      definition: Instituicao autorizada a funcionar pelo BCB.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r01
+      - legacyRuleId: bcb-rc-17-r02
+      - legacyRuleId: bcb-rc-17-r09
+      - legacyRuleId: bcb-rc-17-r10
+      - legacyRuleId: bcb-rc-17-r22
+      - legacyRuleId: bcb-rc-17-r23
+    LEGACY-nomenclatura-nome-empresarial-nome-fantasia-marc-4812ee29e2:
+      designation: nomenclatura
+      definition: Nome empresarial, nome fantasia, marca e dominio de internet.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r01
+      - legacyRuleId: bcb-rc-17-r03
+      - legacyRuleId: bcb-rc-17-r04
+      - legacyRuleId: bcb-rc-17-r06
+      - legacyRuleId: bcb-rc-17-r10
+    LEGACY-apresentacao-ao-publico-conteudo-dos-canais-de-c-0febf2e368:
+      designation: apresentacao ao publico
+      definition: Conteudo dos canais de comunicacao e atendimento.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r01
+    LEGACY-nome-empresarial-elemento-formal-da-nomenclatura-42b00938ad:
+      designation: nome empresarial
+      definition: Elemento formal da nomenclatura da instituicao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r02
+      - legacyRuleId: bcb-rc-17-r30
+    LEGACY-autorizacao-de-funcionamento-especifica-autoriza-35ab013728:
+      designation: autorizacao de funcionamento especifica
+      definition: Autorizacao para atividade ou tipo institucional especifico.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r02
+      - legacyRuleId: bcb-rc-17-r03
+      - legacyRuleId: bcb-rc-17-r08
+    LEGACY-termo-palavra-fragmento-expressao-ou-frase-usada-5501e30f2c:
+      designation: termo
+      definition: Palavra, fragmento, expressao ou frase usada na nomenclatura.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r03
+    LEGACY-conglomerado-prudencial-conjunto-de-instituicoes-124a626c9c:
+      designation: conglomerado prudencial
+      definition: Conjunto de instituicoes para fins prudenciais.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r04
+      - legacyRuleId: bcb-rc-17-r05
+      - legacyRuleId: bcb-rc-17-r09
+      - legacyRuleId: bcb-rc-17-r10
+      - legacyRuleId: bcb-rc-17-r15
+    LEGACY-cliente-destinatario-da-apresentacao-e-relaciona-991f9c29f6:
+      designation: cliente
+      definition: Destinatario da apresentacao e relacionamento.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r04
+    LEGACY-termo-identificador-termo-que-caracteriza-tipo-d-55739a75ac:
+      designation: termo identificador
+      definition: Termo que caracteriza tipo de instituicao regulada.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r05
+    LEGACY-autorizacao-pelo-bcb-ato-autorizativo-para-tipo--250c8638fa:
+      designation: autorizacao pelo BCB
+      definition: Ato autorizativo para tipo institucional.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r05
+    LEGACY-cooperativa-de-credito-instituicao-cooperativa-a-045efbcab2:
+      designation: cooperativa de credito
+      definition: Instituicao cooperativa autorizada.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r06
+      - legacyRuleId: bcb-rc-17-r11
+    LEGACY-sistema-cooperativo-sistema-ao-qual-a-cooperativ-d83d352609:
+      designation: sistema cooperativo
+      definition: Sistema ao qual a cooperativa e instituicoes relacionadas pertencem.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r06
+    LEGACY-apresentacao-ao-publico-conteudo-de-canais-de-co-f6c155fd49:
+      designation: apresentacao ao publico
+      definition: Conteudo de canais de comunicacao e atendimento.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r07
+      - legacyRuleId: bcb-rc-17-r08
+      - legacyRuleId: bcb-rc-17-r09
+      - legacyRuleId: bcb-rc-17-r11
+      - legacyRuleId: bcb-rc-17-r12
+      - legacyRuleId: bcb-rc-17-r13
+      - legacyRuleId: bcb-rc-17-r14
+      - legacyRuleId: bcb-rc-17-r15
+      - legacyRuleId: bcb-rc-17-r16
+      - legacyRuleId: bcb-rc-17-r18
+    LEGACY-clientes-e-usuarios-publico-destinatario-das-inf-145db51267:
+      designation: clientes e usuarios
+      definition: Publico destinatario das informacoes.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r07
+    LEGACY-tipo-de-instituicao-classificacao-institucional--32598bdf9c:
+      designation: tipo de instituicao
+      definition: Classificacao institucional autorizada pelo BCB.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r07
+    LEGACY-termo-palavra-fragmento-expressao-ou-frase-4c33f2c081:
+      designation: termo
+      definition: Palavra, fragmento, expressao ou frase.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r08
+    LEGACY-sistema-cooperativo-sistema-de-pertencimento-ins-2f8335840c:
+      designation: sistema cooperativo
+      definition: Sistema de pertencimento institucional cooperativo.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r11
+    LEGACY-dominio-de-internet-proprio-dominio-controlado-p-69f7b03371:
+      designation: dominio de internet proprio
+      definition: Dominio controlado pela propria instituicao autorizada.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r12
+    LEGACY-comunicacao-com-clientes-e-usuarios-comunicacao--d8c5aca964:
+      designation: comunicacao com clientes e usuarios
+      definition: Comunicacao por meio eletronico ou app de mensagens.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r12
+    LEGACY-atividades-especificas-autorizadas-atividades-co-903d5109fd:
+      designation: atividades especificas autorizadas
+      definition: Atividades cobertas pela autorizacao de funcionamento da instituicao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r13
+    LEGACY-forma-clara-comunicacao-compreensivel-para-clien-9e70c079d6:
+      designation: forma clara
+      definition: Comunicacao compreensivel para clientes e usuarios.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r13
+    LEGACY-servicos-autorizados-servicos-que-integram-o-esc-2228fed393:
+      designation: servicos autorizados
+      definition: Servicos que integram o escopo da autorizacao do BCB.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r14
+    LEGACY-ativos-virtuais-servicos-relacionados-a-ativos-v-d8f5aee7ff:
+      designation: ativos virtuais
+      definition: Servicos relacionados a ativos virtuais autorizados.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r14
+    LEGACY-sistema-cooperativo-sistema-de-pertencimento-de--d1a43b3980:
+      designation: sistema cooperativo
+      definition: Sistema de pertencimento de cooperativas e instituicoes relacionadas.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r15
+    LEGACY-correspondente-no-pais-entidade-contratada-para--029cb52c01:
+      designation: correspondente no pais
+      definition: Entidade contratada para atuar como correspondente.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r16
+      - legacyRuleId: bcb-rc-17-r17
+    LEGACY-parceria-relacao-contratual-para-atividades-liga-ce143248bd:
+      designation: parceria
+      definition: Relacao contratual para atividades ligadas a oferta de produtos e servicos.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r16
+    LEGACY-entidade-nao-autorizada-entidade-nao-sujeita-a-a-566c049da5:
+      designation: entidade nao autorizada
+      definition: Entidade nao sujeita a autorizacao de funcionamento pelo BCB.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r17
+      - legacyRuleId: bcb-rc-17-r18
+    LEGACY-termo-identificador-de-tipo-institucional-termo--fb6c3df36b:
+      designation: termo identificador de tipo institucional
+      definition: Termo que induz identificacao de instituicao regulada.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r17
+    LEGACY-condicao-de-entidade-contratada-ou-parceira-iden-fb5071cb1d:
+      designation: condicao de entidade contratada ou parceira
+      definition: Identificacao explicita do papel da entidade perante clientes e usuarios.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r18
+    LEGACY-contrato-preexistente-contrato-firmado-antes-da--2f5cd9d6ff:
+      designation: contrato preexistente
+      definition: Contrato firmado antes da entrada em vigor da resolucao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r19
+    LEGACY-adequacao-ajuste-para-conformidade-com-as-vedaco-3311ffde42:
+      designation: adequacao
+      definition: Ajuste para conformidade com as vedacoes do Art. 8o.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r19
+    LEGACY-entrada-em-vigor-marco-temporal-inicial-de-conta-0cdbd937b3:
+      designation: entrada em vigor
+      definition: Marco temporal inicial de contagem dos prazos.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r19
+    LEGACY-entidade-promotora-de-microcredito-entidade-enqu-8e9ac12ee3:
+      designation: entidade promotora de microcredito
+      definition: Entidade enquadrada na legislacao do PNMPO.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r20
+    LEGACY-excecao-normativa-hipotese-em-que-a-vedacao-do-c-ff538a0904:
+      designation: excecao normativa
+      definition: Hipotese em que a vedacao do caput nao se aplica.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r20
+      - legacyRuleId: bcb-rc-17-r21
+    LEGACY-parceria-relacao-contratual-para-oferta-relacion-4e9bd8f7a0:
+      designation: parceria
+      definition: Relacao contratual para oferta relacionada.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r20
+    LEGACY-servicos-acessorios-ou-operacionais-servicos-de--81e4bc6d19:
+      designation: servicos acessorios ou operacionais
+      definition: Servicos de suporte a oferta, como TI, infraestrutura e logistica.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r21
+    LEGACY-oferta-de-produtos-e-servicos-oferta-de-produtos-8e368553f4:
+      designation: oferta de produtos e servicos
+      definition: Oferta de produtos e servicos financeiros e de pagamento.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r21
+    LEGACY-aderencia-condicao-de-conformidade-com-a-resoluc-2387bc11bf:
+      designation: aderencia
+      definition: Condicao de conformidade com a resolucao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r22
+      - legacyRuleId: bcb-rc-17-r29
+    LEGACY-avaliacao-de-aderencia-processo-de-verificacao-d-1a7aaed58d:
+      designation: avaliacao de aderencia
+      definition: Processo de verificacao de conformidade normativa.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r22
+    LEGACY-plano-de-adequacao-plano-formal-para-tratar-desc-18e406c820:
+      designation: plano de adequacao
+      definition: Plano formal para tratar desconformidades.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r23
+      - legacyRuleId: bcb-rc-17-r25
+      - legacyRuleId: bcb-rc-17-r26
+    LEGACY-desacordo-situacao-de-nao-conformidade-com-a-res-8fb7d3b591:
+      designation: desacordo
+      definition: Situacao de nao conformidade com a resolucao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r23
+    LEGACY-procedimentos-e-etapas-acoes-e-fases-de-execucao-2193f319e9:
+      designation: procedimentos e etapas
+      definition: Acoes e fases de execucao do plano de adequacao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r24
+    LEGACY-prazo-de-adequacao-horizonte-temporal-definido-p-24e14c1f05:
+      designation: prazo de adequacao
+      definition: Horizonte temporal definido para conformidade.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r24
+    LEGACY-complexidade-da-adequacao-grau-de-esforco-necess-be5bf7ba1b:
+      designation: complexidade da adequacao
+      definition: Grau de esforco necessario para adequar processos e comunicacoes.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r24
+    LEGACY-entrada-em-vigor-marco-inicial-de-contagem-de-pr-2a4a48329c:
+      designation: entrada em vigor
+      definition: Marco inicial de contagem de prazo.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r25
+    LEGACY-prazo-de-120-dias-prazo-maximo-para-elaborar-e-a-904c2eaf32:
+      designation: prazo de 120 dias
+      definition: Prazo maximo para elaborar e apresentar o plano.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r25
+    LEGACY-prazo-maximo-limite-temporal-superior-permitido--1c7a14de38:
+      designation: prazo maximo
+      definition: Limite temporal superior permitido para o plano.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r26
+    LEGACY-um-ano-horizonte-limite-para-conclusao-da-adequa-5a9c7f173c:
+      designation: um ano
+      definition: Horizonte limite para conclusao da adequacao prevista no plano.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r26
+    LEGACY-alteracao-do-nome-empresarial-mudanca-do-nome-em-920142c3b0:
+      designation: alteracao do nome empresarial
+      definition: Mudanca do nome empresarial para adequacao normativa.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r27
+    LEGACY-dispensa-de-plano-hipotese-em-que-nao-se-exige-p-45bdbffd0d:
+      designation: dispensa de plano
+      definition: Hipotese em que nao se exige plano de adequacao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r27
+      - legacyRuleId: bcb-rc-17-r28
+    LEGACY-adequacao-ajuste-para-conformidade-com-a-resoluc-acaee64a18:
+      designation: adequacao
+      definition: Ajuste para conformidade com a resolucao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r27
+      - legacyRuleId: bcb-rc-17-r30
+      - legacyRuleId: bcb-rc-17-r32
+    LEGACY-contratos-de-correspondentes-no-pais-contratos-p-9fea723036:
+      designation: contratos de correspondentes no pais
+      definition: Contratos para atuacao de correspondente em territorio nacional.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r28
+    LEGACY-parcerias-relacoes-contratuais-para-oferta-de-pr-0172421f4b:
+      designation: parcerias
+      definition: Relacoes contratuais para oferta de produtos e servicos.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r28
+    LEGACY-comunicacao-ao-bcb-envio-formal-de-informacao-de-237727de3d:
+      designation: comunicacao ao BCB
+      definition: Envio formal de informacao de status de conformidade.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r29
+    LEGACY-regulamentacao-especifica-norma-procedimental-pa-71dfc5706b:
+      designation: regulamentacao especifica
+      definition: Norma procedimental para forma de comunicacao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r29
+    LEGACY-unica-alteracao-necessaria-situacao-em-que-somen-a11857ef88:
+      designation: unica alteracao necessaria
+      definition: Situacao em que somente o nome empresarial precisa mudar.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r30
+    LEGACY-efetivacao-da-alteracao-data-em-que-a-alteracao--cd1e4c7fb6:
+      designation: efetivacao da alteracao
+      definition: Data em que a alteracao do nome empresarial se torna efetiva.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r31
+    LEGACY-comunicacao-ao-bcb-envio-formal-da-informacao-de-a9dbffc1a4:
+      designation: comunicacao ao BCB
+      definition: Envio formal da informacao de alteracao ao regulador.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r31
+    LEGACY-prazo-de-90-dias-limite-para-a-comunicacao-apos--44bc912143:
+      designation: prazo de 90 dias
+      definition: Limite para a comunicacao apos a efetivacao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r31
+    LEGACY-estatuto-ou-contrato-social-documento-societario-bd8e8aab10:
+      designation: estatuto ou contrato social
+      definition: Documento societario da instituicao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r32
+    LEGACY-alteracao-exclusiva-de-nome-empresarial-alteraca-4cc4c3eac0:
+      designation: alteracao exclusiva de nome empresarial
+      definition: Alteracao societaria limitada ao nome empresarial.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r32
+    LEGACY-pedidos-ja-protocolizados-processos-de-autorizac-af0cb6f399:
+      designation: pedidos ja protocolizados
+      definition: Processos de autorizacao submetidos antes da vigencia.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r33
+    LEGACY-aplicacao-normativa-incidencia-das-regras-a-situ-27bc53504b:
+      designation: aplicacao normativa
+      definition: Incidencia das regras a situacoes em tramite.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r33
+    LEGACY-bcb-autoridade-supervisora-e-autorizadora-cf07dadffd:
+      designation: BCB
+      definition: Autoridade supervisora e autorizadora.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r33
+    LEGACY-baixar-normas-emitir-atos-complementares-de-regu-ad304cdd12:
+      designation: baixar normas
+      definition: Emitir atos complementares de regulamentacao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r34
+    LEGACY-medidas-necessarias-atos-administrativos-para-im-fba2de54cd:
+      designation: medidas necessarias
+      definition: Atos administrativos para implementacao da resolucao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r34
+    LEGACY-bcb-autoridade-competente-para-execucao-da-norma-7b3e7829ce:
+      designation: BCB
+      definition: Autoridade competente para execucao da norma.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r34
+    LEGACY-revogacao-expressa-retirada-formal-de-vigencia-d-c4cc1e3687:
+      designation: revogacao expressa
+      definition: Retirada formal de vigencia de dispositivo normativo anterior.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r35
+    LEGACY-art-8o-da-resolucao-cmn-4-935-2021-dispositivo-e-60ce08c9c6:
+      designation: Art. 8o da Resolucao CMN 4.935/2021
+      definition: Dispositivo explicitamente revogado pela nova resolucao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r35
+    LEGACY-aplicacao-normativa-uso-de-regra-em-atos-e-decis-a1800eb87b:
+      designation: aplicacao normativa
+      definition: Uso de regra em atos e decisoes de conformidade.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r35
+    LEGACY-entrada-em-vigor-inicio-de-eficacia-da-norma-b10ad73921:
+      designation: entrada em vigor
+      definition: Inicio de eficacia da norma.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r36
+    LEGACY-data-de-publicacao-data-de-publicacao-no-dou-7d0368a267:
+      designation: data de publicacao
+      definition: Data de publicacao no DOU.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r36
+    LEGACY-vigencia-normativa-estado-de-eficacia-juridica-d-fdf84d2b67:
+      designation: vigencia normativa
+      definition: Estado de eficacia juridica da resolucao.
+      sourceOccurrences:
+      - legacyRuleId: bcb-rc-17-r36
+  legacyFactReadings:
+  - id: READING-instituicao-autorizada-usa-termo-em-nomenclatura-7b05698b9b
+    reading: instituicao autorizada usa termo em nomenclatura.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-termo-sugere-atividade-0a17b319df
+    reading: termo sugere atividade.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-termo-sugere-tipo-de-instituicao-d96daf576f
+    reading: termo sugere tipo de instituicao.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-pertence-a-conglomerado-p-0b9a056243
+    reading: instituicao autorizada pertence a conglomerado prudencial.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-pertence-a-sistema-cooper-f7cdbe0a0b
+    reading: instituicao autorizada pertence a sistema cooperativo.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-usa-termo-em-apresentacao-a46332dc82
+    reading: instituicao autorizada usa termo em apresentacao ao publico.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-usa-dominio-proprio-em-co-272bfadfcf
+    reading: instituicao autorizada usa dominio proprio em comunicacao eletronica.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-informa-atividades-autori-776cf591cf
+    reading: instituicao autorizada informa atividades autorizadas.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-informa-servicos-autoriza-68f6b7a5d5
+    reading: instituicao autorizada informa servicos autorizados.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-firma-contrato-de-corresp-0602858cb5
+    reading: instituicao autorizada firma contrato de correspondente no pais com entidade.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-estabelece-parceria-com-e-99781b5190
+    reading: instituicao autorizada estabelece parceria com entidade.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-elabora-plano-de-adequaca-cf8531de4b
+    reading: instituicao autorizada elabora plano de adequacao.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  - id: READING-instituicao-autorizada-comunica-condicao-ao-bcb-ec64a9bf93
+    reading: instituicao autorizada comunica condicao ao BCB.
+    source:
+      document: sbvr-bcb-rc-17-28-11-2025.md
+      section: '3.2'
+    roleMappingStatus: pending
+  typedConcepts:
+    C-INST:
+      designation: Instituição autorizada
+      definition: Instituição autorizada a funcionar pelo BCB, no âmbito do art. 1º.
+    C-TERMO:
+      designation: Termo
+      definition: Palavra, fragmento, expressão ou frase usada na nomenclatura ou apresentação, conforme o contexto da norma.
+    C-OBJETO:
+      designation: Atividade ou tipo institucional
+      definition: Atividade ou tipo de instituição para a qual se pode exigir autorização específica; não implica autorização
+        existente.
+    C-AUTORIZACAO:
+      designation: Autorização de funcionamento
+      definition: Autorização concedida pelo BCB; seu objeto e limites dependem de documentação.
+    C-TIPO:
+      designation: Tipo institucional
+      definition: Tipo de instituição objeto de autorização de funcionamento.
+    C-CONGLOMERADO:
+      designation: Conglomerado prudencial
+      definition: Conglomerado prudencial cuja composição deve ser demonstrada.
+    C-SISTEMA:
+      designation: Sistema cooperativo
+      definition: Sistema cooperativo cuja filiação deve ser demonstrada.
+    C-EMAIL:
+      designation: E-mail
+      definition: E-mail utilizado na apresentação ao público ou comunicações abrangidas.
+    C-LINK:
+      designation: Hiperlink
+      definition: Hiperlink utilizado na apresentação ao público ou comunicações abrangidas.
+    C-DOMINIO:
+      designation: Domínio de internet
+      definition: Domínio de internet associado ao e-mail ou hiperlink; titularidade e controle dependem de evidência.
+    C-ATIVIDADE:
+      designation: Atividade específica
+      definition: Atividade específica objeto de autorização pelo BCB.
+    C-SERVICO:
+      designation: Serviço autorizado
+      definition: Serviço financeiro, de ativo virtual, consórcio ou pagamento autorizado, conforme art. 7 II.
+    C-VINCULO:
+      designation: Vínculo de correspondente ou parceria
+      definition: Contrato de correspondente no país ou parceria, conforme escopo do art. 8.
+    C-PLANO:
+      designation: Plano de adequação
+      definition: Plano de adequação mencionado no art. 9 §1.
+    C-PROCEDIMENTO:
+      designation: Procedimento
+      definition: Procedimento previsto no plano para a adequação.
+    C-ETAPA:
+      designation: Etapa
+      definition: Etapa prevista no plano para a adequação.
+    C-PRAZO:
+      designation: Prazo de adequação
+      definition: Prazo previsto no plano para que a instituição se adeque.
+    C-COMPLEXIDADE:
+      designation: Complexidade da adequação
+      definition: Complexidade da adequação a avaliar sem métrica objetiva definida na resolução.
+    C-ALTERACAO:
+      designation: Alteração do nome empresarial
+      definition: Alteração do nome empresarial necessária à adequação da instituição.
+    C-INSTRUMENTO:
+      designation: Estatuto ou contrato social
+      definition: Estatuto ou contrato social da instituição.
+    C-CONDICAO:
+      designation: Condição a comunicar
+      definition: Condição de aderência ou de alteração exclusiva do nome empresarial, nos termos do art. 9 §5.
+    C-BCB:
+      designation: Banco Central do Brasil
+      definition: Autoridade referida pela resolução.
+    C-ITEM-ELETRONICO:
+      designation: Item eletrônico de comunicação
+      definition: E-mail ou hiperlink utilizado em apresentação ao público ou comunicação eletrônica abrangida pelo art. 6º;
+        não presume que ambos existam.
+    C-INFO-DIVULGACAO:
+      designation: Informação enumerada para divulgação
+      definition: Informação sobre atividade específica autorizada, serviço autorizado ou filiação a conglomerado prudencial
+        ou sistema cooperativo aplicável, enumerada no art. 7º.
+    C-FILIACAO:
+      designation: Conglomerado ou sistema cooperativo
+      definition: Conglomerado prudencial ou sistema cooperativo a que a instituição pertença, quando aplicável.
+    C-ATO-EXECUCAO:
+      designation: Norma ou medida de execução
+      definition: Norma ou medida necessária à execução da RC 17 adotada pelo BCB, sem determinação de necessidade ou conteúdo.
+  typedFactTypes:
+    F-CONCEDIDA:
+      reading: A autorização foi concedida à instituição pelo BCB.
+      roles:
+        instituicao: C-INST
+        autorizacao: C-AUTORIZACAO
+    F-NOME-TERMO:
+      reading: A instituição usa o termo no nome empresarial.
+      roles:
+        instituicao: C-INST
+        termo: C-TERMO
+    F-REFERENCIA-CLARA:
+      reading: O termo estabelece clara referência ao objeto da autorização.
+      roles:
+        termo: C-TERMO
+        autorizacao: C-AUTORIZACAO
+    F-NOMENCLATURA-TERMO:
+      reading: A instituição utiliza o termo em sua nomenclatura.
+      roles:
+        instituicao: C-INST
+        termo: C-TERMO
+    F-SUGERE-OBJETO:
+      reading: O termo sugere atividade ou tipo institucional, literalmente ou por semelhança quando aplicável ao art. 3.
+      roles:
+        termo: C-TERMO
+        objeto: C-OBJETO
+    F-AUTORIZADA-OBJETO:
+      reading: A instituição detém autorização específica para o objeto.
+      roles:
+        instituicao: C-INST
+        objeto: C-OBJETO
+    F-MEMBRO-CONGLOMERADO:
+      reading: A instituição integra o conglomerado prudencial.
+      roles:
+        instituicao: C-INST
+        conglomerado: C-CONGLOMERADO
+    F-NOME-CONGLOMERADO:
+      reading: A instituição utiliza o nome do conglomerado em sua nomenclatura.
+      roles:
+        instituicao: C-INST
+        conglomerado: C-CONGLOMERADO
+    F-MEMBRO-SISTEMA:
+      reading: A instituição integra o sistema cooperativo.
+      roles:
+        instituicao: C-INST
+        sistema: C-SISTEMA
+    F-TERMO-SISTEMA:
+      reading: O termo identifica o sistema cooperativo.
+      roles:
+        termo: C-TERMO
+        sistema: C-SISTEMA
+    F-TIPO-AUTORIZADO:
+      reading: O tipo institucional é objeto de autorização da instituição.
+      roles:
+        instituicao: C-INST
+        tipo: C-TIPO
+    F-APRESENTA-TERMO:
+      reading: A instituição utiliza o termo na apresentação ao público.
+      roles:
+        instituicao: C-INST
+        termo: C-TERMO
+    F-CLAREZA-TIPO:
+      reading: O termo deixa claro o tipo institucional aos clientes e usuários.
+      roles:
+        termo: C-TERMO
+        tipo: C-TIPO
+    F-TERMO-ATIVIDADE-TIPO-NOME:
+      reading: O termo sugere atividade, tipo autorizado ou nomenclatura da instituição referida, segundo o art. 5 §1.
+      roles:
+        termo: C-TERMO
+        referida: C-INST
+    F-TERMO-OU-NOME-INST:
+      reading: O termo ou nomenclatura é de uma instituição autorizada referida.
+      roles:
+        termo: C-TERMO
+        referida: C-INST
+    F-APRESENTACAO-CONGLOMERADO:
+      reading: O conglomerado utiliza o termo ou nomenclatura em sua apresentação ao público.
+      roles:
+        conglomerado: C-CONGLOMERADO
+        termo: C-TERMO
+    F-DOMINIO-PROPRIO:
+      reading: O domínio de internet é próprio da instituição.
+      roles:
+        instituicao: C-INST
+        dominio: C-DOMINIO
+    F-EMAIL-PUBLICO:
+      reading: O e-mail é usado pela instituição na apresentação ao público.
+      roles:
+        instituicao: C-INST
+        email: C-EMAIL
+    F-EMAIL-COMUNICACAO:
+      reading: O e-mail é usado pela instituição em comunicação abrangida com cliente ou usuário por sistema eletrônico ou
+        aplicativo de mensagens.
+      roles:
+        instituicao: C-INST
+        email: C-EMAIL
+    F-EMAIL-DOMINIO:
+      reading: O e-mail utiliza o domínio de internet.
+      roles:
+        email: C-EMAIL
+        dominio: C-DOMINIO
+    F-LINK-PUBLICO:
+      reading: O hiperlink é usado pela instituição na apresentação ao público.
+      roles:
+        instituicao: C-INST
+        link: C-LINK
+    F-LINK-COMUNICACAO:
+      reading: O hiperlink é usado pela instituição em comunicação abrangida com cliente ou usuário por sistema eletrônico
+        ou aplicativo de mensagens.
+      roles:
+        instituicao: C-INST
+        link: C-LINK
+    F-LINK-DOMINIO:
+      reading: O hiperlink utiliza o domínio de internet.
+      roles:
+        link: C-LINK
+        dominio: C-DOMINIO
+    F-ATIVIDADE-AUTORIZADA:
+      reading: A atividade específica é objeto de autorização pelo BCB à instituição.
+      roles:
+        instituicao: C-INST
+        atividade: C-ATIVIDADE
+    F-DIVULGA-ATIVIDADE:
+      reading: A instituição faz constar claramente a atividade na sua apresentação ao público.
+      roles:
+        instituicao: C-INST
+        atividade: C-ATIVIDADE
+    F-SERVICO-AUTORIZADO:
+      reading: O serviço é autorizado para a instituição.
+      roles:
+        instituicao: C-INST
+        servico: C-SERVICO
+    F-DIVULGA-SERVICO:
+      reading: A instituição faz constar claramente o serviço autorizado na apresentação ao público.
+      roles:
+        instituicao: C-INST
+        servico: C-SERVICO
+    F-VINCULO-INST:
+      reading: O vínculo de correspondente ou parceria foi firmado pela instituição.
+      roles:
+        instituicao: C-INST
+        vinculo: C-VINCULO
+    F-VINCULO-ANTERIOR:
+      reading: O vínculo foi firmado antes da entrada em vigor da RC 17.
+      roles:
+        vinculo: C-VINCULO
+    F-MEDIDAS-ADEQUACAO-VINCULO:
+      reading: A instituição adota medidas para adequar o vínculo às condições do art. 8 caput.
+      roles:
+        instituicao: C-INST
+        vinculo: C-VINCULO
+    F-AVALIA-ADERENCIA:
+      reading: A instituição avalia sua aderência à RC 17.
+      roles:
+        instituicao: C-INST
+    F-DESACORDO:
+      reading: A instituição está em desacordo com disposição da RC 17.
+      roles:
+        instituicao: C-INST
+    F-ELABORA-PLANO:
+      reading: A instituição elabora plano de adequação.
+      roles:
+        instituicao: C-INST
+        plano: C-PLANO
+    F-APRESENTA-PLANO:
+      reading: A instituição apresenta o plano de adequação ao BCB.
+      roles:
+        instituicao: C-INST
+        plano: C-PLANO
+        autoridade: C-BCB
+    F-PLANO-PROCEDIMENTO:
+      reading: O plano compreende procedimento a adotar.
+      roles:
+        plano: C-PLANO
+        procedimento: C-PROCEDIMENTO
+    F-PLANO-ETAPA:
+      reading: O plano compreende etapa a adotar.
+      roles:
+        plano: C-PLANO
+        etapa: C-ETAPA
+    F-PLANO-PRAZO:
+      reading: O plano compreende prazo para adequação.
+      roles:
+        plano: C-PLANO
+        prazo: C-PRAZO
+    F-PROCEDIMENTO-BASE:
+      reading: O procedimento é fundamentado na complexidade da adequação do plano.
+      roles:
+        plano: C-PLANO
+        procedimento: C-PROCEDIMENTO
+        complexidade: C-COMPLEXIDADE
+    F-ETAPA-BASE:
+      reading: A etapa é fundamentada na complexidade da adequação do plano.
+      roles:
+        plano: C-PLANO
+        etapa: C-ETAPA
+        complexidade: C-COMPLEXIDADE
+    F-PRAZO-BASE:
+      reading: O prazo é fundamentado na complexidade da adequação do plano.
+      roles:
+        plano: C-PLANO
+        prazo: C-PRAZO
+        complexidade: C-COMPLEXIDADE
+    F-PRAZO-ATE-ANO:
+      reading: O prazo previsto no plano é de no máximo um ano.
+      roles:
+        prazo: C-PRAZO
+    F-CONDICAO-ADERENTE:
+      reading: A condição a comunicar corresponde à aderência da instituição à RC 17.
+      roles:
+        instituicao: C-INST
+        condicao: C-CONDICAO
+    F-CONDICAO-SO-NOME:
+      reading: A condição a comunicar corresponde à situação de alteração exclusiva de nome empresarial da instituição.
+      roles:
+        instituicao: C-INST
+        condicao: C-CONDICAO
+    F-COMUNICA-CONDICAO:
+      reading: A instituição comunica a condição ao BCB na forma da regulamentação específica.
+      roles:
+        instituicao: C-INST
+        condicao: C-CONDICAO
+        autoridade: C-BCB
+    F-ALTERACAO-UNICA:
+      reading: A alteração do nome empresarial é a única alteração necessária para adequação da instituição.
+      roles:
+        instituicao: C-INST
+        alteracao: C-ALTERACAO
+    F-EFETIVA-NOME:
+      reading: A instituição efetua a alteração do nome empresarial.
+      roles:
+        instituicao: C-INST
+        alteracao: C-ALTERACAO
+    F-COMUNICA-NOME:
+      reading: A instituição comunica ao BCB a alteração efetivada do nome empresarial.
+      roles:
+        instituicao: C-INST
+        alteracao: C-ALTERACAO
+        autoridade: C-BCB
+    F-ALTERA-INSTRUMENTO:
+      reading: A instituição altera o estatuto ou contrato social.
+      roles:
+        instituicao: C-INST
+        instrumento: C-INSTRUMENTO
+    F-ALTERACAO-SOCIAL-EXCLUSIVA:
+      reading: A alteração do instrumento social consiste exclusivamente na alteração de nome empresarial para adequação à
+        RC 17.
+      roles:
+        instrumento: C-INSTRUMENTO
+        alteracao: C-ALTERACAO
+    F-ITEM-PUBLICO:
+      reading: O item eletrônico é utilizado pela instituição na apresentação ao público.
+      roles:
+        instituicao: C-INST
+        item: C-ITEM-ELETRONICO
+    F-ITEM-COMUNICACAO:
+      reading: O item eletrônico é utilizado pela instituição em comunicação abrangida realizada por sistema eletrônico ou
+        aplicativo de mensagens.
+      roles:
+        instituicao: C-INST
+        item: C-ITEM-ELETRONICO
+    F-ITEM-DOMINIO:
+      reading: O item eletrônico utiliza o domínio de internet.
+      roles:
+        item: C-ITEM-ELETRONICO
+        dominio: C-DOMINIO
+    F-INFO-APLICAVEL:
+      reading: A informação enumerada diz respeito a atividade autorizada, serviço autorizado ou filiação institucional aplicável.
+      roles:
+        instituicao: C-INST
+        informacao: C-INFO-DIVULGACAO
+    F-DIVULGA-INFO:
+      reading: A instituição faz constar claramente a informação enumerada na apresentação ao público.
+      roles:
+        instituicao: C-INST
+        informacao: C-INFO-DIVULGACAO
+    F-FILIACAO-INST:
+      reading: A instituição pertence ao referido conglomerado prudencial ou sistema cooperativo.
+      roles:
+        instituicao: C-INST
+        filiacao: C-FILIACAO
+    F-DIVULGA-FILIACAO:
+      reading: A instituição faz constar claramente o conglomerado prudencial ou sistema cooperativo a que pertence na apresentação
+        ao público.
+      roles:
+        instituicao: C-INST
+        filiacao: C-FILIACAO
+    F-INSTRUMENTO-INST:
+      reading: O estatuto ou contrato social é o instrumento da instituição.
+      roles:
+        instituicao: C-INST
+        instrumento: C-INSTRUMENTO
+    F-BAIXA-OU-ADOTA-ATO:
+      reading: O BCB baixa norma ou adota medida necessária à execução da RC 17.
+      roles:
+        autoridade: C-BCB
+        ato: C-ATO-EXECUCAO
+  lexicalDesignations:
+    LEX-instituicao-autorizada-31dc023347:
+      designation: instituicao autorizada
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termos-no-nome-empresarial-com-referencia-clara--c418b12d11:
+      designation: termos no nome empresarial com referência clara ao objeto da autorização
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termo-na-nomenclatura-que-sugira-atividade-ou-ti-6bc0f95490:
+      designation: termo na nomenclatura que sugira atividade ou tipo não autorizado
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-instituicao-integrante-de-conglomerado-e220e2fca9:
+      designation: instituicao integrante de conglomerado
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-nome-do-conglomerado-na-nomenclatura-c5dcb248ca:
+      designation: nome do conglomerado na nomenclatura
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-cooperativa-de-credito-e-demais-integrantes-do-s-b28dd3b321:
+      designation: cooperativa de crédito e demais integrantes do sistema
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termo-identificador-do-sistema-cooperativo-na-no-5b73629a0d:
+      designation: termo identificador do sistema cooperativo na nomenclatura
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termos-que-esclarecam-tipo-autorizado-na-apresen-fee2ed5994:
+      designation: termos que esclareçam tipo autorizado na apresentação pública
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termos-sugestivos-de-atividade-tipo-sem-autoriza-8bb6cd2b2d:
+      designation: termos sugestivos de atividade/tipo sem autorização específica na apresentação pública
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termo-de-atividade-tipo-ou-nomenclatura-de-insti-0b2eabdf38:
+      designation: termo de atividade, tipo ou nomenclatura de instituição autorizada integrante
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-conglomerado-prudencial-3b101a0579:
+      designation: conglomerado prudencial
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termo-ou-nomenclatura-de-instituicao-autorizada--65e2f10d12:
+      designation: termo ou nomenclatura de instituição autorizada integrante
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-termo-identificador-do-sistema-cooperativo-c0ba5c8803:
+      designation: termo identificador do sistema cooperativo
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-dominio-proprio-em-e-mails-e-hiperlinks-53f0929dac:
+      designation: domínio próprio em e-mails e hiperlinks
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-todos-os-e-mails-9ba610b595:
+      designation: todos os e-mails
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-todos-os-hiperlinks-3ade81450c:
+      designation: todos os hiperlinks
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-informacoes-claras-na-apresentacao-publica-96eff3898e:
+      designation: informações claras na apresentação pública
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-atividades-especificas-autorizadas-2e27114bb7:
+      designation: atividades específicas autorizadas
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-servicos-financeiros-ativos-virtuais-consorcio-e-d1b83ece09:
+      designation: serviços financeiros, ativos virtuais, consórcio e pagamento autorizados
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-conglomerado-ou-sistema-cooperativo-fcda4f1923:
+      designation: conglomerado ou sistema cooperativo
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-entidades-nao-sujeitas-a-autorizacao-nas-hipotes-ab52b5cb9d:
+      designation: entidades não sujeitas à autorização nas hipóteses enumeradas
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-contratos-e-parcerias-anteriores-a-vigencia-dcda8fcdb8:
+      designation: contratos e parcerias anteriores à vigência
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-aderencia-a-resolucao-b91e18ddb7:
+      designation: aderência à resolução
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-plano-de-adequacao-97dd8b3b9c:
+      designation: plano de adequação
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-conteudo-e-prazo-dos-incisos-584e122618:
+      designation: conteúdo e prazo dos incisos
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-procedimentos-etapas-e-prazo-508e94f5e7:
+      designation: procedimentos, etapas e prazo
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-etapas-a-adotar-bde77320f5:
+      designation: etapas a adotar
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-procedimentos-a-adotar-9eb4b36547:
+      designation: procedimentos a adotar
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-prazo-para-adequacao-f1b82b4aef:
+      designation: prazo para adequação
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-plano-ao-bcb-dc7624b559:
+      designation: plano ao BCB
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-prazo-do-plano-14130d0bae:
+      designation: prazo do plano
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-duracao-maxima-de-um-ano-93c17358c3:
+      designation: duração máxima de um ano
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-condicao-de-aderencia-ou-mudanca-exclusiva-de-no-345f7c611e:
+      designation: condição de aderência ou mudança exclusiva de nome
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-nome-empresarial-c31edca8d4:
+      designation: nome empresarial
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-alteracao-do-nome-empresarial-b3003c7a35:
+      designation: alteração do nome empresarial
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-estatuto-ou-contrato-social-6c064ec48e:
+      designation: estatuto ou contrato social
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-bcb-fae8dd8892:
+      designation: BCB
+      status: candidate-designation
+      definitionStatus: not-established
+    LEX-execucao-da-resolucao-5e959cf18f:
+      designation: execução da resolução
+      status: candidate-designation
+      definitionStatus: not-established
+  lexicalFactCandidates:
+    LEXFACT-instituicao-autorizada-utilizar-termos-no-nome-e-6a6935127b:
+      reading: instituicao autorizada — utilizar — termos no nome empresarial com referência clara ao objeto da autorização
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-termos-no-nome-empresarial-com-referencia-clara--c418b12d11
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-utilizar-termo-na-nomencl-45cf3e317a:
+      reading: instituicao autorizada — utilizar — termo na nomenclatura que sugira atividade ou tipo não autorizado
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-termo-na-nomenclatura-que-sugira-atividade-ou-ti-6bc0f95490
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-integrante-de-conglomerado-utilizar--9df3754a24:
+      reading: instituicao integrante de conglomerado — utilizar — nome do conglomerado na nomenclatura
+      roles:
+        subject: LEX-instituicao-integrante-de-conglomerado-e220e2fca9
+        object: LEX-nome-do-conglomerado-na-nomenclatura-c5dcb248ca
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-cooperativa-de-credito-e-demais-integrantes-do-s-57c6f61145:
+      reading: cooperativa de crédito e demais integrantes do sistema — utilizar — termo identificador do sistema cooperativo
+        na nomenclatura
+      roles:
+        subject: LEX-cooperativa-de-credito-e-demais-integrantes-do-s-b28dd3b321
+        object: LEX-termo-identificador-do-sistema-cooperativo-na-no-5b73629a0d
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-utilizar-termos-que-escla-35ed02b7ff:
+      reading: instituicao autorizada — utilizar — termos que esclareçam tipo autorizado na apresentação pública
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-termos-que-esclarecam-tipo-autorizado-na-apresen-fee2ed5994
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-utilizar-termos-sugestivo-c01e4904c5:
+      reading: instituicao autorizada — utilizar — termos sugestivos de atividade/tipo sem autorização específica na apresentação
+        pública
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-termos-sugestivos-de-atividade-tipo-sem-autoriza-8bb6cd2b2d
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-integrante-de-conglomerado-utilizar--f3e6db2004:
+      reading: instituicao integrante de conglomerado — utilizar — termo de atividade, tipo ou nomenclatura de instituição
+        autorizada integrante
+      roles:
+        subject: LEX-instituicao-integrante-de-conglomerado-e220e2fca9
+        object: LEX-termo-de-atividade-tipo-ou-nomenclatura-de-insti-0b2eabdf38
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-conglomerado-prudencial-utilizar-termo-ou-nomenc-43c13af18d:
+      reading: conglomerado prudencial — utilizar — termo ou nomenclatura de instituição autorizada integrante
+      roles:
+        subject: LEX-conglomerado-prudencial-3b101a0579
+        object: LEX-termo-ou-nomenclatura-de-instituicao-autorizada--65e2f10d12
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-cooperativa-de-credito-e-demais-integrantes-do-s-19d0a9b7f6:
+      reading: cooperativa de crédito e demais integrantes do sistema — utilizar — termo identificador do sistema cooperativo
+      roles:
+        subject: LEX-cooperativa-de-credito-e-demais-integrantes-do-s-b28dd3b321
+        object: LEX-termo-identificador-do-sistema-cooperativo-c0ba5c8803
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-utilizar-dominio-proprio--07390921ae:
+      reading: instituicao autorizada — utilizar — domínio próprio em e-mails e hiperlinks
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-dominio-proprio-em-e-mails-e-hiperlinks-53f0929dac
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-utilizar-dominio-proprio--6ebd376780:
+      reading: instituicao autorizada — utilizar domínio próprio — todos os e-mails
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-todos-os-e-mails-9ba610b595
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-utilizar-dominio-proprio--e24c03ed32:
+      reading: instituicao autorizada — utilizar domínio próprio — todos os hiperlinks
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-todos-os-hiperlinks-3ade81450c
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-fazer-constar-informacoes-d5de103fe7:
+      reading: instituicao autorizada — fazer constar — informações claras na apresentação pública
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-informacoes-claras-na-apresentacao-publica-96eff3898e
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-informar-atividades-espec-d3199a5ba3:
+      reading: instituicao autorizada — informar — atividades específicas autorizadas
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-atividades-especificas-autorizadas-2e27114bb7
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-informar-servicos-finance-f05db37909:
+      reading: instituicao autorizada — informar — serviços financeiros, ativos virtuais, consórcio e pagamento autorizados
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-servicos-financeiros-ativos-virtuais-consorcio-e-d1b83ece09
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-informar-conglomerado-ou--43f035d651:
+      reading: instituicao autorizada — informar — conglomerado ou sistema cooperativo
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-conglomerado-ou-sistema-cooperativo-fcda4f1923
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-vedar-contratacao-parceri-95eda6546d:
+      reading: instituicao autorizada — vedar contratação/parceria — entidades não sujeitas à autorização nas hipóteses enumeradas
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-entidades-nao-sujeitas-a-autorizacao-nas-hipotes-ab52b5cb9d
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-adequar-contratos-e-parce-3566710c1d:
+      reading: instituicao autorizada — adequar — contratos e parcerias anteriores à vigência
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-contratos-e-parcerias-anteriores-a-vigencia-dcda8fcdb8
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-avaliar-aderencia-a-resol-197219a09d:
+      reading: instituicao autorizada — avaliar — aderência à resolução
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-aderencia-a-resolucao-b91e18ddb7
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-elaborar-plano-de-adequac-76693c7b51:
+      reading: instituicao autorizada — elaborar — plano de adequação
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-plano-de-adequacao-97dd8b3b9c
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-plano-de-adequacao-compreender-conteudo-e-prazo--88f97e3916:
+      reading: plano de adequação — compreender — conteúdo e prazo dos incisos
+      roles:
+        subject: LEX-plano-de-adequacao-97dd8b3b9c
+        object: LEX-conteudo-e-prazo-dos-incisos-584e122618
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-plano-de-adequacao-compreender-procedimentos-eta-f90a17445e:
+      reading: plano de adequação — compreender — procedimentos, etapas e prazo
+      roles:
+        subject: LEX-plano-de-adequacao-97dd8b3b9c
+        object: LEX-procedimentos-etapas-e-prazo-508e94f5e7
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-plano-de-adequacao-compreender-etapas-a-adotar-43b899e499:
+      reading: plano de adequação — compreender — etapas a adotar
+      roles:
+        subject: LEX-plano-de-adequacao-97dd8b3b9c
+        object: LEX-etapas-a-adotar-bde77320f5
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-plano-de-adequacao-compreender-procedimentos-a-a-773ff7a1b2:
+      reading: plano de adequação — compreender — procedimentos a adotar
+      roles:
+        subject: LEX-plano-de-adequacao-97dd8b3b9c
+        object: LEX-procedimentos-a-adotar-9eb4b36547
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-plano-de-adequacao-compreender-prazo-para-adequa-f9b9bdf955:
+      reading: plano de adequação — compreender — prazo para adequação
+      roles:
+        subject: LEX-plano-de-adequacao-97dd8b3b9c
+        object: LEX-prazo-para-adequacao-f1b82b4aef
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-elaborar-e-apresentar-pla-17c8dcd7b6:
+      reading: instituicao autorizada — elaborar e apresentar — plano ao BCB
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-plano-ao-bcb-dc7624b559
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-apresentar-ao-bcb-plano-d-e09ed1682a:
+      reading: instituicao autorizada — apresentar ao BCB — plano de adequação
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-plano-de-adequacao-97dd8b3b9c
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-prazo-do-plano-limitar-duracao-maxima-de-um-ano-5fe62180d6:
+      reading: prazo do plano — limitar — duração máxima de um ano
+      roles:
+        subject: LEX-prazo-do-plano-14130d0bae
+        object: LEX-duracao-maxima-de-um-ano-93c17358c3
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-comunicar-ao-bcb-condicao-cdc8d4d600:
+      reading: instituicao autorizada — comunicar ao BCB — condição de aderência ou mudança exclusiva de nome
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-condicao-de-aderencia-ou-mudanca-exclusiva-de-no-345f7c611e
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-adequar-nome-empresarial-83cc35e5c6:
+      reading: instituicao autorizada — adequar — nome empresarial
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-nome-empresarial-c31edca8d4
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-efetuar-alteracao-do-nome-2ac7c105f9:
+      reading: instituicao autorizada — efetuar — alteração do nome empresarial
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-alteracao-do-nome-empresarial-b3003c7a35
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-comunicar-ao-bcb-alteraca-ee882492e0:
+      reading: instituicao autorizada — comunicar ao BCB — alteração do nome empresarial
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-alteracao-do-nome-empresarial-b3003c7a35
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-instituicao-autorizada-alterar-estatuto-ou-contr-36df92e848:
+      reading: instituicao autorizada — alterar — estatuto ou contrato social
+      roles:
+        subject: LEX-instituicao-autorizada-31dc023347
+        object: LEX-estatuto-ou-contrato-social-6c064ec48e
+      status: lexical-candidate-not-typed-formula
+    LEXFACT-bcb-baixar-normas-e-adotar-medidas-execucao-da-r-b228327d8b:
+      reading: BCB — baixar normas e adotar medidas — execução da resolução
+      roles:
+        subject: LEX-bcb-fae8dd8892
+        object: LEX-execucao-da-resolucao-5e959cf18f
+      status: lexical-candidate-not-typed-formula
+formulations:
+- candidateId: RC17-art-2-caput-base
+  sourceFragment: art-2-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r02
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: termos no nome empresarial com referência clara ao objeto da autorização
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-utilizar-termos-no-nome-e-6a6935127b
+  ambiguityRefs:
+  - RC17-A-01
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-AUTORIZACAO
+    - kind: exists
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-NOME-TERMO
+        bindings:
+          instituicao: i
+          termo: t
+      - op: fact
+        fact: F-REFERENCIA-CLARA
+        bindings:
+          termo: t
+          autorizacao: a
+    when:
+      op: fact
+      fact: F-CONCEDIDA
+      bindings:
+        instituicao: i
+        autorizacao: a
+    completeness: partial
+    limitations:
+    - A clareza e a correspondência com o objeto da autorização exigem interpretação; não define medida ou algoritmo.
+    - 'Ambiguidades pendentes: RC17-A-01.'
+  formalizationStatus: partial
+  limitations:
+  - A clareza e a correspondência com o objeto da autorização exigem interpretação; não define medida ou algoritmo.
+  - 'Ambiguidades pendentes: RC17-A-01.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-3-caput-base
+  sourceFragment: art-3-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r03
+  modality: prohibition
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: literalmente ou por semelhança morfológica/fonética
+      refs: []
+      exceptionRefs:
+      - art-3-par-1
+      - art-3-par-2
+    demand:
+      action: utilizar
+      object: termo na nomenclatura que sugira atividade ou tipo não autorizado
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-utilizar-termo-na-nomencl-45cf3e317a
+  ambiguityRefs:
+  - RC17-A-02
+  granularity: compound-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    - kind: forall
+      variable: o
+      concept: C-OBJETO
+    assertion:
+      op: fact
+      fact: F-NOMENCLATURA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SUGERE-OBJETO
+        bindings:
+          termo: t
+          objeto: o
+      - op: not
+        operand:
+          op: fact
+          fact: F-AUTORIZADA-OBJETO
+          bindings:
+            instituicao: i
+            objeto: o
+    completeness: partial
+    limitations:
+    - A negativa de autorização exige informação explícita confiável, não ausência de registro. Sem composição das exceções
+      §§1–2 nem aferição fonética/morfológica.
+    - 'Ambiguidades pendentes: RC17-A-02.'
+    - 'Exceções a revisar no catálogo: art-3-par-1, art-3-par-2.'
+  formalizationStatus: partial
+  limitations:
+  - A negativa de autorização exige informação explícita confiável, não ausência de registro. Sem composição das exceções
+    §§1–2 nem aferição fonética/morfológica.
+  - 'Ambiguidades pendentes: RC17-A-02.'
+  - 'Exceções a revisar no catálogo: art-3-par-1, art-3-par-2.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-3-par-1-base
+  sourceFragment: art-3-par-1
+  sourceContextRefs:
+  - art-3-caput
+  legacyRuleIds: []
+  modality: permission
+  scopeKind: governing-context
+  scd:
+    scope:
+      subjectDesignation: instituicao integrante de conglomerado
+      subjectRef: LEX-instituicao-integrante-de-conglomerado-e220e2fca9
+      contextRefs:
+      - art-3-caput
+    condition:
+      text: desde que satisfeitas as condições dos incisos
+      refs:
+      - art-3-par-1-inc-I
+      - art-3-par-1-inc-II
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: nome do conglomerado na nomenclatura
+      factTypeCandidateRef: LEXFACT-instituicao-integrante-de-conglomerado-utilizar--9df3754a24
+  ambiguityRefs:
+  - RC17-A-10
+  granularity: group-scope
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: g
+      concept: C-CONGLOMERADO
+    assertion:
+      op: fact
+      fact: F-NOME-CONGLOMERADO
+      bindings:
+        instituicao: i
+        conglomerado: g
+    when:
+      op: fact
+      fact: F-MEMBRO-CONGLOMERADO
+      bindings:
+        instituicao: i
+        conglomerado: g
+    completeness: partial
+    limitations:
+    - 'Recorte da filiação e da conduta apenas. Os incisos I e II e o art. 2º condicionam a permissão: não resolvidos neste
+      modelo nem dispensados.'
+    - 'Ambiguidades pendentes: RC17-A-10.'
+    - 'Referências condicionantes conservadas no catálogo: art-3-par-1-inc-I, art-3-par-1-inc-II.'
+  formalizationStatus: partial
+  limitations:
+  - 'Recorte da filiação e da conduta apenas. Os incisos I e II e o art. 2º condicionam a permissão: não resolvidos neste
+    modelo nem dispensados.'
+  - 'Ambiguidades pendentes: RC17-A-10.'
+  - 'Referências condicionantes conservadas no catálogo: art-3-par-1-inc-I, art-3-par-1-inc-II.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-3-par-2-base
+  sourceFragment: art-3-par-2
+  sourceContextRefs:
+  - art-3-caput
+  legacyRuleIds:
+  - bcb-rc-17-r06
+  modality: permission
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: cooperativa de crédito e demais integrantes do sistema
+      subjectRef: LEX-cooperativa-de-credito-e-demais-integrantes-do-s-b28dd3b321
+      contextRefs:
+      - art-3-caput
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: termo identificador do sistema cooperativo na nomenclatura
+      factTypeCandidateRef: LEXFACT-cooperativa-de-credito-e-demais-integrantes-do-s-57c6f61145
+  ambiguityRefs: []
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-SISTEMA
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-NOMENCLATURA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-SISTEMA
+        bindings:
+          instituicao: i
+          sistema: s
+      - op: fact
+        fact: F-TERMO-SISTEMA
+        bindings:
+          termo: t
+          sistema: s
+    completeness: structured-draft
+    limitations:
+    - Filiação e identidade do sistema são condições factuais documentadas, não inferidas pelo nome.
+  formalizationStatus: structured-draft
+  limitations:
+  - Filiação e identidade do sistema são condições factuais documentadas, não inferidas pelo nome.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-4-caput-base
+  sourceFragment: art-4-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r07
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: termos que esclareçam tipo autorizado na apresentação pública
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-utilizar-termos-que-escla-35ed02b7ff
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: y
+      concept: C-TIPO
+    - kind: exists
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-APRESENTA-TERMO
+        bindings:
+          instituicao: i
+          termo: t
+      - op: fact
+        fact: F-CLAREZA-TIPO
+        bindings:
+          termo: t
+          tipo: y
+    when:
+      op: fact
+      fact: F-TIPO-AUTORIZADO
+      bindings:
+        instituicao: i
+        tipo: y
+    completeness: partial
+    limitations:
+    - A clareza e a cobertura dos canais não foram operacionalizadas.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  formalizationStatus: partial
+  limitations:
+  - A clareza e a cobertura dos canais não foram operacionalizadas.
+  - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-5-caput-base
+  sourceFragment: art-5-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r08
+  modality: prohibition
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: null
+      refs: []
+      exceptionRefs:
+      - art-5-par-1
+      - art-5-par-2
+      - art-5-par-3
+    demand:
+      action: utilizar
+      object: termos sugestivos de atividade/tipo sem autorização específica na apresentação pública
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-utilizar-termos-sugestivo-c01e4904c5
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  granularity: compound-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    - kind: forall
+      variable: o
+      concept: C-OBJETO
+    assertion:
+      op: fact
+      fact: F-APRESENTA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SUGERE-OBJETO
+        bindings:
+          termo: t
+          objeto: o
+      - op: not
+        operand:
+          op: fact
+          fact: F-AUTORIZADA-OBJETO
+          bindings:
+            instituicao: i
+            objeto: o
+    completeness: partial
+    limitations:
+    - A sugestão é avaliada no contexto da apresentação pública. Exceções dos §§1–3 não compostas nem decididas; ausência
+      de autorização deve ser comprovada.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+    - 'Exceções a revisar no catálogo: art-5-par-1, art-5-par-2, art-5-par-3.'
+  formalizationStatus: partial
+  limitations:
+  - A sugestão é avaliada no contexto da apresentação pública. Exceções dos §§1–3 não compostas nem decididas; ausência de
+    autorização deve ser comprovada.
+  - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  - 'Exceções a revisar no catálogo: art-5-par-1, art-5-par-2, art-5-par-3.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-5-par-1-base
+  sourceFragment: art-5-par-1
+  sourceContextRefs:
+  - art-5-caput
+  legacyRuleIds:
+  - bcb-rc-17-r09
+  modality: permission
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao integrante de conglomerado
+      subjectRef: LEX-instituicao-integrante-de-conglomerado-e220e2fca9
+      contextRefs:
+      - art-5-caput
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: termo de atividade, tipo ou nomenclatura de instituição autorizada integrante
+      factTypeCandidateRef: LEXFACT-instituicao-integrante-de-conglomerado-utilizar--f3e6db2004
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: j
+      concept: C-INST
+    - kind: forall
+      variable: g
+      concept: C-CONGLOMERADO
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-APRESENTA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-CONGLOMERADO
+        bindings:
+          instituicao: i
+          conglomerado: g
+      - op: fact
+        fact: F-MEMBRO-CONGLOMERADO
+        bindings:
+          instituicao: j
+          conglomerado: g
+      - op: fact
+        fact: F-TERMO-ATIVIDADE-TIPO-NOME
+        bindings:
+          termo: t
+          referida: j
+    completeness: partial
+    limitations:
+    - Recorte da referência à instituição autorizada integrante; sem critérios de identificação de termos sugestivos ou dos
+      canais.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte da referência à instituição autorizada integrante; sem critérios de identificação de termos sugestivos ou dos
+    canais.
+  - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-5-par-2-base
+  sourceFragment: art-5-par-2
+  sourceContextRefs:
+  - art-5-caput
+  legacyRuleIds:
+  - bcb-rc-17-r10
+  modality: permission
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: conglomerado prudencial
+      subjectRef: LEX-conglomerado-prudencial-3b101a0579
+      contextRefs:
+      - art-5-caput
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: termo ou nomenclatura de instituição autorizada integrante
+      factTypeCandidateRef: LEXFACT-conglomerado-prudencial-utilizar-termo-ou-nomenc-43c13af18d
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: j
+      concept: C-INST
+    - kind: forall
+      variable: g
+      concept: C-CONGLOMERADO
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-APRESENTACAO-CONGLOMERADO
+      bindings:
+        conglomerado: g
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-CONGLOMERADO
+        bindings:
+          instituicao: j
+          conglomerado: g
+      - op: fact
+        fact: F-TERMO-OU-NOME-INST
+        bindings:
+          termo: t
+          referida: j
+    completeness: partial
+    limitations:
+    - Não equipara a apresentação do conglomerado à de instituição integrante; escopo da apresentação e prova de identidade
+      pendentes.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  formalizationStatus: partial
+  limitations:
+  - Não equipara a apresentação do conglomerado à de instituição integrante; escopo da apresentação e prova de identidade
+    pendentes.
+  - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-5-par-3-base
+  sourceFragment: art-5-par-3
+  sourceContextRefs:
+  - art-5-caput
+  legacyRuleIds:
+  - bcb-rc-17-r11
+  modality: permission
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: cooperativa de crédito e demais integrantes do sistema
+      subjectRef: LEX-cooperativa-de-credito-e-demais-integrantes-do-s-b28dd3b321
+      contextRefs:
+      - art-5-caput
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: termo identificador do sistema cooperativo
+      factTypeCandidateRef: LEXFACT-cooperativa-de-credito-e-demais-integrantes-do-s-19d0a9b7f6
+  ambiguityRefs:
+  - RC17-A-04
+  - RC17-A-12
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-SISTEMA
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-APRESENTA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-SISTEMA
+        bindings:
+          instituicao: i
+          sistema: s
+      - op: fact
+        fact: F-TERMO-SISTEMA
+        bindings:
+          termo: t
+          sistema: s
+    completeness: partial
+    limitations:
+    - Não estende automaticamente a permissão da nomenclatura à apresentação; faculdades separadas, com âmbito e evidências
+      ainda dependentes de revisão.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  formalizationStatus: partial
+  limitations:
+  - Não estende automaticamente a permissão da nomenclatura à apresentação; faculdades separadas, com âmbito e evidências
+    ainda dependentes de revisão.
+  - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-6-caput-base
+  sourceFragment: art-6-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: apresentação e comunicação eletrônica
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar
+      object: domínio próprio em e-mails e hiperlinks
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-utilizar-dominio-proprio--07390921ae
+  ambiguityRefs:
+  - RC17-A-03
+  - RC17-A-04
+  granularity: compound-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: x
+      concept: C-ITEM-ELETRONICO
+    - kind: forall
+      variable: d
+      concept: C-DOMINIO
+    assertion:
+      op: fact
+      fact: F-DOMINIO-PROPRIO
+      bindings:
+        instituicao: i
+        dominio: d
+    when:
+      op: all
+      operands:
+      - op: any
+        operands:
+        - op: fact
+          fact: F-ITEM-PUBLICO
+          bindings:
+            instituicao: i
+            item: x
+        - op: fact
+          fact: F-ITEM-COMUNICACAO
+          bindings:
+            instituicao: i
+            item: x
+      - op: fact
+        fact: F-ITEM-DOMINIO
+        bindings:
+          item: x
+          dominio: d
+    completeness: partial
+    limitations:
+    - Recorte de domínio associado aos itens observados; decomposições e-mail/link mantêm escopos independentes. Quantificação
+      de item único não pressupõe que ambos os tipos ocorram. Não resolve propriedade, redirecionamentos ou cobertura da comunicação.
+    - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte de domínio associado aos itens observados; decomposições e-mail/link mantêm escopos independentes. Quantificação
+    de item único não pressupõe que ambos os tipos ocorram. Não resolve propriedade, redirecionamentos ou cobertura da comunicação.
+  - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-6-caput-email
+  sourceFragment: art-6-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  modality: obligation
+  scopeKind: decomposition-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: comunicações eletrônicas e apresentação pública
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar domínio próprio
+      object: todos os e-mails
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-utilizar-dominio-proprio--6ebd376780
+  ambiguityRefs:
+  - RC17-A-03
+  - RC17-A-04
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: e
+      concept: C-EMAIL
+    - kind: forall
+      variable: d
+      concept: C-DOMINIO
+    assertion:
+      op: fact
+      fact: F-DOMINIO-PROPRIO
+      bindings:
+        instituicao: i
+        dominio: d
+    when:
+      op: all
+      operands:
+      - op: any
+        operands:
+        - op: fact
+          fact: F-EMAIL-PUBLICO
+          bindings:
+            instituicao: i
+            email: e
+        - op: fact
+          fact: F-EMAIL-COMUNICACAO
+          bindings:
+            instituicao: i
+            email: e
+      - op: fact
+        fact: F-EMAIL-DOMINIO
+        bindings:
+          email: e
+          dominio: d
+    completeness: partial
+    limitations:
+    - Somente e-mails observados no escopo e com domínio associado; ausência de domínio ou prova de propriedade permanece
+      pendente.
+    - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  formalizationStatus: partial
+  limitations:
+  - Somente e-mails observados no escopo e com domínio associado; ausência de domínio ou prova de propriedade permanece pendente.
+  - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  reviewStatus: pending
+  promotion: blocked
+  parentCandidate: RC17-art-6-caput-base
+  relationshipToParent: decomposition
+- candidateId: RC17-art-6-caput-link
+  sourceFragment: art-6-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  modality: obligation
+  scopeKind: decomposition-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: comunicações eletrônicas e apresentação pública
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: utilizar domínio próprio
+      object: todos os hiperlinks
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-utilizar-dominio-proprio--e24c03ed32
+  ambiguityRefs:
+  - RC17-A-03
+  - RC17-A-04
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: h
+      concept: C-LINK
+    - kind: forall
+      variable: d
+      concept: C-DOMINIO
+    assertion:
+      op: fact
+      fact: F-DOMINIO-PROPRIO
+      bindings:
+        instituicao: i
+        dominio: d
+    when:
+      op: all
+      operands:
+      - op: any
+        operands:
+        - op: fact
+          fact: F-LINK-PUBLICO
+          bindings:
+            instituicao: i
+            link: h
+        - op: fact
+          fact: F-LINK-COMUNICACAO
+          bindings:
+            instituicao: i
+            link: h
+      - op: fact
+        fact: F-LINK-DOMINIO
+        bindings:
+          link: h
+          dominio: d
+    completeness: partial
+    limitations:
+    - Somente hiperlinks observados no escopo e com domínio associado; redirecionamentos e encurtadores não são aceitos nem
+      rejeitados automaticamente.
+    - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  formalizationStatus: partial
+  limitations:
+  - Somente hiperlinks observados no escopo e com domínio associado; redirecionamentos e encurtadores não são aceitos nem
+    rejeitados automaticamente.
+  - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  reviewStatus: pending
+  promotion: blocked
+  parentCandidate: RC17-art-6-caput-base
+  relationshipToParent: decomposition
+- candidateId: RC17-art-7-caput-base
+  sourceFragment: art-7-caput
+  sourceContextRefs: []
+  legacyRuleIds: []
+  modality: obligation
+  scopeKind: governing-context
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: fazer constar
+      object: informações claras na apresentação pública
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-fazer-constar-informacoes-d5de103fe7
+  ambiguityRefs: []
+  granularity: group-scope
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: x
+      concept: C-INFO-DIVULGACAO
+    assertion:
+      op: fact
+      fact: F-DIVULGA-INFO
+      bindings:
+        instituicao: i
+        informacao: x
+    when:
+      op: fact
+      fact: F-INFO-APLICAVEL
+      bindings:
+        instituicao: i
+        informacao: x
+    completeness: partial
+    limitations:
+    - Informações enumeradas nos incisos; condicionadas à autorização ou filiação. Cada classe tem recorte próprio nos incisos
+      sem pressupor existência das quatro classes. Não determina a cobertura dos canais nem a clareza, nem modela integralmente
+      a extensão por correspondentes/parcerias do parágrafo único.
+  formalizationStatus: partial
+  limitations:
+  - Informações enumeradas nos incisos; condicionadas à autorização ou filiação. Cada classe tem recorte próprio nos incisos
+    sem pressupor existência das quatro classes. Não determina a cobertura dos canais nem a clareza, nem modela integralmente
+    a extensão por correspondentes/parcerias do parágrafo único.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-7-inc-I-base
+  sourceFragment: art-7-inc-I
+  sourceContextRefs:
+  - art-7-caput
+  legacyRuleIds:
+  - bcb-rc-17-r13
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-7-caput
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: informar
+      object: atividades específicas autorizadas
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-informar-atividades-espec-d3199a5ba3
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ATIVIDADE
+    assertion:
+      op: fact
+      fact: F-DIVULGA-ATIVIDADE
+      bindings:
+        instituicao: i
+        atividade: a
+    when:
+      op: fact
+      fact: F-ATIVIDADE-AUTORIZADA
+      bindings:
+        instituicao: i
+        atividade: a
+    completeness: partial
+    limitations:
+    - Herda a exigência de clareza e a extensão a correspondentes/parcerias no parágrafo único; cobertura não comprovada.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  formalizationStatus: partial
+  limitations:
+  - Herda a exigência de clareza e a extensão a correspondentes/parcerias no parágrafo único; cobertura não comprovada.
+  - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-7-inc-II-base
+  sourceFragment: art-7-inc-II
+  sourceContextRefs:
+  - art-7-caput
+  legacyRuleIds:
+  - bcb-rc-17-r14
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-7-caput
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: informar
+      object: serviços financeiros, ativos virtuais, consórcio e pagamento autorizados
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-informar-servicos-finance-f05db37909
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-DIVULGA-SERVICO
+      bindings:
+        instituicao: i
+        servico: s
+    when:
+      op: fact
+      fact: F-SERVICO-AUTORIZADO
+      bindings:
+        instituicao: i
+        servico: s
+    completeness: partial
+    limitations:
+    - Herda clareza e extensão a correspondentes/parcerias; autorização e classe de serviço são fatos verificados, não inferidos.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  formalizationStatus: partial
+  limitations:
+  - Herda clareza e extensão a correspondentes/parcerias; autorização e classe de serviço são fatos verificados, não inferidos.
+  - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-7-inc-III-base
+  sourceFragment: art-7-inc-III
+  sourceContextRefs:
+  - art-7-caput
+  legacyRuleIds:
+  - bcb-rc-17-r15
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-7-caput
+    condition:
+      text: quando aplicável
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: informar
+      object: conglomerado ou sistema cooperativo
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-informar-conglomerado-ou--43f035d651
+  ambiguityRefs:
+  - RC17-A-01
+  - RC17-A-04
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: v
+      concept: C-FILIACAO
+    assertion:
+      op: fact
+      fact: F-DIVULGA-FILIACAO
+      bindings:
+        instituicao: i
+        filiacao: v
+    when:
+      op: fact
+      fact: F-FILIACAO-INST
+      bindings:
+        instituicao: i
+        filiacao: v
+    completeness: partial
+    limitations:
+    - Filiação efetiva é condição de aplicabilidade; não presume ambas as formas de filiação. A formulação não toma ausência
+      de prova de filiação como não aplicabilidade, nem resolve clareza ou extensão a parceiros.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  formalizationStatus: partial
+  limitations:
+  - Filiação efetiva é condição de aplicabilidade; não presume ambas as formas de filiação. A formulação não toma ausência
+    de prova de filiação como não aplicabilidade, nem resolve clareza ou extensão a parceiros.
+  - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-8-caput-base
+  sourceFragment: art-8-caput
+  sourceContextRefs: []
+  legacyRuleIds: []
+  modality: prohibition
+  scopeKind: governing-context
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: atividades ligadas à oferta financeira e de pagamento
+      refs:
+      - art-8-inc-I
+      - art-8-inc-II
+      exceptionRefs:
+      - art-8-par-2-inc-I
+      - art-8-par-2-inc-II
+    demand:
+      action: vedar contratação/parceria
+      object: entidades não sujeitas à autorização nas hipóteses enumeradas
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-vedar-contratacao-parceri-95eda6546d
+  ambiguityRefs:
+  - RC17-A-11
+  granularity: group-scope
+  temporal: []
+  formula: null
+  formalizationStatus: review-required
+  limitations:
+  - Sem formulação lógica tipada aprovada para este candidato; preservar escopo, condições, exceções e sujeito antes da formalização.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-8-par-1-base
+  sourceFragment: art-8-par-1
+  sourceContextRefs:
+  - art-8-caput
+  legacyRuleIds:
+  - bcb-rc-17-r19
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-8-caput
+    condition:
+      text: um ano da entrada em vigor
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: adequar
+      object: contratos e parcerias anteriores à vigência
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-adequar-contratos-e-parce-3566710c1d
+  ambiguityRefs: []
+  granularity: leaf-candidate
+  temporal:
+  - relation: deadline
+    amount: P1Y
+    event: Entrada em vigor da RC 17; adoção de medidas para adequar vínculos anteriores.
+    date: null
+    evidenceFragment: art-8-par-1
+    note: Um ano contado da vigência; incidência e contagem ainda sujeitas a revisão.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: v
+      concept: C-VINCULO
+    assertion:
+      op: fact
+      fact: F-MEDIDAS-ADEQUACAO-VINCULO
+      bindings:
+        instituicao: i
+        vinculo: v
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-VINCULO-INST
+        bindings:
+          instituicao: i
+          vinculo: v
+      - op: fact
+        fact: F-VINCULO-ANTERIOR
+        bindings:
+          vinculo: v
+    completeness: partial
+    limitations:
+    - A incidência e as medidas de adequação dependem do caput (A-11) e das exceções do §2; nenhuma conjunção/disjunção dos
+      incisos foi assumida. Prazo consta em restrição temporal documental.
+  formalizationStatus: partial
+  limitations:
+  - A incidência e as medidas de adequação dependem do caput (A-11) e das exceções do §2; nenhuma conjunção/disjunção dos
+    incisos foi assumida. Prazo consta em restrição temporal documental.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-9-caput-base
+  sourceFragment: art-9-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r22
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: avaliar
+      object: aderência à resolução
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-avaliar-aderencia-a-resol-197219a09d
+  ambiguityRefs: []
+  granularity: compound-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    assertion:
+      op: fact
+      fact: F-AVALIA-ADERENCIA
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - 'Recorte da obrigação de avaliar; cláusulas dependentes e decomposições tratadas separadamente. '
+    - Expressa a obrigação de realizar avaliação, não uma afirmação de aderência nem um algoritmo de compliance.
+  formalizationStatus: partial
+  limitations:
+  - 'Recorte da obrigação de avaliar; cláusulas dependentes e decomposições tratadas separadamente. '
+  - Expressa a obrigação de realizar avaliação, não uma afirmação de aderência nem um algoritmo de compliance.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-9-par-1-base
+  sourceFragment: art-9-par-1
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds:
+  - bcb-rc-17-r23
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-9-caput
+    condition:
+      text: em desacordo com a resolução
+      refs: []
+      exceptionRefs:
+      - art-9-par-4-inc-I
+      - art-9-par-4-inc-II
+    demand:
+      action: elaborar
+      object: plano de adequação
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-elaborar-plano-de-adequac-76693c7b51
+  ambiguityRefs: []
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    assertion:
+      op: fact
+      fact: F-ELABORA-PLANO
+      bindings:
+        instituicao: i
+        plano: p
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Exige determinação do desacordo, preserva as exceções §4 sem compor a dispensa de elaboração do plano.
+    - 'Exceções a revisar no catálogo: art-9-par-4-inc-I, art-9-par-4-inc-II.'
+  formalizationStatus: partial
+  limitations:
+  - Exige determinação do desacordo, preserva as exceções §4 sem compor a dispensa de elaboração do plano.
+  - 'Exceções a revisar no catálogo: art-9-par-4-inc-I, art-9-par-4-inc-II.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-9-par-2-base
+  sourceFragment: art-9-par-2
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds: []
+  modality: obligation
+  scopeKind: governing-context
+  scd:
+    scope:
+      subjectDesignation: plano de adequação
+      subjectRef: LEX-plano-de-adequacao-97dd8b3b9c
+      contextRefs:
+      - art-9-caput
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: compreender
+      object: conteúdo e prazo dos incisos
+      factTypeCandidateRef: LEXFACT-plano-de-adequacao-compreender-conteudo-e-prazo--88f97e3916
+  ambiguityRefs: []
+  granularity: group-scope
+  temporal:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: r
+      concept: C-PROCEDIMENTO
+    - kind: exists
+      variable: e
+      concept: C-ETAPA
+    - kind: exists
+      variable: z
+      concept: C-PRAZO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PROCEDIMENTO
+        bindings:
+          plano: p
+          procedimento: r
+      - op: fact
+        fact: F-PLANO-ETAPA
+        bindings:
+          plano: p
+          etapa: e
+      - op: fact
+        fact: F-PLANO-PRAZO
+        bindings:
+          plano: p
+          prazo: z
+      - op: fact
+        fact: F-PROCEDIMENTO-BASE
+        bindings:
+          plano: p
+          procedimento: r
+          complexidade: c
+      - op: fact
+        fact: F-ETAPA-BASE
+        bindings:
+          plano: p
+          etapa: e
+          complexidade: c
+      - op: fact
+        fact: F-PRAZO-BASE
+        bindings:
+          plano: p
+          prazo: z
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de conteúdo do plano do inciso I; obrigação de elaboração e apresentação no inciso II está em formulações próprias.
+      Nenhuma métrica de complexidade.
+  formalizationStatus: partial
+  limitations:
+  - Recorte de conteúdo do plano do inciso I; obrigação de elaboração e apresentação no inciso II está em formulações próprias.
+    Nenhuma métrica de complexidade.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-9-par-2-inc-I-base
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: plano de adequação
+      subjectRef: LEX-plano-de-adequacao-97dd8b3b9c
+      contextRefs:
+      - art-9-caput
+      - art-9-par-2
+    condition:
+      text: baseado na complexidade da adequação
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: compreender
+      object: procedimentos, etapas e prazo
+      factTypeCandidateRef: LEXFACT-plano-de-adequacao-compreender-procedimentos-eta-f90a17445e
+  ambiguityRefs:
+  - RC17-A-07
+  granularity: compound-candidate
+  temporal:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: r
+      concept: C-PROCEDIMENTO
+    - kind: exists
+      variable: e
+      concept: C-ETAPA
+    - kind: exists
+      variable: z
+      concept: C-PRAZO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PROCEDIMENTO
+        bindings:
+          plano: p
+          procedimento: r
+      - op: fact
+        fact: F-PLANO-ETAPA
+        bindings:
+          plano: p
+          etapa: e
+      - op: fact
+        fact: F-PLANO-PRAZO
+        bindings:
+          plano: p
+          prazo: z
+      - op: fact
+        fact: F-PROCEDIMENTO-BASE
+        bindings:
+          plano: p
+          procedimento: r
+          complexidade: c
+      - op: fact
+        fact: F-ETAPA-BASE
+        bindings:
+          plano: p
+          etapa: e
+          complexidade: c
+      - op: fact
+        fact: F-PRAZO-BASE
+        bindings:
+          plano: p
+          prazo: z
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Não quantifica complexidade ou comprova suficiência do procedimento, etapa ou prazo. Prazo máximo do §3 é restrição
+      temporal distinta.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  formalizationStatus: partial
+  limitations:
+  - Não quantifica complexidade ou comprova suficiência do procedimento, etapa ou prazo. Prazo máximo do §3 é restrição temporal
+    distinta.
+  - 'Ambiguidades pendentes: RC17-A-07.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-9-par-2-inc-I-steps
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  scopeKind: decomposition-candidate
+  scd:
+    scope:
+      subjectDesignation: plano de adequação
+      subjectRef: LEX-plano-de-adequacao-97dd8b3b9c
+      contextRefs:
+      - art-9-caput
+      - art-9-par-2
+    condition:
+      text: com base na complexidade da adequação
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: compreender
+      object: etapas a adotar
+      factTypeCandidateRef: LEXFACT-plano-de-adequacao-compreender-etapas-a-adotar-43b899e499
+  ambiguityRefs:
+  - RC17-A-07
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: e
+      concept: C-ETAPA
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-ETAPA
+        bindings:
+          plano: p
+          etapa: e
+      - op: fact
+        fact: F-ETAPA-BASE
+        bindings:
+          plano: p
+          etapa: e
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de etapas; não substitui o conteúdo mínimo completo.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte de etapas; não substitui o conteúdo mínimo completo.
+  - 'Ambiguidades pendentes: RC17-A-07.'
+  reviewStatus: pending
+  promotion: blocked
+  parentCandidate: RC17-art-9-par-2-inc-I-base
+  relationshipToParent: decomposition
+- candidateId: RC17-art-9-par-2-inc-I-procedures
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  scopeKind: decomposition-candidate
+  scd:
+    scope:
+      subjectDesignation: plano de adequação
+      subjectRef: LEX-plano-de-adequacao-97dd8b3b9c
+      contextRefs:
+      - art-9-caput
+      - art-9-par-2
+    condition:
+      text: com base na complexidade da adequação
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: compreender
+      object: procedimentos a adotar
+      factTypeCandidateRef: LEXFACT-plano-de-adequacao-compreender-procedimentos-a-a-773ff7a1b2
+  ambiguityRefs:
+  - RC17-A-07
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: r
+      concept: C-PROCEDIMENTO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PROCEDIMENTO
+        bindings:
+          plano: p
+          procedimento: r
+      - op: fact
+        fact: F-PROCEDIMENTO-BASE
+        bindings:
+          plano: p
+          procedimento: r
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de procedimentos; não substitui o conteúdo mínimo completo.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte de procedimentos; não substitui o conteúdo mínimo completo.
+  - 'Ambiguidades pendentes: RC17-A-07.'
+  reviewStatus: pending
+  promotion: blocked
+  parentCandidate: RC17-art-9-par-2-inc-I-base
+  relationshipToParent: decomposition
+- candidateId: RC17-art-9-par-2-inc-I-duration
+  sourceFragment: art-9-par-2-inc-I
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  modality: obligation
+  scopeKind: decomposition-candidate
+  scd:
+    scope:
+      subjectDesignation: plano de adequação
+      subjectRef: LEX-plano-de-adequacao-97dd8b3b9c
+      contextRefs:
+      - art-9-caput
+      - art-9-par-2
+    condition:
+      text: com base na complexidade da adequação; art. 9 §3
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: compreender
+      object: prazo para adequação
+      factTypeCandidateRef: LEXFACT-plano-de-adequacao-compreender-prazo-para-adequa-f9b9bdf955
+  ambiguityRefs:
+  - RC17-A-07
+  granularity: leaf-candidate
+  temporal:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: z
+      concept: C-PRAZO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PRAZO
+        bindings:
+          plano: p
+          prazo: z
+      - op: fact
+        fact: F-PRAZO-BASE
+        bindings:
+          plano: p
+          prazo: z
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de prazo baseado em complexidade; limite máximo indicado separadamente, sem contagem de prazo jurídico.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte de prazo baseado em complexidade; limite máximo indicado separadamente, sem contagem de prazo jurídico.
+  - 'Ambiguidades pendentes: RC17-A-07.'
+  reviewStatus: pending
+  promotion: blocked
+  parentCandidate: RC17-art-9-par-2-inc-I-base
+  relationshipToParent: decomposition
+- candidateId: RC17-art-9-par-2-inc-II-base
+  sourceFragment: art-9-par-2-inc-II
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-9-caput
+      - art-9-par-2
+    condition:
+      text: 120 dias da entrada em vigor
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: elaborar e apresentar
+      object: plano ao BCB
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-elaborar-e-apresentar-pla-17c8dcd7b6
+  ambiguityRefs:
+  - RC17-A-13
+  granularity: compound-candidate
+  temporal:
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-ELABORA-PLANO
+        bindings:
+          instituicao: i
+          plano: p
+      - op: fact
+        fact: F-APRESENTA-PLANO
+        bindings:
+          instituicao: i
+          plano: p
+          autoridade: b
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Recorte de elaboração e apresentação do plano do §1; aplicabilidade e exceções do §4 não resolvidas. Prazo de 120 dias
+      consta separado, sem cálculo de data final.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte de elaboração e apresentação do plano do §1; aplicabilidade e exceções do §4 não resolvidas. Prazo de 120 dias
+    consta separado, sem cálculo de data final.
+  - 'Ambiguidades pendentes: RC17-A-13.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-9-par-2-inc-II-prepare
+  sourceFragment: art-9-par-2-inc-II
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  modality: obligation
+  scopeKind: decomposition-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-9-caput
+      - art-9-par-2
+    condition:
+      text: 120 dias da entrada em vigor
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: elaborar
+      object: plano de adequação
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-elaborar-plano-de-adequac-76693c7b51
+  ambiguityRefs:
+  - RC17-A-13
+  granularity: leaf-candidate
+  temporal:
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    assertion:
+      op: fact
+      fact: F-ELABORA-PLANO
+      bindings:
+        instituicao: i
+        plano: p
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Recorte de elaboração; aplicabilidade e exceções do §4 não resolvidas. Não confundir com apresentação.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte de elaboração; aplicabilidade e exceções do §4 não resolvidas. Não confundir com apresentação.
+  - 'Ambiguidades pendentes: RC17-A-13.'
+  reviewStatus: pending
+  promotion: blocked
+  parentCandidate: RC17-art-9-par-2-inc-II-base
+  relationshipToParent: decomposition
+- candidateId: RC17-art-9-par-2-inc-II-submit
+  sourceFragment: art-9-par-2-inc-II
+  sourceContextRefs:
+  - art-9-caput
+  - art-9-par-2
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  modality: obligation
+  scopeKind: decomposition-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-9-caput
+      - art-9-par-2
+    condition:
+      text: 120 dias da entrada em vigor
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: apresentar ao BCB
+      object: plano de adequação
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-apresentar-ao-bcb-plano-d-e09ed1682a
+  ambiguityRefs:
+  - RC17-A-13
+  granularity: leaf-candidate
+  temporal:
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: fact
+      fact: F-APRESENTA-PLANO
+      bindings:
+        instituicao: i
+        plano: p
+        autoridade: b
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Recorte de apresentação; aplicabilidade e exceções do §4 não resolvidas. Elaboração não demonstra apresentação.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  formalizationStatus: partial
+  limitations:
+  - Recorte de apresentação; aplicabilidade e exceções do §4 não resolvidas. Elaboração não demonstra apresentação.
+  - 'Ambiguidades pendentes: RC17-A-13.'
+  reviewStatus: pending
+  promotion: blocked
+  parentCandidate: RC17-art-9-par-2-inc-II-base
+  relationshipToParent: decomposition
+- candidateId: RC17-art-9-par-3-base
+  sourceFragment: art-9-par-3
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds:
+  - bcb-rc-17-r26
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: prazo do plano
+      subjectRef: LEX-prazo-do-plano-14130d0bae
+      contextRefs:
+      - art-9-caput
+    condition:
+      text: prazo do inciso I §2
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: limitar
+      object: duração máxima de um ano
+      factTypeCandidateRef: LEXFACT-prazo-do-plano-limitar-duracao-maxima-de-um-ano-5fe62180d6
+  ambiguityRefs:
+  - RC17-A-13
+  granularity: leaf-candidate
+  temporal:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: forall
+      variable: z
+      concept: C-PRAZO
+    assertion:
+      op: fact
+      fact: F-PRAZO-ATE-ANO
+      bindings:
+        prazo: z
+    when:
+      op: fact
+      fact: F-PLANO-PRAZO
+      bindings:
+        plano: p
+        prazo: z
+    completeness: partial
+    limitations:
+    - Limite expresso de um ano para o prazo previsto no plano, distinto do prazo de 120 dias de apresentação; sem fixar termo
+      inicial não expresso.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  formalizationStatus: partial
+  limitations:
+  - Limite expresso de um ano para o prazo previsto no plano, distinto do prazo de 120 dias de apresentação; sem fixar termo
+    inicial não expresso.
+  - 'Ambiguidades pendentes: RC17-A-13.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-9-par-5-base
+  sourceFragment: art-9-par-5
+  sourceContextRefs:
+  - art-9-caput
+  legacyRuleIds:
+  - bcb-rc-17-r29
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-9-caput
+    condition:
+      text: 90 dias da entrada em vigor; forma específica
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: comunicar ao BCB
+      object: condição de aderência ou mudança exclusiva de nome
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-comunicar-ao-bcb-condicao-cdc8d4d600
+  ambiguityRefs:
+  - RC17-A-08
+  - RC17-A-13
+  granularity: leaf-candidate
+  temporal:
+  - relation: deadline
+    amount: P90D
+    event: Entrada em vigor da RC 17; comunicação da condição de aderência ou alteração exclusiva do nome.
+    date: null
+    evidenceFragment: art-9-par-5
+    note: Prazo de 90 dias a partir da vigência, forma da regulamentação específica; não se confunde com comunicação após
+      efetivação.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: c
+      concept: C-CONDICAO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: fact
+      fact: F-COMUNICA-CONDICAO
+      bindings:
+        instituicao: i
+        condicao: c
+        autoridade: b
+    when:
+      op: any
+      operands:
+      - op: fact
+        fact: F-CONDICAO-ADERENTE
+        bindings:
+          instituicao: i
+          condicao: c
+      - op: fact
+        fact: F-CONDICAO-SO-NOME
+        bindings:
+          instituicao: i
+          condicao: c
+    completeness: partial
+    limitations:
+    - Alternativas expressas por ou; regulamentação específica e coexistência com comunicação do art. 10 II dependem de revisão.
+    - 'Ambiguidades pendentes: RC17-A-08, RC17-A-13.'
+  formalizationStatus: partial
+  limitations:
+  - Alternativas expressas por ou; regulamentação específica e coexistência com comunicação do art. 10 II dependem de revisão.
+  - 'Ambiguidades pendentes: RC17-A-08, RC17-A-13.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-10-caput-base
+  sourceFragment: art-10-caput
+  sourceContextRefs: []
+  legacyRuleIds: []
+  modality: obligation
+  scopeKind: governing-context
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs: []
+    condition:
+      text: única alteração necessária
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: adequar
+      object: nome empresarial
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-adequar-nome-empresarial-83cc35e5c6
+  ambiguityRefs: []
+  granularity: group-scope
+  temporal:
+  - relation: deadline
+    amount: P1Y
+    event: Entrada em vigor da RC 17; efetivação da alteração exclusiva de nome empresarial.
+    date: null
+    evidenceFragment: art-10-inc-I
+    note: Um ano contado da vigência; não calcula data final.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  - relation: deadline
+    amount: P90D
+    event: Efetivação da alteração do nome empresarial; comunicação ao BCB.
+    date: null
+    evidenceFragment: art-10-inc-II
+    note: Prazo de 90 dias a partir da efetivação; data do evento não consta no ato, distinta da vigência.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-EFETIVA-NOME
+        bindings:
+          instituicao: i
+          alteracao: a
+      - op: fact
+        fact: F-COMUNICA-NOME
+        bindings:
+          instituicao: i
+          alteracao: a
+          autoridade: b
+    when:
+      op: fact
+      fact: F-ALTERACAO-UNICA
+      bindings:
+        instituicao: i
+        alteracao: a
+    completeness: partial
+    limitations:
+    - Contexto da alteração exclusiva, com dois deveres e prazos de marcos distintos nos incisos. Não calcula os prazos.
+  formalizationStatus: partial
+  limitations:
+  - Contexto da alteração exclusiva, com dois deveres e prazos de marcos distintos nos incisos. Não calcula os prazos.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-10-inc-I-base
+  sourceFragment: art-10-inc-I
+  sourceContextRefs:
+  - art-10-caput
+  legacyRuleIds:
+  - bcb-rc-17-r30
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-10-caput
+    condition:
+      text: um ano da entrada em vigor
+      refs:
+      - art-10-inc-II
+      exceptionRefs: []
+    demand:
+      action: efetuar
+      object: alteração do nome empresarial
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-efetuar-alteracao-do-nome-2ac7c105f9
+  ambiguityRefs:
+  - RC17-A-13
+  granularity: leaf-candidate
+  temporal:
+  - relation: deadline
+    amount: P1Y
+    event: Entrada em vigor da RC 17; efetivação da alteração exclusiva de nome empresarial.
+    date: null
+    evidenceFragment: art-10-inc-I
+    note: Um ano contado da vigência; não calcula data final.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    assertion:
+      op: fact
+      fact: F-EFETIVA-NOME
+      bindings:
+        instituicao: i
+        alteracao: a
+    when:
+      op: fact
+      fact: F-ALTERACAO-UNICA
+      bindings:
+        instituicao: i
+        alteracao: a
+    completeness: partial
+    limitations:
+    - Não supõe data de efetivação nem termo final; comunicação do inciso II tem marco posterior distinto.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+    - 'Referências condicionantes conservadas no catálogo: art-10-inc-II.'
+  formalizationStatus: partial
+  limitations:
+  - Não supõe data de efetivação nem termo final; comunicação do inciso II tem marco posterior distinto.
+  - 'Ambiguidades pendentes: RC17-A-13.'
+  - 'Referências condicionantes conservadas no catálogo: art-10-inc-II.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-10-inc-II-base
+  sourceFragment: art-10-inc-II
+  sourceContextRefs:
+  - art-10-caput
+  legacyRuleIds:
+  - bcb-rc-17-r31
+  modality: obligation
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-10-caput
+    condition:
+      text: 90 dias após efetivação
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: comunicar ao BCB
+      object: alteração do nome empresarial
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-comunicar-ao-bcb-alteraca-ee882492e0
+  ambiguityRefs:
+  - RC17-A-08
+  - RC17-A-13
+  granularity: leaf-candidate
+  temporal:
+  - relation: deadline
+    amount: P90D
+    event: Efetivação da alteração do nome empresarial; comunicação ao BCB.
+    date: null
+    evidenceFragment: art-10-inc-II
+    note: Prazo de 90 dias a partir da efetivação; data do evento não consta no ato, distinta da vigência.
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: fact
+      fact: F-COMUNICA-NOME
+      bindings:
+        instituicao: i
+        alteracao: a
+        autoridade: b
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-ALTERACAO-UNICA
+        bindings:
+          instituicao: i
+          alteracao: a
+      - op: fact
+        fact: F-EFETIVA-NOME
+        bindings:
+          instituicao: i
+          alteracao: a
+    completeness: partial
+    limitations:
+    - Marco de 90 dias é a efetivação, não a vigência; não considera comunicação inicial do art. 9 §5 como prova desta.
+    - 'Ambiguidades pendentes: RC17-A-08, RC17-A-13.'
+  formalizationStatus: partial
+  limitations:
+  - Marco de 90 dias é a efetivação, não a vigência; não considera comunicação inicial do art. 9 §5 como prova desta.
+  - 'Ambiguidades pendentes: RC17-A-08, RC17-A-13.'
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-10-par-unico-base
+  sourceFragment: art-10-par-unico
+  sourceContextRefs:
+  - art-10-caput
+  legacyRuleIds:
+  - bcb-rc-17-r32
+  modality: permission
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: instituicao autorizada
+      subjectRef: LEX-instituicao-autorizada-31dc023347
+      contextRefs:
+      - art-10-caput
+    condition:
+      text: exclusivamente mudança de nome para adequação
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: alterar
+      object: estatuto ou contrato social
+      factTypeCandidateRef: LEXFACT-instituicao-autorizada-alterar-estatuto-ou-contr-36df92e848
+  ambiguityRefs: []
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-INSTRUMENTO
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    assertion:
+      op: fact
+      fact: F-ALTERA-INSTRUMENTO
+      bindings:
+        instituicao: i
+        instrumento: s
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-INSTRUMENTO-INST
+        bindings:
+          instituicao: i
+          instrumento: s
+      - op: fact
+        fact: F-ALTERACAO-SOCIAL-EXCLUSIVA
+        bindings:
+          instrumento: s
+          alteracao: a
+    completeness: structured-draft
+    limitations:
+    - Permissão restrita à alteração exclusivamente para mudança do nome empresarial para adequação; não implica aprovação
+      de alteração social mais ampla.
+  formalizationStatus: structured-draft
+  limitations:
+  - Permissão restrita à alteração exclusivamente para mudança do nome empresarial para adequação; não implica aprovação de
+    alteração social mais ampla.
+  reviewStatus: pending
+  promotion: blocked
+- candidateId: RC17-art-12-caput-base
+  sourceFragment: art-12-caput
+  sourceContextRefs: []
+  legacyRuleIds:
+  - bcb-rc-17-r34
+  modality: permission
+  scopeKind: normative-candidate
+  scd:
+    scope:
+      subjectDesignation: BCB
+      subjectRef: LEX-bcb-fae8dd8892
+      contextRefs: []
+    condition:
+      text: null
+      refs: []
+      exceptionRefs: []
+    demand:
+      action: baixar normas e adotar medidas
+      object: execução da resolução
+      factTypeCandidateRef: LEXFACT-bcb-baixar-normas-e-adotar-medidas-execucao-da-r-b228327d8b
+  ambiguityRefs: []
+  granularity: leaf-candidate
+  temporal: []
+  formula:
+    quantifiers:
+    - kind: forall
+      variable: b
+      concept: C-BCB
+    - kind: forall
+      variable: x
+      concept: C-ATO-EXECUCAO
+    assertion:
+      op: fact
+      fact: F-BAIXA-OU-ADOTA-ATO
+      bindings:
+        autoridade: b
+        ato: x
+    completeness: partial
+    limitations:
+    - Registra faculdade de baixar norma ou adotar medida necessária do BCB, sem exigir ação conjunta; não prediz normas futuras
+      nem permite medidas de outra natureza. Necessidade e delimitação permanecem sujeitas à revisão.
+  formalizationStatus: partial
+  limitations:
+  - Registra faculdade de baixar norma ou adotar medida necessária do BCB, sem exigir ação conjunta; não prediz normas futuras
+    nem permite medidas de outra natureza. Necessidade e delimitação permanecem sujeitas à revisão.
+  reviewStatus: pending
+  promotion: blocked
+legacyRuleProjection:
+- id: bcb-rc-17-r01
+  sourceFragments:
+  - art-1-caput
+  candidateRefs: []
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions: []
+    contextOnly: true
+    conditions: []
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r02
+  sourceFragments:
+  - art-2-caput
+  candidateRefs:
+  - RC17-art-2-caput-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: utilizar — termos no nome empresarial com referência clara ao objeto da autorização'
+    contextOnly: false
+    conditions: []
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r03
+  sourceFragments:
+  - art-3-caput
+  candidateRefs:
+  - RC17-art-3-caput-base
+  relatedContextCandidateRefs:
+  - RC17-art-3-par-1-base
+  legacySourceModality: proibido
+  legacyDemandProjection:
+    modalidade: proibicao
+    key: proibicoes
+    actions:
+    - 'instituicao autorizada: utilizar — termo na nomenclatura que sugira atividade ou tipo não autorizado'
+    contextOnly: false
+    conditions:
+    - literalmente ou por semelhança morfológica/fonética
+    conditionRefs:
+    - art-3-par-1
+    - art-3-par-2
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r04
+  sourceFragments:
+  - art-3-par-1-inc-I
+  candidateRefs: []
+  relatedContextCandidateRefs:
+  - RC17-art-3-par-1-base
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Deve ficar claro para o cliente o tipo de instituicao do conglomerado.
+    - Deve observar o disposto no Art. 2o.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r05
+  sourceFragments:
+  - art-3-par-1-inc-II
+  candidateRefs: []
+  relatedContextCandidateRefs:
+  - RC17-art-3-par-1-base
+  legacySourceModality: proibido
+  legacyDemandProjection:
+    modalidade: proibicao
+    key: proibicoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Regra aplicavel a instituicoes integrantes de conglomerado prudencial.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r06
+  sourceFragments:
+  - art-3-par-2
+  candidateRefs:
+  - RC17-art-3-par-2-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions:
+    - 'cooperativa de crédito e demais integrantes do sistema: utilizar — termo identificador do sistema cooperativo na nomenclatura'
+    contextOnly: false
+    conditions:
+    - Aplicavel a cooperativa de credito e demais instituicoes de sistema cooperativo.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r07
+  sourceFragments:
+  - art-4-caput
+  candidateRefs:
+  - RC17-art-4-caput-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: utilizar — termos que esclareçam tipo autorizado na apresentação pública'
+    contextOnly: false
+    conditions: []
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r08
+  sourceFragments:
+  - art-5-caput
+  candidateRefs:
+  - RC17-art-5-caput-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: proibido
+  legacyDemandProjection:
+    modalidade: proibicao
+    key: proibicoes
+    actions:
+    - 'instituicao autorizada: utilizar — termos sugestivos de atividade/tipo sem autorização específica na apresentação pública'
+    contextOnly: false
+    conditions: []
+    conditionRefs:
+    - art-5-par-1
+    - art-5-par-2
+    - art-5-par-3
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r09
+  sourceFragments:
+  - art-5-par-1
+  candidateRefs:
+  - RC17-art-5-par-1-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions:
+    - 'instituicao integrante de conglomerado: utilizar — termo de atividade, tipo ou nomenclatura de instituição autorizada
+      integrante'
+    contextOnly: false
+    conditions:
+    - A instituicao deve integrar conglomerado prudencial.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r10
+  sourceFragments:
+  - art-5-par-2
+  candidateRefs:
+  - RC17-art-5-par-2-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions:
+    - 'conglomerado prudencial: utilizar — termo ou nomenclatura de instituição autorizada integrante'
+    contextOnly: false
+    conditions:
+    - O termo ou nomenclatura deve ser de instituicao integrante do conglomerado.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r11
+  sourceFragments:
+  - art-5-par-3
+  candidateRefs:
+  - RC17-art-5-par-3-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions:
+    - 'cooperativa de crédito e demais integrantes do sistema: utilizar — termo identificador do sistema cooperativo'
+    contextOnly: false
+    conditions:
+    - Aplicavel a cooperativa de credito e demais instituicoes de sistema cooperativo.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r12
+  sourceFragments:
+  - art-6-caput
+  candidateRefs:
+  - RC17-art-6-caput-base
+  - RC17-art-6-caput-email
+  - RC17-art-6-caput-link
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: utilizar — domínio próprio em e-mails e hiperlinks'
+    contextOnly: false
+    conditions:
+    - apresentação e comunicação eletrônica
+    - comunicações eletrônicas e apresentação pública
+    - Abrange todos os e-mails e hiperlinks utilizados.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r13
+  sourceFragments:
+  - art-7-inc-I
+  candidateRefs:
+  - RC17-art-7-inc-I-base
+  relatedContextCandidateRefs:
+  - RC17-art-7-caput-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: informar — atividades específicas autorizadas'
+    contextOnly: false
+    conditions:
+    - A informacao deve estar de forma clara.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r14
+  sourceFragments:
+  - art-7-inc-II
+  candidateRefs:
+  - RC17-art-7-inc-II-base
+  relatedContextCandidateRefs:
+  - RC17-art-7-caput-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: informar — serviços financeiros, ativos virtuais, consórcio e pagamento autorizados'
+    contextOnly: false
+    conditions:
+    - A informacao deve estar de forma clara.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r15
+  sourceFragments:
+  - art-7-inc-III
+  candidateRefs:
+  - RC17-art-7-inc-III-base
+  relatedContextCandidateRefs:
+  - RC17-art-7-caput-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: informar — conglomerado ou sistema cooperativo'
+    contextOnly: false
+    conditions:
+    - quando aplicável
+    - Aplicar quando houver pertencimento a conglomerado ou sistema cooperativo.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r16
+  sourceFragments:
+  - art-7-par-unico
+  candidateRefs: []
+  relatedContextCandidateRefs:
+  - RC17-art-7-caput-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Aplicacao inclusive em canais operados por correspondentes e parceiros.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r17
+  sourceFragments:
+  - art-8-inc-I
+  candidateRefs: []
+  relatedContextCandidateRefs:
+  - RC17-art-8-caput-base
+  legacySourceModality: proibido
+  legacyDemandProjection:
+    modalidade: proibicao
+    key: proibicoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Contratos e parcerias para oferta de produtos e servicos financeiros e de pagamento.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r18
+  sourceFragments:
+  - art-8-inc-II
+  candidateRefs: []
+  relatedContextCandidateRefs:
+  - RC17-art-8-caput-base
+  legacySourceModality: proibido
+  legacyDemandProjection:
+    modalidade: proibicao
+    key: proibicoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Contratos e parcerias para oferta de produtos e servicos financeiros e de pagamento.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r19
+  sourceFragments:
+  - art-8-par-1
+  candidateRefs:
+  - RC17-art-8-par-1-base
+  relatedContextCandidateRefs:
+  - RC17-art-8-caput-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: adequar — contratos e parcerias anteriores à vigência'
+    contextOnly: false
+    conditions:
+    - um ano da entrada em vigor
+    - Aplica-se a contratos/parcerias firmados antes da vigencia.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Adequacao contratual em ate um ano a partir da vigencia.
+    marco_inicial: '2025-12-01'
+    prazo: P1Y
+    data_limite: '2026-12-01'
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r20
+  sourceFragments:
+  - art-8-par-2-inc-I
+  candidateRefs: []
+  relatedContextCandidateRefs:
+  - RC17-art-8-caput-base
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Contrato/parceria deve estar ao amparo da legislacao indicada no inciso I.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r21
+  sourceFragments:
+  - art-8-par-2-inc-II
+  candidateRefs: []
+  relatedContextCandidateRefs:
+  - RC17-art-8-caput-base
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - O contrato deve ter objeto acessorio ou operacional que viabilize a oferta.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r22
+  sourceFragments:
+  - art-9-caput
+  candidateRefs:
+  - RC17-art-9-caput-base
+  relatedContextCandidateRefs:
+  - RC17-art-9-par-2-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: avaliar — aderência à resolução'
+    contextOnly: false
+    conditions: []
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r23
+  sourceFragments:
+  - art-9-par-1
+  candidateRefs:
+  - RC17-art-9-par-1-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: elaborar — plano de adequação'
+    contextOnly: false
+    conditions:
+    - em desacordo com a resolução
+    - A instituicao deve estar em desacordo com a resolucao.
+    conditionRefs:
+    - art-9-par-4-inc-I
+    - art-9-par-4-inc-II
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r24
+  sourceFragments:
+  - art-9-par-2-inc-I
+  candidateRefs:
+  - RC17-art-9-par-2-inc-I-base
+  - RC17-art-9-par-2-inc-I-steps
+  - RC17-art-9-par-2-inc-I-procedures
+  - RC17-art-9-par-2-inc-I-duration
+  relatedContextCandidateRefs:
+  - RC17-art-9-par-2-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'plano de adequação: compreender — procedimentos, etapas e prazo'
+    contextOnly: false
+    conditions:
+    - baseado na complexidade da adequação
+    - com base na complexidade da adequação
+    - com base na complexidade da adequação; art. 9 §3
+    - O plano deve conter no minimo os elementos previstos no inciso I.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: Prazo interno a ser definido no plano.
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r25
+  sourceFragments:
+  - art-9-par-2-inc-II
+  candidateRefs:
+  - RC17-art-9-par-2-inc-II-base
+  - RC17-art-9-par-2-inc-II-prepare
+  - RC17-art-9-par-2-inc-II-submit
+  relatedContextCandidateRefs:
+  - RC17-art-9-par-2-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: elaborar e apresentar — plano ao BCB'
+    contextOnly: false
+    conditions:
+    - 120 dias da entrada em vigor
+    - Aplicavel quando houver obrigacao de plano de adequacao.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Elaboracao e apresentacao do plano de adequacao.
+    marco_inicial: '2025-12-01'
+    prazo: P120D
+    data_limite: '2026-03-31'
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r26
+  sourceFragments:
+  - art-9-par-3
+  candidateRefs:
+  - RC17-art-9-par-3-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'prazo do plano: limitar — duração máxima de um ano'
+    contextOnly: false
+    conditions:
+    - prazo do inciso I §2
+    - O prazo do plano nao pode exceder um ano.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Limite maximo para prazo interno do plano.
+    marco_inicial: definicao_no_plano
+    prazo: P1Y
+    data_limite: variavel
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r27
+  sourceFragments:
+  - art-9-par-4-inc-I
+  candidateRefs: []
+  relatedContextCandidateRefs: []
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - A unica alteracao necessaria deve ser o nome empresarial.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r28
+  sourceFragments:
+  - art-9-par-4-inc-II
+  candidateRefs: []
+  relatedContextCandidateRefs: []
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Deve observar os requisitos e prazo do Art. 8o, paragrafo 1o.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Adequacao segue o prazo do Art. 8o, paragrafo 1o.
+    marco_inicial: '2025-12-01'
+    prazo: P1Y
+    data_limite: '2026-12-01'
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r29
+  sourceFragments:
+  - art-9-par-5
+  candidateRefs:
+  - RC17-art-9-par-5-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: comunicar ao BCB — condição de aderência ou mudança exclusiva de nome'
+    contextOnly: false
+    conditions:
+    - 90 dias da entrada em vigor; forma específica
+    - Instituicao aderente ou na hipotese de alteracao apenas do nome empresarial.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Comunicacao de status ao BCB.
+    marco_inicial: '2025-12-01'
+    prazo: P90D
+    data_limite: '2026-03-01'
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r30
+  sourceFragments:
+  - art-10-inc-I
+  candidateRefs:
+  - RC17-art-10-inc-I-base
+  relatedContextCandidateRefs:
+  - RC17-art-10-caput-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: efetuar — alteração do nome empresarial'
+    contextOnly: false
+    conditions:
+    - um ano da entrada em vigor
+    - Aplicavel apenas quando a alteracao do nome for a unica alteracao necessaria.
+    conditionRefs:
+    - art-10-inc-II
+  legacyTemporal:
+    existe: true
+    descricao: Execucao da alteracao do nome empresarial.
+    marco_inicial: '2025-12-01'
+    prazo: P1Y
+    data_limite: '2026-12-01'
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r31
+  sourceFragments:
+  - art-10-inc-II
+  candidateRefs:
+  - RC17-art-10-inc-II-base
+  relatedContextCandidateRefs:
+  - RC17-art-10-caput-base
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions:
+    - 'instituicao autorizada: comunicar ao BCB — alteração do nome empresarial'
+    contextOnly: false
+    conditions:
+    - 90 dias após efetivação
+    - A alteracao do nome empresarial deve ter sido efetivada.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Comunicacao da alteracao do nome empresarial.
+    marco_inicial: data_da_efetivacao
+    prazo: P90D
+    data_limite: movel
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r32
+  sourceFragments:
+  - art-10-par-unico
+  candidateRefs:
+  - RC17-art-10-par-unico-base
+  relatedContextCandidateRefs:
+  - RC17-art-10-caput-base
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions:
+    - 'instituicao autorizada: alterar — estatuto ou contrato social'
+    contextOnly: false
+    conditions:
+    - exclusivamente mudança de nome para adequação
+    - Alteracao societaria deve ser exclusivamente para mudanca do nome empresarial.
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r33
+  sourceFragments:
+  - art-11-caput
+  candidateRefs: []
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Aplica-se aos pedidos de autorizacao ja em tramitacao no BCB.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Aplicacao desde a entrada em vigor da resolucao.
+    marco_inicial: '2025-12-01'
+    prazo: imediato
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r34
+  sourceFragments:
+  - art-12-caput
+  candidateRefs:
+  - RC17-art-12-caput-base
+  relatedContextCandidateRefs: []
+  legacySourceModality: permitido
+  legacyDemandProjection:
+    modalidade: permissao
+    key: permissoes
+    actions:
+    - 'BCB: baixar normas e adotar medidas — execução da resolução'
+    contextOnly: false
+    conditions: []
+    conditionRefs: []
+  legacyTemporal:
+    existe: false
+    descricao: null
+    marco_inicial: null
+    prazo: null
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r35
+  sourceFragments:
+  - art-13-caput
+  candidateRefs: []
+  relatedContextCandidateRefs: []
+  legacySourceModality: proibido
+  legacyDemandProjection:
+    modalidade: proibicao
+    key: proibicoes
+    actions: []
+    contextOnly: true
+    conditions:
+    - Eficacia da revogacao a partir da entrada em vigor da Resolucao Conjunta no 17.
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Cessacao de aplicabilidade do dispositivo revogado.
+    marco_inicial: '2025-12-01'
+    prazo: imediato
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+- id: bcb-rc-17-r36
+  sourceFragments:
+  - art-14-caput
+  candidateRefs: []
+  relatedContextCandidateRefs: []
+  legacySourceModality: obrigado
+  legacyDemandProjection:
+    modalidade: obrigacao
+    key: obrigacoes
+    actions: []
+    contextOnly: true
+    conditions: []
+    conditionRefs: []
+  legacyTemporal:
+    existe: true
+    descricao: Vigencia imediata na publicacao.
+    marco_inicial: '2025-12-01'
+    prazo: imediato
+    data_limite: null
+  status: draft
+  reviewStatus: pending
+ambiguities:
+- id: RC17-A-01
+  legacyId: A-01
+  origin: lexflow-existing
+  question: Como comprovar clareza da referência ao objeto autorizado e tipo institucional?
+  reviewAlternatives:
+  - Avaliação humana do nome e peças por contexto
+  - Avaliação de compreensão com evidência por canal
+  impact: Nomenclatura e apresentação
+  fragmentRefs:
+  - art-2-caput
+  - art-3-par-1-inc-I
+  - art-4-caput
+  - art-7-inc-I
+  - art-7-inc-II
+  - art-7-inc-III
+  legacyRuleIds:
+  - bcb-rc-17-r02
+  - bcb-rc-17-r04
+  - bcb-rc-17-r07
+  - bcb-rc-17-r13
+  - bcb-rc-17-r14
+  - bcb-rc-17-r15
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r02
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r04
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r07
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r13
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r14
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  - legacyRuleId: bcb-rc-17-r15
+    title: Criterio de "referencia clara" e "deixar claro"
+    description: nao ha metrica objetiva de clareza (linguagem minima, destaque, teste de compreensao).
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-02
+  legacyId: A-02
+  origin: lexflow-existing
+  question: Como aferir semelhança morfológica ou fonética sem limiar normativo explícito?
+  reviewAlternatives:
+  - Triagem linguística com revisão de casos
+  - Avaliação contextual dos termos por especialistas
+  impact: Vedação de nomenclatura
+  fragmentRefs:
+  - art-3-caput
+  legacyRuleIds:
+  - bcb-rc-17-r03
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r03
+    title: '"Sugestao" por semelhanca morfologica ou fonetica'
+    description: falta metodo formal para afericao de semelhanca e limiar de aceitacao.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-03
+  legacyId: A-03
+  origin: lexflow-existing
+  question: Como definir domínio próprio diante de terceiros, subdomínios e redirecionamentos?
+  reviewAlternatives:
+  - Evidência de titularidade e administração
+  - Evidência de controle efetivo, com enquadramento revisado
+  impact: Comunicações digitais
+  fragmentRefs:
+  - art-6-caput
+  legacyRuleIds:
+  - bcb-rc-17-r12
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r12
+    title: Limites de "dominio de internet proprio"
+    description: duvida sobre subdominios de terceiros, links encurtados, redirecionamentos e dominios compartilhados.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-04
+  legacyId: A-04
+  origin: lexflow-existing
+  question: Como delimitar canais físicos, digitais e híbridos de apresentação?
+  reviewAlternatives:
+  - Inventário de canais e conteúdos por instituição
+  - Revisão de jornadas e peças efetivamente exibidas
+  impact: Apresentação ao público
+  fragmentRefs:
+  - art-4-caput
+  - art-5-caput
+  - art-5-par-1
+  - art-5-par-2
+  - art-5-par-3
+  - art-6-caput
+  - art-7-inc-I
+  - art-7-inc-II
+  - art-7-inc-III
+  - art-7-par-unico
+  legacyRuleIds:
+  - bcb-rc-17-r07
+  - bcb-rc-17-r08
+  - bcb-rc-17-r09
+  - bcb-rc-17-r10
+  - bcb-rc-17-r11
+  - bcb-rc-17-r12
+  - bcb-rc-17-r13
+  - bcb-rc-17-r14
+  - bcb-rc-17-r15
+  - bcb-rc-17-r16
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r07
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r08
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r09
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r10
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r11
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r12
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r13
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r14
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r15
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  - legacyRuleId: bcb-rc-17-r16
+    title: Escopo de "apresentacao ao publico"
+    description: nao ha lista taxativa de canais digitais e fisicos/hibridos.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-05
+  legacyId: A-05
+  origin: lexflow-existing
+  question: Como distinguir atividade relacionada à oferta de serviço acessório?
+  reviewAlternatives:
+  - Avaliar objeto e papel na cadeia de oferta
+  - Avaliar função efetiva e risco de confusão ao cliente
+  impact: Contratos e parcerias
+  fragmentRefs:
+  - art-8-inc-I
+  - art-8-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r17
+  - bcb-rc-17-r18
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r17
+    title: Fronteira de "atividades relacionadas a oferta"
+    description: classificacao entre atividade principal e atividade acessoria pode variar por modelo de negocio.
+  - legacyRuleId: bcb-rc-17-r18
+    title: Fronteira de "atividades relacionadas a oferta"
+    description: classificacao entre atividade principal e atividade acessoria pode variar por modelo de negocio.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-06
+  legacyId: A-06
+  origin: lexflow-existing
+  question: Como aplicar exceção de serviços acessórios ou operacionais em rol exemplificativo?
+  reviewAlternatives:
+  - Avaliar analogia funcional com exemplos do texto
+  - Avaliar cada contrato com fundamentação de papel acessório
+  impact: Exceções de contratação
+  fragmentRefs:
+  - art-8-par-2-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r21
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r21
+    title: Excecao de servicos acessorios e operacionais
+    description: expressao "a exemplo" indica rol aberto, sem criterio fechado de enquadramento.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-07
+  legacyId: A-07
+  origin: lexflow-existing
+  question: Como justificar complexidade, procedimentos, etapas e prazo do plano?
+  reviewAlternatives:
+  - Avaliação individual de dependências e marcos
+  - Plano documentado com revisão de complexidade e evidências
+  impact: Plano de adequação
+  fragmentRefs:
+  - art-9-par-2-inc-I
+  legacyRuleIds:
+  - bcb-rc-17-r24
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r24
+    title: Parametro de "complexidade da adequacao"
+    description: sem parametro objetivo para graduar complexidade, ha margem para interpretacao divergente.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-08
+  legacyId: A-08
+  origin: lexflow-existing
+  question: Como coordenar comunicações de 90 dias com marcos distintos?
+  reviewAlternatives:
+  - Eventos e evidências separados por obrigação
+  - Linha do tempo por instituição com revisão de cada marco
+  impact: Comunicações ao BCB
+  fragmentRefs:
+  - art-9-par-5
+  - art-10-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r29
+  - bcb-rc-17-r31
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r29
+    title: Coordenacao entre comunicacoes de 90 dias
+    description: pode haver sobreposicao de reportes conforme o momento da efetivacao do nome empresarial.
+  - legacyRuleId: bcb-rc-17-r31
+    title: Coordenacao entre comunicacoes de 90 dias
+    description: pode haver sobreposicao de reportes conforme o momento da efetivacao do nome empresarial.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-09
+  legacyId: A-09
+  origin: lexflow-existing
+  question: Como tratar pedidos já protocolizados sem marco processual específico?
+  reviewAlternatives:
+  - Avaliar por fase do pedido
+  - Obter orientação sobre adequação e complementação documental
+  impact: Pedidos de autorização
+  fragmentRefs:
+  - art-11-caput
+  legacyRuleIds:
+  - bcb-rc-17-r33
+  sourceOccurrences:
+  - legacyRuleId: bcb-rc-17-r33
+    title: Pedidos ja protocolizados
+    description: nao define marco processual detalhado para exigencias complementares em processos em andamento.
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-10
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como provar simultaneamente as condições do art. 3 §1 sem transformar uma evidência isolada em permissão?
+  reviewAlternatives:
+  - Composição cumulativa como Conjunto de condições a revisar
+  - Registrar verificações separadas e só avaliar permissão após validação jurídica da composição
+  impact: Uso do nome de conglomerado
+  fragmentRefs:
+  - art-3-par-1
+  - art-3-par-1-inc-I
+  - art-3-par-1-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r04
+  - bcb-rc-17-r05
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-11
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como interpretar a relação entre incisos I e II do art. 8 caput?
+  reviewAlternatives:
+  - Avaliar incidência conjunta das duas condições
+  - Avaliar incidência independente de cada condição, sem automatizar até revisão
+  impact: Escopo da vedação de contratos
+  fragmentRefs:
+  - art-8-caput
+  - art-8-inc-I
+  - art-8-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r17
+  - bcb-rc-17-r18
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-12
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como avaliar termos sugestivos na apresentação pública e aplicar cada exceção correta?
+  reviewAlternatives:
+  - Triagem contextual por atividade e tipo
+  - Revisão do conteúdo, pertencimento e hipótese específica
+  impact: Apresentação pública e exceções
+  fragmentRefs:
+  - art-5-caput
+  - art-5-par-1
+  - art-5-par-2
+  - art-5-par-3
+  legacyRuleIds:
+  - bcb-rc-17-r08
+  - bcb-rc-17-r09
+  - bcb-rc-17-r10
+  - bcb-rc-17-r11
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+- id: RC17-A-13
+  legacyId: null
+  origin: reg03-review-candidate
+  question: Como comprovar os eventos e contagem dos prazos de plano, adequação e comunicação?
+  reviewAlternatives:
+  - Eventos separados com cálculo revisado
+  - Linha do tempo auditável e revisão de casos controversos
+  impact: Prazos e reporte
+  fragmentRefs:
+  - art-9-par-2-inc-II
+  - art-9-par-3
+  - art-9-par-5
+  - art-10-inc-I
+  - art-10-inc-II
+  legacyRuleIds:
+  - bcb-rc-17-r25
+  - bcb-rc-17-r26
+  - bcb-rc-17-r29
+  - bcb-rc-17-r30
+  - bcb-rc-17-r31
+  sourceOccurrences: []
+  reviewRole: Compliance/Jurídico com responsável de Produto
+  assignedReviewer: null
+  reviewStatus: pending
+  blockingReview: true
+  resolution: null
+relations:
+- from: art-3-par-1
+  relation: permission-with-condition
+  to:
+  - art-3-par-1-inc-I
+  - art-3-par-1-inc-II
+  interpretation: Desde que; conectivo e literal; composição cumulativa candidata pendente de revisão A-10
+  reviewStatus: pending
+- from: art-3-par-1-inc-I
+  relation: depends-on
+  to:
+  - art-2-caput
+  interpretation: Observado art. 2
+  reviewStatus: pending
+- from: art-3-par-1
+  relation: exception-to
+  to:
+  - art-3-caput
+  interpretation: Hipótese de utilização de nome do conglomerado com condições
+  reviewStatus: pending
+- from: art-3-par-2
+  relation: exception-to
+  to:
+  - art-3-caput
+  interpretation: Hipótese de sistema cooperativo
+  reviewStatus: pending
+- from: art-5-par-1
+  relation: exception-to
+  to:
+  - art-5-caput
+  interpretation: Instituição integrante de conglomerado
+  reviewStatus: pending
+- from: art-5-par-2
+  relation: exception-to
+  to:
+  - art-5-caput
+  interpretation: Conglomerado prudencial
+  reviewStatus: pending
+- from: art-5-par-3
+  relation: exception-to
+  to:
+  - art-5-caput
+  interpretation: Sistema cooperativo
+  reviewStatus: pending
+- from: art-7-par-unico
+  relation: extends-scope
+  to:
+  - art-7-caput
+  interpretation: Correspondentes e parcerias
+  reviewStatus: pending
+- from: art-8-caput
+  relation: composition-review
+  to:
+  - art-8-inc-I
+  - art-8-inc-II
+  interpretation: Conectivo e literal; incidência conjunta ou independente pendente A-11
+  reviewStatus: pending
+- from: art-8-par-1
+  relation: transition-for
+  to:
+  - art-8-caput
+  interpretation: Contratos e parcerias anteriores à vigência
+  reviewStatus: pending
+- from: art-8-par-2-inc-I
+  relation: exception-to
+  to:
+  - art-8-caput
+  interpretation: Microcrédito nas hipóteses legais indicadas
+  reviewStatus: pending
+- from: art-8-par-2-inc-II
+  relation: exception-to
+  to:
+  - art-8-caput
+  interpretation: Serviços acessórios ou operacionais
+  reviewStatus: pending
+- from: art-9-par-2
+  relation: elaborates
+  to:
+  - art-9-par-1
+  interpretation: Conteúdo e apresentação do plano
+  reviewStatus: pending
+- from: art-9-par-3
+  relation: constrains
+  to:
+  - art-9-par-2-inc-I
+  interpretation: Duração máxima do plano, não prazo de apresentação
+  reviewStatus: pending
+- from: art-9-par-4-inc-I
+  relation: exception-to
+  to:
+  - art-9-par-1
+  interpretation: Somente mudança de nome
+  reviewStatus: pending
+- from: art-9-par-4-inc-II
+  relation: exception-to
+  to:
+  - art-9-par-1
+  interpretation: Adequação de contratos e parcerias
+  reviewStatus: pending
+- from: art-9-par-4-inc-II
+  relation: depends-on
+  to:
+  - art-8-par-1
+  interpretation: Observar prazo de adequação de contrato
+  reviewStatus: pending
+- from: art-9-par-5
+  relation: depends-on
+  to:
+  - art-9-par-4-inc-I
+  interpretation: Comunicar condição de aderência ou alteração exclusiva
+  reviewStatus: pending
+- from: art-10-caput
+  relation: elaborates
+  to:
+  - art-9-par-4-inc-I
+  interpretation: Alteração exclusivamente do nome empresarial
+  reviewStatus: pending
+- from: art-10-inc-II
+  relation: condition-of
+  to:
+  - art-10-inc-I
+  interpretation: Comunicação após efetivação, não a comunicação inicial de art. 9 §5
+  reviewStatus: pending
+- from: art-11-caput
+  relation: extends-scope
+  to:
+  - art-1-caput
+  - art-2-caput
+  - art-3-caput
+  - art-4-caput
+  - art-5-caput
+  - art-6-caput
+  - art-7-caput
+  - art-8-caput
+  interpretation: Capítulos I-IV, incluindo todos os seus dispositivos, para pedidos já protocolizados
+  reviewStatus: pending
+- from: art-9-par-2
+  relation: depends-on
+  to:
+  - art-9-par-1
+  interpretation: Conteúdo e prazo vinculados à obrigação de elaborar plano; revisar aplicabilidade do §4
+  reviewStatus: pending
+- from: art-9-par-2-inc-I
+  relation: depends-on
+  to:
+  - art-9-par-1
+  interpretation: Plano exigível no âmbito do §1; revisão de exceções do §4
+  reviewStatus: pending
+- from: art-9-par-2-inc-II
+  relation: depends-on
+  to:
+  - art-9-par-1
+  interpretation: Apresentação do plano exigível no âmbito do §1; revisão de exceções do §4
+  reviewStatus: pending

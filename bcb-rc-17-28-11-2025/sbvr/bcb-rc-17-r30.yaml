@@ -20,12 +20,22 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: um ano da entrada em vigor
+      - tipo: condicao_textual_pendente
+        descricao: Aplicavel apenas quando a alteracao do nome for a unica alteracao necessaria.
+      - tipo: referencia_pendente
+        descricao: art-10-inc-II
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: efetuar — alteração do nome empresarial'
+      semanticRefs:
+      - RC17-art-10-inc-I-base
+      relatedContextCandidateRefs:
+      - RC17-art-10-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A alteracao do nome empresarial, se consistir na unica alteracao necessaria para adequacao ao disposto nesta Resolucao Conjunta, deve: I - ser efetuada no prazo de um ano, contado a partir da data da entrada em vigor desta Resolucao Conjunta."
 keywords: [alteracao_nome_empresarial, prazo_um_ano, adequacao]
 vocabulario_conceitos:

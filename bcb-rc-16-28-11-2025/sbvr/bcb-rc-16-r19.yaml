@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços do inciso IV
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'cliente: ser devedor — operação de crédito contratada com a prestadora'
+      semanticRefs:
+      - RC16-art-4-par-5-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A prestacao dos servicos [...] inciso IV [...] requer que o cliente seja o devedor da operacao de credito contratada [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

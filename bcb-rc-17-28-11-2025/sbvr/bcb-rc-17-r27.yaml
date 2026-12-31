@@ -20,12 +20,15 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: A unica alteracao necessaria deve ser o nome empresarial.
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "O disposto no paragrafo 1o nao se aplica: I - a situacao em que a adequacao envolve apenas a alteracao do nome empresarial."
 keywords: [dispensa_plano, alteracao_nome_empresarial, excecao]
 vocabulario_conceitos:

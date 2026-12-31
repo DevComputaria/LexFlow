@@ -20,12 +20,20 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: quando existente
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: contemplar — parâmetros nos critérios de contratação art. 5'
+      - 'prestadora: considerar — classificação de relevância de serviços de nuvem/processamento'
+      semanticRefs:
+      - RC16-art-8-par-4-base
+      - RC16-art-8-par-4-inc-I-base
+      - RC16-art-8-par-4-inc-II-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Os parametros [...] devem: I - estar contemplados nos criterios [...] II - considerar [...] classificacao quanto a relevancia [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

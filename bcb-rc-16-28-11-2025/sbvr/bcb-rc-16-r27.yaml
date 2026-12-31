@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: referencia_pendente
+        descricao: art-6-par-unico
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao: formalizar contrato — tomadora com contrato vigente de poupança e pagamentos em outra prestadora'
+      semanticRefs:
+      - RC16-art-6-inc-III-base
+      relatedContextCandidateRefs:
+      - RC16-art-6-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado [...] com a entidade tomadora [...] para [...] contas de depositos de poupanca [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

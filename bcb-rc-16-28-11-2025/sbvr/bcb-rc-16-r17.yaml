@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços do inciso II
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: observar — compatibilidade com normas do arranjo e serviço de pagamento'
+      semanticRefs:
+      - RC16-art-4-par-3-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A prestacao de servicos de pagamento [...] depende da compatibilidade [...] com as normas que disciplinam o funcionamento do arranjo de pagamento [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

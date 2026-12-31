@@ -1,0 +1,823 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LexFlow SBVR-inspired draft typed exchange profile 1",
+  "$defs": {
+    "expression": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "fact",
+            "bindings"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "fact"
+            },
+            "fact": {
+              "type": "string",
+              "minLength": 1
+            },
+            "bindings": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "operands"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "enum": [
+                "all",
+                "any"
+              ]
+            },
+            "operands": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/expression"
+              },
+              "minItems": 2
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "operand"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "not"
+            },
+            "operand": {
+              "$ref": "#/$defs/expression"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "op",
+            "antecedent",
+            "consequent"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "op": {
+              "const": "implies"
+            },
+            "antecedent": {
+              "$ref": "#/$defs/expression"
+            },
+            "consequent": {
+              "$ref": "#/$defs/expression"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "status",
+    "reviewStatus",
+    "semanticClaim",
+    "source",
+    "counts",
+    "vocabulary",
+    "formulations",
+    "legacyRuleProjection",
+    "ambiguities",
+    "relations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "lexflow-sbvr-draft/v1"
+    },
+    "status": {
+      "const": "draft"
+    },
+    "reviewStatus": {
+      "const": "pending"
+    },
+    "semanticClaim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "catalogPath",
+        "catalogSha256",
+        "navigator"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "catalogPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "catalogSha256": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "navigator": {
+          "type": "object"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "clauses",
+        "legacyRules",
+        "candidates",
+        "typedFormulations",
+        "structuredDraft",
+        "partial",
+        "reviewRequired",
+        "ambiguities",
+        "temporalRecords"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "clauses": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "legacyRules": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "candidates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "typedFormulations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "structuredDraft": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "partial": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reviewRequired": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ambiguities": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "temporalRecords": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "vocabulary": {
+      "type": "object",
+      "required": [
+        "legacyConcepts",
+        "legacyFactReadings",
+        "typedConcepts",
+        "typedFactTypes",
+        "lexicalDesignations",
+        "lexicalFactCandidates"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "legacyConcepts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "designation",
+              "definition",
+              "sourceOccurrences"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "designation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "definition": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sourceOccurrences": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "legacyFactReadings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "reading",
+              "source",
+              "roleMappingStatus"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reading": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source": {
+                "type": "object"
+              },
+              "roleMappingStatus": {
+                "const": "pending"
+              }
+            }
+          }
+        },
+        "typedConcepts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "designation",
+              "definition"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "designation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "definition": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "typedFactTypes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "reading",
+              "roles"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "reading": {
+                "type": "string",
+                "minLength": 1
+              },
+              "roles": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        },
+        "lexicalDesignations": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "designation",
+              "status",
+              "definitionStatus"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "designation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "const": "candidate-designation"
+              },
+              "definitionStatus": {
+                "const": "not-established"
+              }
+            }
+          }
+        },
+        "lexicalFactCandidates": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "reading",
+              "roles",
+              "status"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "reading": {
+                "type": "string",
+                "minLength": 1
+              },
+              "roles": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "status": {
+                "const": "lexical-candidate-not-typed-formula"
+              }
+            }
+          }
+        }
+      }
+    },
+    "formulations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "candidateId",
+          "sourceFragment",
+          "sourceContextRefs",
+          "legacyRuleIds",
+          "modality",
+          "scopeKind",
+          "scd",
+          "ambiguityRefs",
+          "granularity",
+          "temporal",
+          "formula",
+          "formalizationStatus",
+          "limitations",
+          "reviewStatus",
+          "promotion"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "candidateId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceFragment": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceContextRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "legacyRuleIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "modality": {
+            "enum": [
+              "obligation",
+              "prohibition",
+              "permission"
+            ]
+          },
+          "scopeKind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scd": {
+            "type": "object",
+            "required": [
+              "scope",
+              "condition",
+              "demand"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "scope": {
+                "type": "object",
+                "required": [
+                  "subjectDesignation",
+                  "subjectRef",
+                  "contextRefs"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "subjectDesignation": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "subjectRef": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "contextRefs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              },
+              "condition": {
+                "type": "object",
+                "required": [
+                  "text",
+                  "refs",
+                  "exceptionRefs"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "text": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "refs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "exceptionRefs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              },
+              "demand": {
+                "type": "object",
+                "required": [
+                  "action",
+                  "object",
+                  "factTypeCandidateRef"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "object": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "factTypeCandidateRef": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          },
+          "ambiguityRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "granularity": {
+            "type": "string",
+            "minLength": 1
+          },
+          "temporal": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "relation",
+                "amount",
+                "event",
+                "date",
+                "evidenceFragment",
+                "note"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "relation": {
+                  "enum": [
+                    "minimum",
+                    "maximum",
+                    "deadline",
+                    "periodicity",
+                    "extension",
+                    "effective"
+                  ]
+                },
+                "amount": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "^P[0-9][0-9YMD]*$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "event": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "date": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "evidenceFragment": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "formula": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "quantifiers",
+                  "assertion",
+                  "completeness",
+                  "limitations"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "quantifiers": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "kind",
+                        "variable",
+                        "concept"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "kind": {
+                          "enum": [
+                            "forall",
+                            "exists"
+                          ]
+                        },
+                        "variable": {
+                          "type": "string",
+                          "minLength": 1,
+                          "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+                        },
+                        "concept": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    },
+                    "minItems": 1
+                  },
+                  "assertion": {
+                    "$ref": "#/$defs/expression"
+                  },
+                  "when": {
+                    "$ref": "#/$defs/expression"
+                  },
+                  "unless": {
+                    "$ref": "#/$defs/expression"
+                  },
+                  "completeness": {
+                    "enum": [
+                      "structured-draft",
+                      "partial"
+                    ]
+                  },
+                  "limitations": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "formalizationStatus": {
+            "enum": [
+              "structured-draft",
+              "partial",
+              "review-required"
+            ]
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "reviewStatus": {
+            "const": "pending"
+          },
+          "promotion": {
+            "const": "blocked"
+          },
+          "parentCandidate": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relationshipToParent": {
+            "enum": [
+              "decomposition",
+              "contract-content"
+            ]
+          }
+        }
+      }
+    },
+    "legacyRuleProjection": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "sourceFragments",
+          "candidateRefs",
+          "legacySourceModality",
+          "legacyDemandProjection",
+          "legacyTemporal",
+          "status",
+          "reviewStatus",
+          "relatedContextCandidateRefs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceFragments": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "candidateRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "legacySourceModality": {
+            "enum": [
+              "obrigado",
+              "proibido",
+              "permitido"
+            ]
+          },
+          "legacyDemandProjection": {
+            "type": "object",
+            "required": [
+              "modalidade",
+              "key",
+              "actions",
+              "contextOnly",
+              "conditions",
+              "conditionRefs"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "modalidade": {
+                "enum": [
+                  "obrigacao",
+                  "proibicao",
+                  "permissao"
+                ]
+              },
+              "key": {
+                "enum": [
+                  "obrigacoes",
+                  "proibicoes",
+                  "permissoes"
+                ]
+              },
+              "actions": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "contextOnly": {
+                "type": "boolean"
+              },
+              "conditions": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "conditionRefs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "legacyTemporal": {
+            "type": "object"
+          },
+          "status": {
+            "const": "draft"
+          },
+          "reviewStatus": {
+            "const": "pending"
+          },
+          "relatedContextCandidateRefs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "ambiguities": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

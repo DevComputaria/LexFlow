@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: interesse do cliente
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'relação BaaS: servir de barreira — portabilidade de crédito'
+      semanticRefs:
+      - RC16-art-8-par-3-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A relacao decorrente da prestacao de servicos de BaaS nao deve servir como barreira para a portabilidade da operacao de credito [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

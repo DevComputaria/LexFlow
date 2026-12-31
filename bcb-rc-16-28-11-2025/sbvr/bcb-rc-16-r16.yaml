@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços de conta do inciso I
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'conta: ter titularidade — cliente na prestadora'
+      semanticRefs:
+      - RC16-art-4-par-2-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "as contas devem ser de titularidade do cliente na instituicao prestadora de servicos de BaaS"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

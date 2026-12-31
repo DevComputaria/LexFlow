@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "I - abertura, manutencao e encerramento de contas de: a) depositos a vista; b) poupanca; c) pagamento pre-pagas; d) pagamento pos-pagas"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

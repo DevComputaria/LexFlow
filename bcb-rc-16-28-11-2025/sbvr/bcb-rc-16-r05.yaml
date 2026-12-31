@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "entidade tomadora [...] pessoa juridica legalmente estabelecida no Brasil para cujos clientes sao disponibilizados os servicos [...] do art. 4o [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

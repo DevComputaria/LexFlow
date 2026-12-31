@@ -20,12 +20,16 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: revisao_pendente
+        descricao: Dispositivo art-14-par-unico, art-14-par-unico-inc-I, art-14-par-unico-inc-II; condição ainda requer formalização.
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC16-art-14-caput-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "O disposto no inciso I [...] nao restringe: I - a apresentacao das informacoes pela entidade tomadora [...] II - a identificacao da entidade tomadora [...]"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

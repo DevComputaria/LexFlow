@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: adotar — mecanismos de cooperação da tomadora para aderência ao art. 10'
+      semanticRefs:
+      - RC16-art-11-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] deve adotar mecanismos para garantir a cooperacao de entidades tomadoras [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

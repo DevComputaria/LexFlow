@@ -18,12 +18,25 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: apresentação e comunicação eletrônica
+      - tipo: condicao_textual_pendente
+        descricao: comunicações eletrônicas e apresentação pública
+      - tipo: condicao_textual_pendente
+        descricao: Abrange todos os e-mails e hiperlinks utilizados.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: utilizar — domínio próprio em e-mails e hiperlinks'
+      semanticRefs:
+      - RC17-art-6-caput-base
+      - RC17-art-6-caput-email
+      - RC17-art-6-caput-link
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] devem utilizar dominio de internet proprio em todos os e-mails e hiperlinks utilizados em sua apresentacao ao publico e em comunicacoes com clientes e usuarios, realizadas por meio de sistemas eletronicos ou de aplicativos de mensagens."
 keywords: [dominio_proprio, email, hiperlink, comunicacao_eletronica, aplicativo_mensagens]
 vocabulario_conceitos:

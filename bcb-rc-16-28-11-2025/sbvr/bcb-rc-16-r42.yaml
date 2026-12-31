@@ -18,12 +18,39 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: conforme o caso
+      - tipo: condicao_textual_pendente
+        descricao: art. 8 §6
+      - tipo: condicao_textual_pendente
+        descricao: conforme interesse do cliente
+      - tipo: condicao_textual_pendente
+        descricao: quando houver cessão de crédito
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'contrato BaaS: prever deveres — partes informarem ao cliente que tomadora não atua em nome da prestadora'
+      - 'contrato BaaS: prever obrigação — tomadora informar que não é instituição autorizada'
+      - 'contrato BaaS: prever responsabilidades — esclarecimentos ao cliente sobre serviços, portabilidade e cessão'
+      - 'contrato BaaS: prever esclarecimentos — serviços prestados inclusive encerramento'
+      - 'contrato BaaS: prever esclarecimentos — procedimentos para portabilidade de crédito'
+      - 'contrato BaaS: prever esclarecimentos — cessão, exercício de direitos, identificação e contato do cessionário e eventual
+        relação com prestadora'
+      - 'contrato BaaS: prever compartilhamento — dados necessários à responsabilidade das partes no Cap. V'
+      semanticRefs:
+      - RC16-art-8-par-2-inc-I-base
+      - RC16-art-8-par-2-inc-II-base
+      - RC16-art-8-par-2-inc-III-base
+      - RC16-art-8-par-2-inc-III-al-a-base
+      - RC16-art-8-par-2-inc-III-al-b-base
+      - RC16-art-8-par-2-inc-III-al-c-base
+      - RC16-art-8-par-2-inc-IV-base
+      relatedContextCandidateRefs:
+      - RC16-art-8-par-2-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Os papeis e responsabilidades [...] devem compreender: I [...] II [...] III [...] IV [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

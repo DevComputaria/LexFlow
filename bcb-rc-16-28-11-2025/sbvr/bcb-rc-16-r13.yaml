@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "V - outros servicos que vierem a ser incluidos, conforme disposto no art. 23 [...]"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

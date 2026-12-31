@@ -23,7 +23,13 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: avaliar — aderência à resolução'
+      semanticRefs:
+      - RC17-art-9-caput-base
+      relatedContextCandidateRefs:
+      - RC17-art-9-par-2-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes referidas no art. 1o devem avaliar sua aderencia ao disposto nesta Resolucao Conjunta."
 keywords: [aderencia, avaliacao, conformidade, instituicao_autorizada]
 vocabulario_conceitos:

@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: sem prejuízo de responsabilidades
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'prestadora: valer-se da tomadora — tarefas acessórias'
+      semanticRefs:
+      - RC16-art-10-par-1-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] pode valer-se da entidade tomadora [...] sem prejuizo das responsabilidades impostas [...]"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

@@ -18,12 +18,17 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Eficacia da revogacao a partir da entrada em vigor da Resolucao Conjunta no 17.
     demand:
       modalidade: proibicao
-      proibicoes:
-        - cumprimento_da_regra
+      proibicoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "Fica revogado o art. 8o da Resolucao CMN no 4.935, de 29 de julho de 2021 [...]."
 keywords: [revogacao, resolucao_cmn_4935, art8_revogado]
 vocabulario_conceitos:

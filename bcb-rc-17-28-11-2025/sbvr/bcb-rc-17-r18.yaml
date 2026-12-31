@@ -18,12 +18,18 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Contratos e parcerias para oferta de produtos e servicos financeiros e de pagamento.
     demand:
       modalidade: proibicao
-      proibicoes:
-        - cumprimento_da_regra
+      proibicoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC17-art-8-caput-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "E vedado [...] com entidades nao sujeitas a autorizacao [...] que utilizem: II - em sua apresentacao ao publico, termos que nao deixem claro para os clientes e usuarios a sua condicao de entidade contratada ou parceira [...]."
 keywords: [vedacao, clareza_condicao, entidade_contratada, entidade_parceira, apresentacao_ao_publico]
 vocabulario_conceitos:

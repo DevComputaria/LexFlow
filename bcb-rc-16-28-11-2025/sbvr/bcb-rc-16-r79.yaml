@@ -18,12 +18,28 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: decisão fundamentada
+      - tipo: condicao_textual_pendente
+        descricao: inobservância da norma e referência textual à limitação da atuação do BCB; composição a revisar
+      - tipo: condicao_textual_pendente
+        descricao: casos que afetem segurança e higidez SFN/SPB
+      - tipo: referencia_pendente
+        descricao: art-24-par-unico
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'BCB: vetar ou restringir — contratação e fixar prazo de adequação'
+      - 'BCB: determinar suspensão ou encerramento — contrato BaaS'
+      semanticRefs:
+      - RC16-art-24-caput-base
+      - RC16-art-24-inc-I-base
+      - RC16-art-24-inc-II-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O Banco Central do Brasil podera, em decisao fundamentada: I - vetar ou impor restricoes [...] II - determinar a suspensao ou o encerramento [...]"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:
