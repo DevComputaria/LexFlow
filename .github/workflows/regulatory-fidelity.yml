@@ -22,7 +22,8 @@ on:
       - 'mcp-server/src/services/normative-catalog-service.ts'
       - 'mcp-server/src/api/taxonomia.ts'
       - 'mcp-server/src/api/__tests__/normative-taxonomy.test.ts'
-      - 'preview-ui/src/data/regulatory-data.json'
+      - 'preview-ui/**'
+      - 'tests/test_review_provenance.py'
       - '.github/workflows/regulatory-fidelity.yml'
   push:
     branches: [main]
@@ -47,7 +48,8 @@ on:
       - 'mcp-server/src/services/normative-catalog-service.ts'
       - 'mcp-server/src/api/taxonomia.ts'
       - 'mcp-server/src/api/__tests__/normative-taxonomy.test.ts'
-      - 'preview-ui/src/data/regulatory-data.json'
+      - 'preview-ui/**'
+      - 'tests/test_review_provenance.py'
       - '.github/workflows/regulatory-fidelity.yml'
   workflow_dispatch:
 permissions:
@@ -79,3 +81,11 @@ jobs:
         working-directory: mcp-server
       - run: npm test
         working-directory: mcp-server
+      - run: npm ci
+        working-directory: preview-ui
+      - run: npm run review:check
+        working-directory: preview-ui
+      - run: npm run typecheck
+        working-directory: preview-ui
+      - run: npm test
+        working-directory: preview-ui

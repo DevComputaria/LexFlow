@@ -100,3 +100,17 @@ Referência: [LexFlow #5](https://github.com/DevComputaria/LexFlow/issues/5).
   corrigido (Node 24). Validação local: 80 testes MCP (5 integração SSE),
   12 Preview UI e 28 Python; builds/typecheck e geradores --check verdes.
   Validação Node 22 também executada pelo gate de CI.
+
+## Não publicado — REG-09 (31/12/2026)
+
+- Piloto de revisão do art. 6º da RC 17 na Preview UI: três candidatas
+  parciais, duas questões bloqueantes, três requisitos, três casos
+  declarados de decisão somente do requisito funcional e nenhuma
+  evidência operacional; fontes fixadas e verificadas entre os três repos.
+- Export PROV-O JSON-LD para a cadeia de derivação documentada, atividade
+  de materialização e SoftwareAgent do exportador. Identidade por
+  revisão/hash, não atribuição jurídica ou registro de execução fictício.
+- Geração reproduzível, âncora offline, validação da estrutura RDF com
+  RDFlib e mutações do bundle/linhagem, testes de UI e build. Documentação
+  do contrato e próximos passos de Activities/Agents/SHACL; nenhuma
+  alteração nas fontes regulatórias ou no gate de aprovação.
