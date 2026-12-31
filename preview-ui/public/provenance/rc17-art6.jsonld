@@ -1,0 +1,408 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "lex": "https://github.com/DevComputaria/LexFlow#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:navigator:d90a70467029428b11d4e0d101d40e6b4a8b9c98:c4ce649cc00e6eac18fa6476c8b13483d6a9a09722e1ba5f378bfbf180176cf6",
+      "@type": "prov:Entity",
+      "rdfs:label": "docs/provenance/v1/2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.manifest.json",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/bacen-navigator/blob/d90a70467029428b11d4e0d101d40e6b4a8b9c98/docs/provenance/v1/2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.manifest.json"
+      },
+      "lex:sha256": "c4ce649cc00e6eac18fa6476c8b13483d6a9a09722e1ba5f378bfbf180176cf6",
+      "lex:revision": "d90a70467029428b11d4e0d101d40e6b4a8b9c98"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:navigator:d90a70467029428b11d4e0d101d40e6b4a8b9c98:c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d",
+      "@type": "prov:Entity",
+      "rdfs:label": "docs/provenance/v1/2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.snapshot.json",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/bacen-navigator/blob/d90a70467029428b11d4e0d101d40e6b4a8b9c98/docs/provenance/v1/2025/normativos_52767/c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d.snapshot.json"
+      },
+      "lex:sha256": "c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d",
+      "lex:revision": "d90a70467029428b11d4e0d101d40e6b4a8b9c98"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:035594798bc0d3a636b8ab7de2596c31e93993e65a44cf895d243aae9eec3e36",
+      "@type": "prov:Entity",
+      "rdfs:label": "normative/catalogs/rc17-normative-catalog.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/LexFlow/blob/68ef83008526d670380c155743282383bf5099f4/normative/catalogs/rc17-normative-catalog.yaml"
+      },
+      "lex:sha256": "035594798bc0d3a636b8ab7de2596c31e93993e65a44cf895d243aae9eec3e36",
+      "lex:revision": "68ef83008526d670380c155743282383bf5099f4",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:navigator:d90a70467029428b11d4e0d101d40e6b4a8b9c98:c4ce649cc00e6eac18fa6476c8b13483d6a9a09722e1ba5f378bfbf180176cf6"
+        }
+      ]
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0",
+      "@type": "prov:Entity",
+      "rdfs:label": "semantic/catalogs/rc17-sbvr.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/LexFlow/blob/68ef83008526d670380c155743282383bf5099f4/semantic/catalogs/rc17-sbvr.yaml"
+      },
+      "lex:sha256": "c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0",
+      "lex:revision": "68ef83008526d670380c155743282383bf5099f4",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:035594798bc0d3a636b8ab7de2596c31e93993e65a44cf895d243aae9eec3e36"
+        }
+      ]
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:8891be88f7b51a4e08f151c87dc1c18c167892a17a3b5d4b58c4992accb0a7d8",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/projection-lock.json",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/projection-lock.json"
+      },
+      "lex:sha256": "8891be88f7b51a4e08f151c87dc1c18c167892a17a3b5d4b58c4992accb0a7d8",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:ff7707663696446a88cf0c0bbc3d08d0237b6869a145e457f84e462e5bb0d3a2",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/rules/BR-RC17-art-6-caput-base.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/rules/BR-RC17-art-6-caput-base.yaml"
+      },
+      "lex:sha256": "ff7707663696446a88cf0c0bbc3d08d0237b6869a145e457f84e462e5bb0d3a2",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:candidate:68ef83008526d670380c155743282383bf5099f4:RC17-art-6-caput-base"
+        }
+      ]
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:7c38f7bf893b0e9d29e91b797f1d21bcc98d6dc187bc611f5afd9fa49b15b5c4",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/rules/BR-RC17-art-6-caput-email.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/rules/BR-RC17-art-6-caput-email.yaml"
+      },
+      "lex:sha256": "7c38f7bf893b0e9d29e91b797f1d21bcc98d6dc187bc611f5afd9fa49b15b5c4",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:candidate:68ef83008526d670380c155743282383bf5099f4:RC17-art-6-caput-email"
+        }
+      ]
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:6bc2b75386a249ef24a0713088b5e0bd66f2b005c9d8fb3a149918030d31a2b2",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/rules/BR-RC17-art-6-caput-link.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/rules/BR-RC17-art-6-caput-link.yaml"
+      },
+      "lex:sha256": "6bc2b75386a249ef24a0713088b5e0bd66f2b005c9d8fb3a149918030d31a2b2",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:candidate:68ef83008526d670380c155743282383bf5099f4:RC17-art-6-caput-link"
+        }
+      ]
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:e9e3562567170db7cab1b2b45cfed4e2333cece3cc42258a6be02e6fe1b8217a",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/questions/Q-RC17-A03.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/questions/Q-RC17-A03.yaml"
+      },
+      "lex:sha256": "e9e3562567170db7cab1b2b45cfed4e2333cece3cc42258a6be02e6fe1b8217a",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0"
+        }
+      ],
+      "lex:reviewStatus": "pending"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:79d6373fd83cde6057a4ddec900140f3f04904bbe1f1432749e44a4753fb8737",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/questions/Q-RC17-A04.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/questions/Q-RC17-A04.yaml"
+      },
+      "lex:sha256": "79d6373fd83cde6057a4ddec900140f3f04904bbe1f1432749e44a4753fb8737",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0"
+        }
+      ],
+      "lex:reviewStatus": "pending"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:38a94193847aa797966a5c53c1372c508a8fd7b377ac9aa4c6377f5f2818a9d3",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/decisions/DEC-RC17-R12.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/decisions/DEC-RC17-R12.yaml"
+      },
+      "lex:sha256": "38a94193847aa797966a5c53c1372c508a8fd7b377ac9aa4c6377f5f2818a9d3",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:507074a0a82f02acbff55914974e8f68bbb45b1da9ad1da1b18b8b64cca48836",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/behaviors/rc-17-r12.feature",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/behaviors/rc-17-r12.feature"
+      },
+      "lex:sha256": "507074a0a82f02acbff55914974e8f68bbb45b1da9ad1da1b18b8b64cca48836",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:37c483422cc3ba255e895a718c09b7e4b2af7b440e18c16508a7a77af4319fd5",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/requirements/REQ-RC17-R12.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/requirements/REQ-RC17-R12.yaml"
+      },
+      "lex:sha256": "37c483422cc3ba255e895a718c09b7e4b2af7b440e18c16508a7a77af4319fd5",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:ff7707663696446a88cf0c0bbc3d08d0237b6869a145e457f84e462e5bb0d3a2"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:7c38f7bf893b0e9d29e91b797f1d21bcc98d6dc187bc611f5afd9fa49b15b5c4"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:6bc2b75386a249ef24a0713088b5e0bd66f2b005c9d8fb3a149918030d31a2b2"
+        }
+      ],
+      "lex:category": "functional",
+      "lex:operationalEvidence": "not-collected"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:d9d91af1cdc6a7bdc062aa3d0b05d70a0ce93d32350f142235395ddc9d68ffea",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/requirements/REQ-RC17-art-6-caput-email-CONSTRAINT.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/requirements/REQ-RC17-art-6-caput-email-CONSTRAINT.yaml"
+      },
+      "lex:sha256": "d9d91af1cdc6a7bdc062aa3d0b05d70a0ce93d32350f142235395ddc9d68ffea",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:7c38f7bf893b0e9d29e91b797f1d21bcc98d6dc187bc611f5afd9fa49b15b5c4"
+        }
+      ],
+      "lex:category": "constraint",
+      "lex:operationalEvidence": "not-collected"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:15f2c53052883e81d1cbd604be559a4b470d110fd5608096fd0e62e0433f2e6a",
+      "@type": "prov:Entity",
+      "rdfs:label": "examples/regulatory-v2/rc-17-2025/product/requirements/REQ-RC17-art-6-caput-link-CONSTRAINT.yaml",
+      "prov:atLocation": {
+        "@id": "https://github.com/DevComputaria/prd-as-code/blob/7dd8865aee9092fd1c079938bb73460cb080291b/examples/regulatory-v2/rc-17-2025/product/requirements/REQ-RC17-art-6-caput-link-CONSTRAINT.yaml"
+      },
+      "lex:sha256": "15f2c53052883e81d1cbd604be559a4b470d110fd5608096fd0e62e0433f2e6a",
+      "lex:revision": "7dd8865aee9092fd1c079938bb73460cb080291b",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:6bc2b75386a249ef24a0713088b5e0bd66f2b005c9d8fb3a149918030d31a2b2"
+        }
+      ],
+      "lex:category": "constraint",
+      "lex:operationalEvidence": "not-collected"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:fragment:d1213ecf64d158c4cabaf1314ea951614e52de654fff0b7ac862b32763f64fa1",
+      "@type": "prov:Entity",
+      "rdfs:label": "RC 17 Art. 6 caput",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:navigator:d90a70467029428b11d4e0d101d40e6b4a8b9c98:c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:navigator:d90a70467029428b11d4e0d101d40e6b4a8b9c98:c4ce649cc00e6eac18fa6476c8b13483d6a9a09722e1ba5f378bfbf180176cf6"
+        }
+      ],
+      "lex:sha256": "d1213ecf64d158c4cabaf1314ea951614e52de654fff0b7ac862b32763f64fa1",
+      "lex:sourceLocator": "2025/normativos_52767#art-6-caput"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:candidate:68ef83008526d670380c155743282383bf5099f4:RC17-art-6-caput-base",
+      "@type": "prov:Entity",
+      "rdfs:label": "RC17-art-6-caput-base",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:fragment:d1213ecf64d158c4cabaf1314ea951614e52de654fff0b7ac862b32763f64fa1"
+        }
+      ],
+      "lex:reviewStatus": "pending",
+      "lex:formalizationStatus": "partial"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:candidate:68ef83008526d670380c155743282383bf5099f4:RC17-art-6-caput-email",
+      "@type": "prov:Entity",
+      "rdfs:label": "RC17-art-6-caput-email",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:fragment:d1213ecf64d158c4cabaf1314ea951614e52de654fff0b7ac862b32763f64fa1"
+        }
+      ],
+      "lex:reviewStatus": "pending",
+      "lex:formalizationStatus": "partial"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:candidate:68ef83008526d670380c155743282383bf5099f4:RC17-art-6-caput-link",
+      "@type": "prov:Entity",
+      "rdfs:label": "RC17-art-6-caput-link",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:fragment:d1213ecf64d158c4cabaf1314ea951614e52de654fff0b7ac862b32763f64fa1"
+        }
+      ],
+      "lex:reviewStatus": "pending",
+      "lex:formalizationStatus": "partial"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:case:7dd8865aee9092fd1c079938bb73460cb080291b:CASE-RC17-R12-01",
+      "@type": "prov:Entity",
+      "rdfs:label": "CASE-RC17-R12-01",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:38a94193847aa797966a5c53c1372c508a8fd7b377ac9aa4c6377f5f2818a9d3"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:507074a0a82f02acbff55914974e8f68bbb45b1da9ad1da1b18b8b64cca48836"
+        }
+      ],
+      "lex:caseKind": "declared-model-case",
+      "lex:expected": "CONDICAO_DOCUMENTADA",
+      "lex:verifiesModelOf": {
+        "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:37c483422cc3ba255e895a718c09b7e4b2af7b440e18c16508a7a77af4319fd5"
+      }
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:case:7dd8865aee9092fd1c079938bb73460cb080291b:CASE-RC17-R12-02",
+      "@type": "prov:Entity",
+      "rdfs:label": "CASE-RC17-R12-02",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:38a94193847aa797966a5c53c1372c508a8fd7b377ac9aa4c6377f5f2818a9d3"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:507074a0a82f02acbff55914974e8f68bbb45b1da9ad1da1b18b8b64cca48836"
+        }
+      ],
+      "lex:caseKind": "declared-model-case",
+      "lex:expected": "REVISAR_DIVERGENCIA",
+      "lex:verifiesModelOf": {
+        "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:37c483422cc3ba255e895a718c09b7e4b2af7b440e18c16508a7a77af4319fd5"
+      }
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:case:7dd8865aee9092fd1c079938bb73460cb080291b:CASE-RC17-R12-03",
+      "@type": "prov:Entity",
+      "rdfs:label": "CASE-RC17-R12-03",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:38a94193847aa797966a5c53c1372c508a8fd7b377ac9aa4c6377f5f2818a9d3"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:507074a0a82f02acbff55914974e8f68bbb45b1da9ad1da1b18b8b64cca48836"
+        }
+      ],
+      "lex:caseKind": "declared-model-case",
+      "lex:expected": "REVISAR_EVIDENCIA",
+      "lex:verifiesModelOf": {
+        "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:37c483422cc3ba255e895a718c09b7e4b2af7b440e18c16508a7a77af4319fd5"
+      }
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:software:review-exporter-v1",
+      "@type": "prov:SoftwareAgent",
+      "rdfs:label": "LexFlow deterministic review exporter v1"
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:activity:export-v1:44fb4444b5a2e97ae47a305cf569b0bd5d26194f1741f15c381947a659ef4bf7",
+      "@type": "prov:Activity",
+      "rdfs:label": "Materializar pacote de revisão fixado",
+      "prov:used": [
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:navigator:d90a70467029428b11d4e0d101d40e6b4a8b9c98:c4ce649cc00e6eac18fa6476c8b13483d6a9a09722e1ba5f378bfbf180176cf6"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:navigator:d90a70467029428b11d4e0d101d40e6b4a8b9c98:c007bc4de5fba5a8153375b018201cb73c1e1ba382357070d9c69257a989cd9d"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:035594798bc0d3a636b8ab7de2596c31e93993e65a44cf895d243aae9eec3e36"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:lexflow:68ef83008526d670380c155743282383bf5099f4:c8e3f947c8c852e8ab8079254b3ee223d37e428a54b5809237caa0cb174ce4c0"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:8891be88f7b51a4e08f151c87dc1c18c167892a17a3b5d4b58c4992accb0a7d8"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:ff7707663696446a88cf0c0bbc3d08d0237b6869a145e457f84e462e5bb0d3a2"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:7c38f7bf893b0e9d29e91b797f1d21bcc98d6dc187bc611f5afd9fa49b15b5c4"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:6bc2b75386a249ef24a0713088b5e0bd66f2b005c9d8fb3a149918030d31a2b2"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:e9e3562567170db7cab1b2b45cfed4e2333cece3cc42258a6be02e6fe1b8217a"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:79d6373fd83cde6057a4ddec900140f3f04904bbe1f1432749e44a4753fb8737"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:38a94193847aa797966a5c53c1372c508a8fd7b377ac9aa4c6377f5f2818a9d3"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:507074a0a82f02acbff55914974e8f68bbb45b1da9ad1da1b18b8b64cca48836"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:37c483422cc3ba255e895a718c09b7e4b2af7b440e18c16508a7a77af4319fd5"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:d9d91af1cdc6a7bdc062aa3d0b05d70a0ce93d32350f142235395ddc9d68ffea"
+        },
+        {
+          "@id": "urn:lexflow:review:rc17:art6:source:prd:7dd8865aee9092fd1c079938bb73460cb080291b:15f2c53052883e81d1cbd604be559a4b470d110fd5608096fd0e62e0433f2e6a"
+        }
+      ],
+      "prov:wasAssociatedWith": {
+        "@id": "urn:lexflow:review:rc17:art6:software:review-exporter-v1"
+      }
+    },
+    {
+      "@id": "urn:lexflow:review:rc17:art6:bundle:44fb4444b5a2e97ae47a305cf569b0bd5d26194f1741f15c381947a659ef4bf7",
+      "@type": "prov:Entity",
+      "rdfs:label": "Pacote de revisão RC17 Art. 6",
+      "prov:wasGeneratedBy": {
+        "@id": "urn:lexflow:review:rc17:art6:activity:export-v1:44fb4444b5a2e97ae47a305cf569b0bd5d26194f1741f15c381947a659ef4bf7"
+      },
+      "lex:sha256": "44fb4444b5a2e97ae47a305cf569b0bd5d26194f1741f15c381947a659ef4bf7",
+      "lex:reviewStatus": "blocked",
+      "lex:operationalEvidence": "not-collected"
+    }
+  ]
+}

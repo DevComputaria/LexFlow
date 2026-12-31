@@ -1,11 +1,12 @@
 "use client";
 
-import { BookOpen, GitBranch, FileText } from "lucide-react";
+import { BookOpen, GitBranch, FileText, ShieldCheck } from "lucide-react";
 import { useState } from "react";
 import type { DocumentoResumo, RegraDetalhada } from "@/types";
 import SourceViewer from "./source-viewer";
 import YamlViewer from "./yaml-viewer";
 import DocumentViewer from "./document-viewer";
+import ReviewPanel, { REVIEW_RULE_ID } from "./review-panel";
 
 interface MainPanelProps {
   regra: RegraDetalhada | null;
@@ -13,7 +14,7 @@ interface MainPanelProps {
   carregando: boolean;
 }
 
-type Aba = "fonte" | "yaml" | "completa";
+type Aba = "fonte" | "yaml" | "completa" | "revisao";
 
 const ABAS: { id: Aba; label: string; icon: typeof BookOpen }[] = [
   { id: "fonte", label: "Fonte", icon: BookOpen },
@@ -58,6 +59,10 @@ export default function MainPanel({ regra, documentosCompletos, carregando }: Ma
     );
   }
 
+  const hasReview = regra.id === REVIEW_RULE_ID;
+  const tabs = hasReview ? [...ABAS, { id: "revisao" as const, label: "Revisão", icon: ShieldCheck }] : ABAS;
+  const active = abaAtiva === "revisao" && !hasReview ? "fonte" : abaAtiva;
+
   return (
     <div className="flex-1 flex flex-col overflow-hidden">
       <div className="px-6 py-4 border-b border-[var(--border)] bg-[var(--bg-secondary)]">
@@ -75,9 +80,9 @@ export default function MainPanel({ regra, documentosCompletos, carregando }: Ma
       </div>
 
       <div className="flex border-b border-[var(--border)] bg-[var(--bg-secondary)]">
-        {ABAS.map((aba) => {
+        {tabs.map((aba) => {
           const Icon = aba.icon;
-          const ativa = abaAtiva === aba.id;
+          const ativa = active === aba.id;
           return (
             <button
               key={aba.id}
@@ -96,9 +101,10 @@ export default function MainPanel({ regra, documentosCompletos, carregando }: Ma
       </div>
 
       <div className="flex-1 overflow-y-auto p-6">
-        {abaAtiva === "fonte" && <SourceViewer regra={regra} />}
-        {abaAtiva === "yaml" && <YamlViewer regra={regra} />}
-        {abaAtiva === "completa" && documentoCompleto && (
+        {active === "revisao" && hasReview && <ReviewPanel />}
+        {active === "fonte" && <SourceViewer regra={regra} />}
+        {active === "yaml" && <YamlViewer regra={regra} />}
+        {active === "completa" && documentoCompleto && (
           <DocumentViewer
             documentoResumo={regra.documento}
             documentoCompleto={documentoCompleto}
