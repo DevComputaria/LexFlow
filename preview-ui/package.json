@@ -4,12 +4,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node scripts/build-static-data.cjs && node scripts/build-review-pilot.cjs --check && next dev",
-    "build": "node scripts/build-static-data.cjs && node scripts/build-review-pilot.cjs --check && next build",
+    "dev": "node scripts/build-static-data.cjs && node scripts/build-review-pilot.cjs --check && node scripts/build-review-records.cjs --check && next dev",
+    "build": "node scripts/build-static-data.cjs && node scripts/build-review-pilot.cjs --check && node scripts/build-review-records.cjs --check && next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "data": "node scripts/build-static-data.cjs",
-    "review:check": "node scripts/build-review-pilot.cjs --check",
+    "review:check": "node scripts/build-review-pilot.cjs --check && node scripts/build-review-records.cjs --check",
     "test": "vitest run",
     "test:watch": "vitest"
   },

@@ -24,6 +24,8 @@ on:
       - 'mcp-server/src/api/__tests__/normative-taxonomy.test.ts'
       - 'preview-ui/**'
       - 'tests/test_review_provenance.py'
+      - 'tests/test_review_records.py'
+      - 'reviews/**'
       - '.github/workflows/regulatory-fidelity.yml'
   push:
     branches: [main]
@@ -50,6 +52,8 @@ on:
       - 'mcp-server/src/api/__tests__/normative-taxonomy.test.ts'
       - 'preview-ui/**'
       - 'tests/test_review_provenance.py'
+      - 'tests/test_review_records.py'
+      - 'reviews/**'
       - '.github/workflows/regulatory-fidelity.yml'
   workflow_dispatch:
 permissions:

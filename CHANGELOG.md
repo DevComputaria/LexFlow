@@ -114,3 +114,18 @@ Referência: [LexFlow #5](https://github.com/DevComputaria/LexFlow/issues/5).
   RDFlib e mutações do bundle/linhagem, testes de UI e build. Documentação
   do contrato e próximos passos de Activities/Agents/SHACL; nenhuma
   alteração nas fontes regulatórias ou no gate de aprovação.
+
+## Não publicado — REG-10 (31/12/2026)
+
+- Versionados os dois comentários públicos de revisão RC17 art. 6
+  (issues #12 e #13), com corpo exato e SHA-256, ID de autor GitHub,
+  URL, timestamp, revisões e recibos imutáveis. Separação entre conta,
+  submissão assistida, competência do revisor e eventual parecer formal.
+- Grafo PROV-O adicional: 268 triplas, 35 entidades, três atividades
+  (uma materialização REG-09 e duas submissões observadas). Export JSON
+  e JSON-LD, Preview com respostas e estado de revisão. Nenhum código
+  normativo/PRD promovido, 29 ambiguidades permanecem pendentes.
+- Verificação de fonte oficial para consistência da minuta técnica;
+  quatro conclusões condicionais, duas inconclusivas. Gate estrito
+  bloqueado e zero evidência operacional. Testes de recibo/linhagem,
+  mutações, RDF parse, UI e build; documentação do versionamento.
