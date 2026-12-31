@@ -18,12 +18,17 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Aplica-se aos pedidos de autorizacao ja em tramitacao no BCB.
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "O disposto nos Capitulos I, II, III e IV desta Resolucao Conjunta aplica-se inclusive aos pedidos de autorizacao ja protocolizados no Banco Central do Brasil."
 keywords: [aplicacao_imediata, pedidos_protocolizados, capitulos_I_II_III_IV]
 vocabulario_conceitos:

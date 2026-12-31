@@ -18,12 +18,21 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: 90 dias da entrada em vigor; forma específica
+      - tipo: condicao_textual_pendente
+        descricao: Instituicao aderente ou na hipotese de alteracao apenas do nome empresarial.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: comunicar ao BCB — condição de aderência ou mudança exclusiva de nome'
+      semanticRefs:
+      - RC17-art-9-par-5-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] aderentes [...] ou que se enquadrem na situacao de que trata o inciso I do paragrafo 4o devem comunicar essa condicao ao Banco Central do Brasil, no prazo de noventa dias, contado a partir da data da entrada em vigor [...], na forma da regulamentacao especifica."
 keywords: [comunicacao_ao_bcb, aderencia, prazo_90_dias, regulamentacao_especifica]
 vocabulario_conceitos:

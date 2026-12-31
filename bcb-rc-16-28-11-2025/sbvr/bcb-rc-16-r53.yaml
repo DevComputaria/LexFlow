@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: prover — procedimentos, mecanismos e ferramentas para tarefas acessórias'
+      semanticRefs:
+      - RC16-art-10-par-2-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] deve prover os procedimentos, mecanismos e ferramentas [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

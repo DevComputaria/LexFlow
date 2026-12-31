@@ -23,7 +23,13 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: assegurar identificação — informações acessíveis e visíveis nas superfícies do cliente'
+      semanticRefs:
+      - RC16-art-14-inc-I-base
+      relatedContextCandidateRefs:
+      - RC16-art-14-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] deve assegurar: I - a apresentacao das informacoes necessarias a sua identificacao [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

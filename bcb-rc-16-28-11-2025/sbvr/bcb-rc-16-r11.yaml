@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "III - prestacao de servicos de credenciamento a aceitacao de instrumentos de pagamento em arranjos de pagamento"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

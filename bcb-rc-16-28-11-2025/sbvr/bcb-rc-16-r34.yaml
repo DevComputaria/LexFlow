@@ -18,12 +18,43 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: quando exigidas pela prestadora; art. 23 III
+      - tipo: condicao_textual_pendente
+        descricao: caso existentes; art. 23 IV
+      - tipo: condicao_textual_pendente
+        descricao: legislação específica
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: verificar — capacidade da tomadora nas dimensões enumeradas'
+      - 'prestadora: verificar capacidade — conformidade contratual com legislação e regulação'
+      - 'prestadora: verificar capacidade — acesso a informações sobre efetividade da transferência de dados'
+      - 'prestadora: verificar capacidade — confidencialidade, integridade, disponibilidade e recuperação de dados'
+      - 'prestadora: verificar capacidade — aderência a certificações'
+      - 'prestadora: verificar capacidade — acesso a relatórios independentes'
+      - 'prestadora: verificar capacidade — informações e recursos de gestão para monitoramento'
+      - 'prestadora: verificar capacidade — qualidade dos controles de acesso e proteção de dados'
+      - 'prestadora: verificar capacidade — capacidade financeira e técnica da tomadora'
+      semanticRefs:
+      - RC16-art-7-inc-II-base
+      - RC16-art-7-inc-II-al-a-base
+      - RC16-art-7-inc-II-al-b-base
+      - RC16-art-7-inc-II-al-c-base
+      - RC16-art-7-inc-II-al-c-confidentiality
+      - RC16-art-7-inc-II-al-c-integrity
+      - RC16-art-7-inc-II-al-c-availability
+      - RC16-art-7-inc-II-al-c-recovery
+      - RC16-art-7-inc-II-al-d-base
+      - RC16-art-7-inc-II-al-e-base
+      - RC16-art-7-inc-II-al-f-base
+      - RC16-art-7-inc-II-al-g-base
+      - RC16-art-7-inc-II-al-h-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "a verificacao da capacidade da entidade tomadora [...] de assegurar: a) [...] b) [...] c) [...] d) [...] e) [...] f) [...] g) [...] h) [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

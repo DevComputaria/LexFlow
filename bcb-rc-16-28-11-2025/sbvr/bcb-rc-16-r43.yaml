@@ -23,7 +23,16 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'contrato BaaS: prever obrigação — tomadora prover informações para KYC, risco, fraude e PLD-FT'
+      - 'contrato BaaS: prever obrigação — tomadora divulgar tarifas claras e precisas ao cliente'
+      semanticRefs:
+      - RC16-art-8-par-2-inc-V-base
+      - RC16-art-8-par-2-inc-V-al-a-base
+      - RC16-art-8-par-2-inc-V-al-b-base
+      relatedContextCandidateRefs:
+      - RC16-art-8-par-2-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "V - a obrigacao de a entidade tomadora [...] a) prover informacoes [...] b) prestar informacoes aos clientes, de forma clara e precisa, sobre cobranca de tarifas [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

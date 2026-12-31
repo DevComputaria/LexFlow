@@ -20,12 +20,19 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: tarefas acessórias de crédito
     demand:
       modalidade: proibicao
-      proibicoes:
-        - cumprimento_da_regra
+      proibicoes: []
+      semanticRefs:
+      - RC16-art-10-par-3-base
+      - RC16-art-10-par-3-secrecy
+      - RC16-art-10-par-3-scr-access
+      - RC16-art-10-par-3-scr-data
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "[...] ficando vedados a disponibilizacao de acesso ao SCR e o fornecimento de informacoes contidas no SCR [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

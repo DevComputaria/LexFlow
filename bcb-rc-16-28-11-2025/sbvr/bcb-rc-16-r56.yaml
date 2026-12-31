@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços do art. 4 IV
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: cumprir — regulamentação de crédito, controles internos e riscos'
+      semanticRefs:
+      - RC16-art-12-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "[...] e responsavel pelo cumprimento da regulamentacao vigente relativa as operacoes de credito, incluindo controles internos e gerenciamento de riscos."
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

@@ -18,12 +18,18 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Contrato/parceria deve estar ao amparo da legislacao indicada no inciso I.
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC17-art-8-caput-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "O disposto no caput nao se aplica: I - aos contratos ou parcerias firmados com entidades promotoras de microcredito, ao amparo da legislacao que dispoe sobre o Programa Nacional de Microcredito Produtivo Orientado - PNMPO [...]."
 keywords: [excecao, pnmppo, microcredito, economia_solidaria, permissao]
 vocabulario_conceitos:

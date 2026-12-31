@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'recursos de gestão: conter — acesso da prestadora a dados de disponibilidade nos sistemas da tomadora'
+      semanticRefs:
+      - RC16-art-7-par-2-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Os recursos de gestao [...] devem conter meio de a instituicao prestadora [...] ter acesso a dados e informacoes sobre a disponibilidade dos servicos [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

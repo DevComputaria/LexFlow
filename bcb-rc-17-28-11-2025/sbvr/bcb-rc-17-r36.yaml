@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "Esta Resolucao Conjunta entra em vigor na data de sua publicacao."
 keywords: [vigencia, entrada_em_vigor, publicacao]
 vocabulario_conceitos:

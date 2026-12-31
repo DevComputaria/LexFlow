@@ -18,12 +18,23 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: forma definida na regulamentação vigente
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: manter atualizadas — informações sobre tomadoras com contratos vigentes'
+      - 'prestadora: atualizar informações — perante BCB'
+      - 'prestadora: atualizar informações — sítio próprio, identificação e serviços, visível e legível'
+      semanticRefs:
+      - RC16-art-20-caput-base
+      - RC16-art-20-inc-I-base
+      - RC16-art-20-inc-II-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] deve manter atualizadas as informacoes [...] I - perante o Banco Central do Brasil [...] II - em seu sitio eletronico [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "II - prestacao de servicos de pagamento realizados por meio das contas de que trata o inciso I"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: A informacao deve estar de forma clara.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: informar — serviços financeiros, ativos virtuais, consórcio e pagamento autorizados'
+      semanticRefs:
+      - RC17-art-7-inc-II-base
+      relatedContextCandidateRefs:
+      - RC17-art-7-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] devem fazer constar, em sua apresentacao ao publico, de forma clara: II - os servicos financeiros, de ativos virtuais, de consorcio ou de pagamento autorizados."
 keywords: [servicos_autorizados, ativos_virtuais, consorcio, pagamento, clareza]
 vocabulario_conceitos:

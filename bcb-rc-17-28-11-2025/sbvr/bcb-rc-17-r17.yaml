@@ -18,12 +18,18 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Contratos e parcerias para oferta de produtos e servicos financeiros e de pagamento.
     demand:
       modalidade: proibicao
-      proibicoes:
-        - cumprimento_da_regra
+      proibicoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC17-art-8-caput-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "E vedado [...] firmar contratos de correspondente no pais ou estabelecer parcerias [...] com entidades nao sujeitas a autorizacao [...] que utilizem: I - em sua nomenclatura, termo que identifique ou caracterize tipo de instituicao sujeita a autorizacao pelo Banco Central do Brasil."
 keywords: [vedacao, correspondente_no_pais, parceria, entidade_nao_autorizada, nomenclatura]
 vocabulario_conceitos:

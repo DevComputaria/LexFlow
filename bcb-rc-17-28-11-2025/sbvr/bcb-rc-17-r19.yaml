@@ -18,12 +18,22 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: um ano da entrada em vigor
+      - tipo: condicao_textual_pendente
+        descricao: Aplica-se a contratos/parcerias firmados antes da vigencia.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: adequar — contratos e parcerias anteriores à vigência'
+      semanticRefs:
+      - RC17-art-8-par-1-base
+      relatedContextCandidateRefs:
+      - RC17-art-8-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] devem adotar medidas para adequar os contratos de correspondentes no pais ou de parcerias, firmados antes da data de entrada em vigor desta Resolucao Conjunta [...] no prazo de um ano, contado a partir da data de entrada em vigor [...]."
 keywords: [adequacao_contratual, correspondente_no_pais, parceria, prazo_um_ano]
 vocabulario_conceitos:

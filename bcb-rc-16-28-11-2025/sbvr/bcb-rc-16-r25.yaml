@@ -23,7 +23,13 @@ sbvr:
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao: formalizar contrato — tomadora atuar em nome da prestadora como correspondente'
+      semanticRefs:
+      - RC16-art-6-inc-I-base
+      relatedContextCandidateRefs:
+      - RC16-art-6-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado [...] formalizar contrato [...] com o objetivo de a entidade tomadora [...] atuar em nome da instituicao prestadora [...] na forma [...] correspondentes no pais"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

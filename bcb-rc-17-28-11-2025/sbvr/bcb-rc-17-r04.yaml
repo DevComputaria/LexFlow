@@ -20,12 +20,18 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: Deve ficar claro para o cliente o tipo de instituicao do conglomerado.
+      - tipo: condicao_textual_pendente
+        descricao: Deve observar o disposto no Art. 2o.
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC17-art-3-par-1-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "E permitido [...] desde que: I - fique claro para o cliente com que tipo de instituicao do conglomerado esta se relacionando, observado o disposto no art. 2o."
 keywords: [conglomerado_prudencial, nomenclatura, clareza_ao_cliente, permissao]
 vocabulario_conceitos:

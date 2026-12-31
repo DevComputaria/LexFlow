@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: referencia_pendente
+        descricao: art-6-par-unico
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao: formalizar contrato — tomadora com contrato vigente de contas pós-pagas e pagamentos em outra prestadora'
+      semanticRefs:
+      - RC16-art-6-inc-V-base
+      relatedContextCandidateRefs:
+      - RC16-art-6-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado [...] para [...] contas de pagamento pos-pagas [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

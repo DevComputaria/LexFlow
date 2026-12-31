@@ -37,6 +37,10 @@ export interface ScdCondition {
 }
 
 export interface ScdDemand {
+  semanticRefs?: string[];
+  relatedContextCandidateRefs?: string[];
+  contextOnly?: boolean;
+  reviewStatus?: string;
   modalidade?: string;
   obrigacoes?: string[];
   proibicoes?: string[];

@@ -19,10 +19,14 @@ const MODALIDADE_MAP: Record<string, string> = {
   permitido: "permissao",
 };
 
-function extrairAcao(regraSbvr: string): string {
-  const m = regraSbvr.match(/^É\s+(obrigatorio|proibido|permitido)\s+(?:que\s+)?(.+)$/i);
-  if (m) return m[2].trim();
-  return "cumprimento_da_regra";
+function extrairAcoes(regra: Regra): string[] {
+  const demand = regra.sbvr?.scd?.demand;
+  if (demand?.contextOnly) return [];
+  const values = [...(demand?.obrigacoes ?? []), ...(demand?.proibicoes ?? []), ...(demand?.permissoes ?? [])]
+    .filter(value => value.trim() && value !== "cumprimento_da_regra");
+  if (values.length) return values;
+  const normalized = regra.regra_sbvr.trim().replace(/^([ÉE])\s+(obrigat[oó]rio|proibido|permitido)\s+(?:que\s+)?/i, "");
+  return normalized && normalized !== "cumprimento_da_regra" ? [normalized] : [];
 }
 
 function calcularRelevancia(regra: Regra, query: string): number {
@@ -173,8 +177,7 @@ class RegraService {
     }
 
     for (const regra of this.regras.values()) {
-      const acao = extrairAcao(regra.regra_sbvr);
-      if (acao) acoes.add(acao);
+      for (const acao of extrairAcoes(regra)) acoes.add(acao);
     }
 
     return {

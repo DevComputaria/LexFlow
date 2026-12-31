@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: proibicao
-      proibicoes:
-        - cumprimento_da_regra
+      proibicoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "Nao se inserem na prestacao de servicos de BaaS [...] I - correspondentes no pais [...] II - processamento/armazenamento/nuvem [...] III - parcerias Open Finance [...] IV - atividades de subcredenciadores e prestadores de servico de rede [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

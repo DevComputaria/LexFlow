@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: antes da contratação e durante prestação
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: implementar — procedimentos mínimos'
+      semanticRefs:
+      - RC16-art-7-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "previamente a contratacao e durante a prestacao [...] devem implementar procedimentos que contemplem, no minimo [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

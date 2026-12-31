@@ -18,12 +18,26 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: encerramento
+      - tipo: condicao_textual_pendente
+        descricao: encerramento; no que couber
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'contrato BaaS: prever — continuidade ou não dos serviços ao cliente'
+      - 'contrato BaaS: prever obrigação — transparência pela tomadora das consequências ao cliente'
+      - 'contrato BaaS: prever opção — cliente encerrar relacionamento com prestadora ou tomadora'
+      semanticRefs:
+      - RC16-art-8-par-6-inc-II-al-a-base
+      - RC16-art-8-par-6-inc-II-al-b-base
+      - RC16-art-8-par-6-inc-II-al-c-base
+      relatedContextCandidateRefs:
+      - RC16-art-8-par-6-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "II - para o caso de encerramento da relacao contratual: a) previsao da continuidade ou nao [...] b) obrigacao de assegurar transparencia ao cliente [...] c) previsao de o cliente poder optar por encerrar o seu relacionamento [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

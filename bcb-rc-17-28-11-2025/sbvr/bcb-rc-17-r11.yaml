@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Aplicavel a cooperativa de credito e demais instituicoes de sistema cooperativo.
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'cooperativa de crédito e demais integrantes do sistema: utilizar — termo identificador do sistema cooperativo'
+      semanticRefs:
+      - RC17-art-5-par-3-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E permitido a cooperativa de credito e as demais instituicoes integrantes de sistema cooperativo utilizar, em sua apresentacao ao publico, termo que identifique o sistema cooperativo a que pertenca."
 keywords: [cooperativa_credito, sistema_cooperativo, apresentacao_ao_publico, permissao]
 vocabulario_conceitos:

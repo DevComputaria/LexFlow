@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços art. 4
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: atender — demandas de seus clientes'
+      semanticRefs:
+      - RC16-art-16-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] e responsavel pelo atendimento de demandas de seus clientes [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

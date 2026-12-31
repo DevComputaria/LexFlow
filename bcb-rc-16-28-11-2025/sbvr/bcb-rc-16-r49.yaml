@@ -23,7 +23,18 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: garantir — confiabilidade, integridade, disponibilidade, segurança, sigilo e conformidade regulatória'
+      semanticRefs:
+      - RC16-art-9-caput-base
+      - RC16-art-9-caput-reliability
+      - RC16-art-9-caput-integrity
+      - RC16-art-9-caput-availability
+      - RC16-art-9-caput-security
+      - RC16-art-9-caput-confidentiality
+      - RC16-art-9-caput-regulation
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] e responsavel por garantir [...] e o cumprimento da legislacao e da regulamentacao [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

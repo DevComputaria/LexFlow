@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: procedimentos contratuais e regulação vigente
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora e tomadora: utilizar — canal eletrônico integrado'
+      semanticRefs:
+      - RC16-art-4-par-1-inc-II-base
+      relatedContextCandidateRefs:
+      - RC16-art-4-par-1-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "II - por meio de canal eletronico, utilizando a integracao de sistemas, plataformas, interfaces ou de processos [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

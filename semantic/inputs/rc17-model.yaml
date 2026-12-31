@@ -1,0 +1,1636 @@
+concepts:
+  C-INST:
+    designation: Instituição autorizada
+    definition: Instituição autorizada a funcionar pelo BCB, no âmbito do art. 1º.
+  C-TERMO:
+    designation: Termo
+    definition: Palavra, fragmento, expressão ou frase usada na nomenclatura ou apresentação, conforme o contexto
+      da norma.
+  C-OBJETO:
+    designation: Atividade ou tipo institucional
+    definition: Atividade ou tipo de instituição para a qual se pode exigir autorização específica; não implica
+      autorização existente.
+  C-AUTORIZACAO:
+    designation: Autorização de funcionamento
+    definition: Autorização concedida pelo BCB; seu objeto e limites dependem de documentação.
+  C-TIPO:
+    designation: Tipo institucional
+    definition: Tipo de instituição objeto de autorização de funcionamento.
+  C-CONGLOMERADO:
+    designation: Conglomerado prudencial
+    definition: Conglomerado prudencial cuja composição deve ser demonstrada.
+  C-SISTEMA:
+    designation: Sistema cooperativo
+    definition: Sistema cooperativo cuja filiação deve ser demonstrada.
+  C-EMAIL:
+    designation: E-mail
+    definition: E-mail utilizado na apresentação ao público ou comunicações abrangidas.
+  C-LINK:
+    designation: Hiperlink
+    definition: Hiperlink utilizado na apresentação ao público ou comunicações abrangidas.
+  C-DOMINIO:
+    designation: Domínio de internet
+    definition: Domínio de internet associado ao e-mail ou hiperlink; titularidade e controle dependem de evidência.
+  C-ATIVIDADE:
+    designation: Atividade específica
+    definition: Atividade específica objeto de autorização pelo BCB.
+  C-SERVICO:
+    designation: Serviço autorizado
+    definition: Serviço financeiro, de ativo virtual, consórcio ou pagamento autorizado, conforme art. 7 II.
+  C-VINCULO:
+    designation: Vínculo de correspondente ou parceria
+    definition: Contrato de correspondente no país ou parceria, conforme escopo do art. 8.
+  C-PLANO:
+    designation: Plano de adequação
+    definition: Plano de adequação mencionado no art. 9 §1.
+  C-PROCEDIMENTO:
+    designation: Procedimento
+    definition: Procedimento previsto no plano para a adequação.
+  C-ETAPA:
+    designation: Etapa
+    definition: Etapa prevista no plano para a adequação.
+  C-PRAZO:
+    designation: Prazo de adequação
+    definition: Prazo previsto no plano para que a instituição se adeque.
+  C-COMPLEXIDADE:
+    designation: Complexidade da adequação
+    definition: Complexidade da adequação a avaliar sem métrica objetiva definida na resolução.
+  C-ALTERACAO:
+    designation: Alteração do nome empresarial
+    definition: Alteração do nome empresarial necessária à adequação da instituição.
+  C-INSTRUMENTO:
+    designation: Estatuto ou contrato social
+    definition: Estatuto ou contrato social da instituição.
+  C-CONDICAO:
+    designation: Condição a comunicar
+    definition: Condição de aderência ou de alteração exclusiva do nome empresarial, nos termos do art. 9 §5.
+  C-BCB:
+    designation: Banco Central do Brasil
+    definition: Autoridade referida pela resolução.
+  C-ITEM-ELETRONICO:
+    designation: Item eletrônico de comunicação
+    definition: E-mail ou hiperlink utilizado em apresentação ao público ou comunicação eletrônica abrangida pelo
+      art. 6º; não presume que ambos existam.
+  C-INFO-DIVULGACAO:
+    designation: Informação enumerada para divulgação
+    definition: Informação sobre atividade específica autorizada, serviço autorizado ou filiação a conglomerado
+      prudencial ou sistema cooperativo aplicável, enumerada no art. 7º.
+  C-FILIACAO:
+    designation: Conglomerado ou sistema cooperativo
+    definition: Conglomerado prudencial ou sistema cooperativo a que a instituição pertença, quando aplicável.
+  C-ATO-EXECUCAO:
+    designation: Norma ou medida de execução
+    definition: Norma ou medida necessária à execução da RC 17 adotada pelo BCB, sem determinação de necessidade
+      ou conteúdo.
+factTypes:
+  F-CONCEDIDA:
+    reading: A autorização foi concedida à instituição pelo BCB.
+    roles:
+      instituicao: C-INST
+      autorizacao: C-AUTORIZACAO
+  F-NOME-TERMO:
+    reading: A instituição usa o termo no nome empresarial.
+    roles:
+      instituicao: C-INST
+      termo: C-TERMO
+  F-REFERENCIA-CLARA:
+    reading: O termo estabelece clara referência ao objeto da autorização.
+    roles:
+      termo: C-TERMO
+      autorizacao: C-AUTORIZACAO
+  F-NOMENCLATURA-TERMO:
+    reading: A instituição utiliza o termo em sua nomenclatura.
+    roles:
+      instituicao: C-INST
+      termo: C-TERMO
+  F-SUGERE-OBJETO:
+    reading: O termo sugere atividade ou tipo institucional, literalmente ou por semelhança quando aplicável ao
+      art. 3.
+    roles:
+      termo: C-TERMO
+      objeto: C-OBJETO
+  F-AUTORIZADA-OBJETO:
+    reading: A instituição detém autorização específica para o objeto.
+    roles:
+      instituicao: C-INST
+      objeto: C-OBJETO
+  F-MEMBRO-CONGLOMERADO:
+    reading: A instituição integra o conglomerado prudencial.
+    roles:
+      instituicao: C-INST
+      conglomerado: C-CONGLOMERADO
+  F-NOME-CONGLOMERADO:
+    reading: A instituição utiliza o nome do conglomerado em sua nomenclatura.
+    roles:
+      instituicao: C-INST
+      conglomerado: C-CONGLOMERADO
+  F-MEMBRO-SISTEMA:
+    reading: A instituição integra o sistema cooperativo.
+    roles:
+      instituicao: C-INST
+      sistema: C-SISTEMA
+  F-TERMO-SISTEMA:
+    reading: O termo identifica o sistema cooperativo.
+    roles:
+      termo: C-TERMO
+      sistema: C-SISTEMA
+  F-TIPO-AUTORIZADO:
+    reading: O tipo institucional é objeto de autorização da instituição.
+    roles:
+      instituicao: C-INST
+      tipo: C-TIPO
+  F-APRESENTA-TERMO:
+    reading: A instituição utiliza o termo na apresentação ao público.
+    roles:
+      instituicao: C-INST
+      termo: C-TERMO
+  F-CLAREZA-TIPO:
+    reading: O termo deixa claro o tipo institucional aos clientes e usuários.
+    roles:
+      termo: C-TERMO
+      tipo: C-TIPO
+  F-TERMO-ATIVIDADE-TIPO-NOME:
+    reading: O termo sugere atividade, tipo autorizado ou nomenclatura da instituição referida, segundo o art. 5
+      §1.
+    roles:
+      termo: C-TERMO
+      referida: C-INST
+  F-TERMO-OU-NOME-INST:
+    reading: O termo ou nomenclatura é de uma instituição autorizada referida.
+    roles:
+      termo: C-TERMO
+      referida: C-INST
+  F-APRESENTACAO-CONGLOMERADO:
+    reading: O conglomerado utiliza o termo ou nomenclatura em sua apresentação ao público.
+    roles:
+      conglomerado: C-CONGLOMERADO
+      termo: C-TERMO
+  F-DOMINIO-PROPRIO:
+    reading: O domínio de internet é próprio da instituição.
+    roles:
+      instituicao: C-INST
+      dominio: C-DOMINIO
+  F-EMAIL-PUBLICO:
+    reading: O e-mail é usado pela instituição na apresentação ao público.
+    roles:
+      instituicao: C-INST
+      email: C-EMAIL
+  F-EMAIL-COMUNICACAO:
+    reading: O e-mail é usado pela instituição em comunicação abrangida com cliente ou usuário por sistema eletrônico
+      ou aplicativo de mensagens.
+    roles:
+      instituicao: C-INST
+      email: C-EMAIL
+  F-EMAIL-DOMINIO:
+    reading: O e-mail utiliza o domínio de internet.
+    roles:
+      email: C-EMAIL
+      dominio: C-DOMINIO
+  F-LINK-PUBLICO:
+    reading: O hiperlink é usado pela instituição na apresentação ao público.
+    roles:
+      instituicao: C-INST
+      link: C-LINK
+  F-LINK-COMUNICACAO:
+    reading: O hiperlink é usado pela instituição em comunicação abrangida com cliente ou usuário por sistema eletrônico
+      ou aplicativo de mensagens.
+    roles:
+      instituicao: C-INST
+      link: C-LINK
+  F-LINK-DOMINIO:
+    reading: O hiperlink utiliza o domínio de internet.
+    roles:
+      link: C-LINK
+      dominio: C-DOMINIO
+  F-ATIVIDADE-AUTORIZADA:
+    reading: A atividade específica é objeto de autorização pelo BCB à instituição.
+    roles:
+      instituicao: C-INST
+      atividade: C-ATIVIDADE
+  F-DIVULGA-ATIVIDADE:
+    reading: A instituição faz constar claramente a atividade na sua apresentação ao público.
+    roles:
+      instituicao: C-INST
+      atividade: C-ATIVIDADE
+  F-SERVICO-AUTORIZADO:
+    reading: O serviço é autorizado para a instituição.
+    roles:
+      instituicao: C-INST
+      servico: C-SERVICO
+  F-DIVULGA-SERVICO:
+    reading: A instituição faz constar claramente o serviço autorizado na apresentação ao público.
+    roles:
+      instituicao: C-INST
+      servico: C-SERVICO
+  F-VINCULO-INST:
+    reading: O vínculo de correspondente ou parceria foi firmado pela instituição.
+    roles:
+      instituicao: C-INST
+      vinculo: C-VINCULO
+  F-VINCULO-ANTERIOR:
+    reading: O vínculo foi firmado antes da entrada em vigor da RC 17.
+    roles:
+      vinculo: C-VINCULO
+  F-MEDIDAS-ADEQUACAO-VINCULO:
+    reading: A instituição adota medidas para adequar o vínculo às condições do art. 8 caput.
+    roles:
+      instituicao: C-INST
+      vinculo: C-VINCULO
+  F-AVALIA-ADERENCIA:
+    reading: A instituição avalia sua aderência à RC 17.
+    roles:
+      instituicao: C-INST
+  F-DESACORDO:
+    reading: A instituição está em desacordo com disposição da RC 17.
+    roles:
+      instituicao: C-INST
+  F-ELABORA-PLANO:
+    reading: A instituição elabora plano de adequação.
+    roles:
+      instituicao: C-INST
+      plano: C-PLANO
+  F-APRESENTA-PLANO:
+    reading: A instituição apresenta o plano de adequação ao BCB.
+    roles:
+      instituicao: C-INST
+      plano: C-PLANO
+      autoridade: C-BCB
+  F-PLANO-PROCEDIMENTO:
+    reading: O plano compreende procedimento a adotar.
+    roles:
+      plano: C-PLANO
+      procedimento: C-PROCEDIMENTO
+  F-PLANO-ETAPA:
+    reading: O plano compreende etapa a adotar.
+    roles:
+      plano: C-PLANO
+      etapa: C-ETAPA
+  F-PLANO-PRAZO:
+    reading: O plano compreende prazo para adequação.
+    roles:
+      plano: C-PLANO
+      prazo: C-PRAZO
+  F-PROCEDIMENTO-BASE:
+    reading: O procedimento é fundamentado na complexidade da adequação do plano.
+    roles:
+      plano: C-PLANO
+      procedimento: C-PROCEDIMENTO
+      complexidade: C-COMPLEXIDADE
+  F-ETAPA-BASE:
+    reading: A etapa é fundamentada na complexidade da adequação do plano.
+    roles:
+      plano: C-PLANO
+      etapa: C-ETAPA
+      complexidade: C-COMPLEXIDADE
+  F-PRAZO-BASE:
+    reading: O prazo é fundamentado na complexidade da adequação do plano.
+    roles:
+      plano: C-PLANO
+      prazo: C-PRAZO
+      complexidade: C-COMPLEXIDADE
+  F-PRAZO-ATE-ANO:
+    reading: O prazo previsto no plano é de no máximo um ano.
+    roles:
+      prazo: C-PRAZO
+  F-CONDICAO-ADERENTE:
+    reading: A condição a comunicar corresponde à aderência da instituição à RC 17.
+    roles:
+      instituicao: C-INST
+      condicao: C-CONDICAO
+  F-CONDICAO-SO-NOME:
+    reading: A condição a comunicar corresponde à situação de alteração exclusiva de nome empresarial da instituição.
+    roles:
+      instituicao: C-INST
+      condicao: C-CONDICAO
+  F-COMUNICA-CONDICAO:
+    reading: A instituição comunica a condição ao BCB na forma da regulamentação específica.
+    roles:
+      instituicao: C-INST
+      condicao: C-CONDICAO
+      autoridade: C-BCB
+  F-ALTERACAO-UNICA:
+    reading: A alteração do nome empresarial é a única alteração necessária para adequação da instituição.
+    roles:
+      instituicao: C-INST
+      alteracao: C-ALTERACAO
+  F-EFETIVA-NOME:
+    reading: A instituição efetua a alteração do nome empresarial.
+    roles:
+      instituicao: C-INST
+      alteracao: C-ALTERACAO
+  F-COMUNICA-NOME:
+    reading: A instituição comunica ao BCB a alteração efetivada do nome empresarial.
+    roles:
+      instituicao: C-INST
+      alteracao: C-ALTERACAO
+      autoridade: C-BCB
+  F-ALTERA-INSTRUMENTO:
+    reading: A instituição altera o estatuto ou contrato social.
+    roles:
+      instituicao: C-INST
+      instrumento: C-INSTRUMENTO
+  F-ALTERACAO-SOCIAL-EXCLUSIVA:
+    reading: A alteração do instrumento social consiste exclusivamente na alteração de nome empresarial para adequação
+      à RC 17.
+    roles:
+      instrumento: C-INSTRUMENTO
+      alteracao: C-ALTERACAO
+  F-ITEM-PUBLICO:
+    reading: O item eletrônico é utilizado pela instituição na apresentação ao público.
+    roles:
+      instituicao: C-INST
+      item: C-ITEM-ELETRONICO
+  F-ITEM-COMUNICACAO:
+    reading: O item eletrônico é utilizado pela instituição em comunicação abrangida realizada por sistema eletrônico
+      ou aplicativo de mensagens.
+    roles:
+      instituicao: C-INST
+      item: C-ITEM-ELETRONICO
+  F-ITEM-DOMINIO:
+    reading: O item eletrônico utiliza o domínio de internet.
+    roles:
+      item: C-ITEM-ELETRONICO
+      dominio: C-DOMINIO
+  F-INFO-APLICAVEL:
+    reading: A informação enumerada diz respeito a atividade autorizada, serviço autorizado ou filiação institucional
+      aplicável.
+    roles:
+      instituicao: C-INST
+      informacao: C-INFO-DIVULGACAO
+  F-DIVULGA-INFO:
+    reading: A instituição faz constar claramente a informação enumerada na apresentação ao público.
+    roles:
+      instituicao: C-INST
+      informacao: C-INFO-DIVULGACAO
+  F-FILIACAO-INST:
+    reading: A instituição pertence ao referido conglomerado prudencial ou sistema cooperativo.
+    roles:
+      instituicao: C-INST
+      filiacao: C-FILIACAO
+  F-DIVULGA-FILIACAO:
+    reading: A instituição faz constar claramente o conglomerado prudencial ou sistema cooperativo a que pertence
+      na apresentação ao público.
+    roles:
+      instituicao: C-INST
+      filiacao: C-FILIACAO
+  F-INSTRUMENTO-INST:
+    reading: O estatuto ou contrato social é o instrumento da instituição.
+    roles:
+      instituicao: C-INST
+      instrumento: C-INSTRUMENTO
+  F-BAIXA-OU-ADOTA-ATO:
+    reading: O BCB baixa norma ou adota medida necessária à execução da RC 17.
+    roles:
+      autoridade: C-BCB
+      ato: C-ATO-EXECUCAO
+formulations:
+  RC17-art-2-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-AUTORIZACAO
+    - kind: exists
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-NOME-TERMO
+        bindings:
+          instituicao: i
+          termo: t
+      - op: fact
+        fact: F-REFERENCIA-CLARA
+        bindings:
+          termo: t
+          autorizacao: a
+    when:
+      op: fact
+      fact: F-CONCEDIDA
+      bindings:
+        instituicao: i
+        autorizacao: a
+    completeness: partial
+    limitations:
+    - A clareza e a correspondência com o objeto da autorização exigem interpretação; não define medida ou algoritmo.
+    - 'Ambiguidades pendentes: RC17-A-01.'
+  RC17-art-3-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    - kind: forall
+      variable: o
+      concept: C-OBJETO
+    assertion:
+      op: fact
+      fact: F-NOMENCLATURA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SUGERE-OBJETO
+        bindings:
+          termo: t
+          objeto: o
+      - op: not
+        operand:
+          op: fact
+          fact: F-AUTORIZADA-OBJETO
+          bindings:
+            instituicao: i
+            objeto: o
+    completeness: partial
+    limitations:
+    - A negativa de autorização exige informação explícita confiável, não ausência de registro. Sem composição das
+      exceções §§1–2 nem aferição fonética/morfológica.
+    - 'Ambiguidades pendentes: RC17-A-02.'
+    - 'Exceções a revisar no catálogo: art-3-par-1, art-3-par-2.'
+  RC17-art-3-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: g
+      concept: C-CONGLOMERADO
+    assertion:
+      op: fact
+      fact: F-NOME-CONGLOMERADO
+      bindings:
+        instituicao: i
+        conglomerado: g
+    when:
+      op: fact
+      fact: F-MEMBRO-CONGLOMERADO
+      bindings:
+        instituicao: i
+        conglomerado: g
+    completeness: partial
+    limitations:
+    - 'Recorte da filiação e da conduta apenas. Os incisos I e II e o art. 2º condicionam a permissão: não resolvidos
+      neste modelo nem dispensados.'
+    - 'Ambiguidades pendentes: RC17-A-10.'
+    - 'Referências condicionantes conservadas no catálogo: art-3-par-1-inc-I, art-3-par-1-inc-II.'
+  RC17-art-3-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-SISTEMA
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-NOMENCLATURA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-SISTEMA
+        bindings:
+          instituicao: i
+          sistema: s
+      - op: fact
+        fact: F-TERMO-SISTEMA
+        bindings:
+          termo: t
+          sistema: s
+    completeness: structured-draft
+    limitations:
+    - Filiação e identidade do sistema são condições factuais documentadas, não inferidas pelo nome.
+  RC17-art-4-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: y
+      concept: C-TIPO
+    - kind: exists
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-APRESENTA-TERMO
+        bindings:
+          instituicao: i
+          termo: t
+      - op: fact
+        fact: F-CLAREZA-TIPO
+        bindings:
+          termo: t
+          tipo: y
+    when:
+      op: fact
+      fact: F-TIPO-AUTORIZADO
+      bindings:
+        instituicao: i
+        tipo: y
+    completeness: partial
+    limitations:
+    - A clareza e a cobertura dos canais não foram operacionalizadas.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  RC17-art-5-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    - kind: forall
+      variable: o
+      concept: C-OBJETO
+    assertion:
+      op: fact
+      fact: F-APRESENTA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-SUGERE-OBJETO
+        bindings:
+          termo: t
+          objeto: o
+      - op: not
+        operand:
+          op: fact
+          fact: F-AUTORIZADA-OBJETO
+          bindings:
+            instituicao: i
+            objeto: o
+    completeness: partial
+    limitations:
+    - A sugestão é avaliada no contexto da apresentação pública. Exceções dos §§1–3 não compostas nem decididas;
+      ausência de autorização deve ser comprovada.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+    - 'Exceções a revisar no catálogo: art-5-par-1, art-5-par-2, art-5-par-3.'
+  RC17-art-5-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: j
+      concept: C-INST
+    - kind: forall
+      variable: g
+      concept: C-CONGLOMERADO
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-APRESENTA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-CONGLOMERADO
+        bindings:
+          instituicao: i
+          conglomerado: g
+      - op: fact
+        fact: F-MEMBRO-CONGLOMERADO
+        bindings:
+          instituicao: j
+          conglomerado: g
+      - op: fact
+        fact: F-TERMO-ATIVIDADE-TIPO-NOME
+        bindings:
+          termo: t
+          referida: j
+    completeness: partial
+    limitations:
+    - Recorte da referência à instituição autorizada integrante; sem critérios de identificação de termos sugestivos
+      ou dos canais.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  RC17-art-5-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: j
+      concept: C-INST
+    - kind: forall
+      variable: g
+      concept: C-CONGLOMERADO
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-APRESENTACAO-CONGLOMERADO
+      bindings:
+        conglomerado: g
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-CONGLOMERADO
+        bindings:
+          instituicao: j
+          conglomerado: g
+      - op: fact
+        fact: F-TERMO-OU-NOME-INST
+        bindings:
+          termo: t
+          referida: j
+    completeness: partial
+    limitations:
+    - Não equipara a apresentação do conglomerado à de instituição integrante; escopo da apresentação e prova de
+      identidade pendentes.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  RC17-art-5-par-3-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-SISTEMA
+    - kind: forall
+      variable: t
+      concept: C-TERMO
+    assertion:
+      op: fact
+      fact: F-APRESENTA-TERMO
+      bindings:
+        instituicao: i
+        termo: t
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-MEMBRO-SISTEMA
+        bindings:
+          instituicao: i
+          sistema: s
+      - op: fact
+        fact: F-TERMO-SISTEMA
+        bindings:
+          termo: t
+          sistema: s
+    completeness: partial
+    limitations:
+    - Não estende automaticamente a permissão da nomenclatura à apresentação; faculdades separadas, com âmbito e
+      evidências ainda dependentes de revisão.
+    - 'Ambiguidades pendentes: RC17-A-04, RC17-A-12.'
+  RC17-art-6-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: x
+      concept: C-ITEM-ELETRONICO
+    - kind: forall
+      variable: d
+      concept: C-DOMINIO
+    assertion:
+      op: fact
+      fact: F-DOMINIO-PROPRIO
+      bindings:
+        instituicao: i
+        dominio: d
+    when:
+      op: all
+      operands:
+      - op: any
+        operands:
+        - op: fact
+          fact: F-ITEM-PUBLICO
+          bindings:
+            instituicao: i
+            item: x
+        - op: fact
+          fact: F-ITEM-COMUNICACAO
+          bindings:
+            instituicao: i
+            item: x
+      - op: fact
+        fact: F-ITEM-DOMINIO
+        bindings:
+          item: x
+          dominio: d
+    completeness: partial
+    limitations:
+    - Recorte de domínio associado aos itens observados; decomposições e-mail/link mantêm escopos independentes.
+      Quantificação de item único não pressupõe que ambos os tipos ocorram. Não resolve propriedade, redirecionamentos
+      ou cobertura da comunicação.
+    - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  RC17-art-6-caput-email:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: e
+      concept: C-EMAIL
+    - kind: forall
+      variable: d
+      concept: C-DOMINIO
+    assertion:
+      op: fact
+      fact: F-DOMINIO-PROPRIO
+      bindings:
+        instituicao: i
+        dominio: d
+    when:
+      op: all
+      operands:
+      - op: any
+        operands:
+        - op: fact
+          fact: F-EMAIL-PUBLICO
+          bindings:
+            instituicao: i
+            email: e
+        - op: fact
+          fact: F-EMAIL-COMUNICACAO
+          bindings:
+            instituicao: i
+            email: e
+      - op: fact
+        fact: F-EMAIL-DOMINIO
+        bindings:
+          email: e
+          dominio: d
+    completeness: partial
+    limitations:
+    - Somente e-mails observados no escopo e com domínio associado; ausência de domínio ou prova de propriedade
+      permanece pendente.
+    - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  RC17-art-6-caput-link:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: h
+      concept: C-LINK
+    - kind: forall
+      variable: d
+      concept: C-DOMINIO
+    assertion:
+      op: fact
+      fact: F-DOMINIO-PROPRIO
+      bindings:
+        instituicao: i
+        dominio: d
+    when:
+      op: all
+      operands:
+      - op: any
+        operands:
+        - op: fact
+          fact: F-LINK-PUBLICO
+          bindings:
+            instituicao: i
+            link: h
+        - op: fact
+          fact: F-LINK-COMUNICACAO
+          bindings:
+            instituicao: i
+            link: h
+      - op: fact
+        fact: F-LINK-DOMINIO
+        bindings:
+          link: h
+          dominio: d
+    completeness: partial
+    limitations:
+    - Somente hiperlinks observados no escopo e com domínio associado; redirecionamentos e encurtadores não são
+      aceitos nem rejeitados automaticamente.
+    - 'Ambiguidades pendentes: RC17-A-03, RC17-A-04.'
+  RC17-art-7-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: x
+      concept: C-INFO-DIVULGACAO
+    assertion:
+      op: fact
+      fact: F-DIVULGA-INFO
+      bindings:
+        instituicao: i
+        informacao: x
+    when:
+      op: fact
+      fact: F-INFO-APLICAVEL
+      bindings:
+        instituicao: i
+        informacao: x
+    completeness: partial
+    limitations:
+    - Informações enumeradas nos incisos; condicionadas à autorização ou filiação. Cada classe tem recorte próprio
+      nos incisos sem pressupor existência das quatro classes. Não determina a cobertura dos canais nem a clareza,
+      nem modela integralmente a extensão por correspondentes/parcerias do parágrafo único.
+  RC17-art-7-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ATIVIDADE
+    assertion:
+      op: fact
+      fact: F-DIVULGA-ATIVIDADE
+      bindings:
+        instituicao: i
+        atividade: a
+    when:
+      op: fact
+      fact: F-ATIVIDADE-AUTORIZADA
+      bindings:
+        instituicao: i
+        atividade: a
+    completeness: partial
+    limitations:
+    - Herda a exigência de clareza e a extensão a correspondentes/parcerias no parágrafo único; cobertura não comprovada.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  RC17-art-7-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-SERVICO
+    assertion:
+      op: fact
+      fact: F-DIVULGA-SERVICO
+      bindings:
+        instituicao: i
+        servico: s
+    when:
+      op: fact
+      fact: F-SERVICO-AUTORIZADO
+      bindings:
+        instituicao: i
+        servico: s
+    completeness: partial
+    limitations:
+    - Herda clareza e extensão a correspondentes/parcerias; autorização e classe de serviço são fatos verificados,
+      não inferidos.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  RC17-art-7-inc-III-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: v
+      concept: C-FILIACAO
+    assertion:
+      op: fact
+      fact: F-DIVULGA-FILIACAO
+      bindings:
+        instituicao: i
+        filiacao: v
+    when:
+      op: fact
+      fact: F-FILIACAO-INST
+      bindings:
+        instituicao: i
+        filiacao: v
+    completeness: partial
+    limitations:
+    - Filiação efetiva é condição de aplicabilidade; não presume ambas as formas de filiação. A formulação não toma
+      ausência de prova de filiação como não aplicabilidade, nem resolve clareza ou extensão a parceiros.
+    - 'Ambiguidades pendentes: RC17-A-01, RC17-A-04.'
+  RC17-art-8-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: v
+      concept: C-VINCULO
+    assertion:
+      op: fact
+      fact: F-MEDIDAS-ADEQUACAO-VINCULO
+      bindings:
+        instituicao: i
+        vinculo: v
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-VINCULO-INST
+        bindings:
+          instituicao: i
+          vinculo: v
+      - op: fact
+        fact: F-VINCULO-ANTERIOR
+        bindings:
+          vinculo: v
+    completeness: partial
+    limitations:
+    - A incidência e as medidas de adequação dependem do caput (A-11) e das exceções do §2; nenhuma conjunção/disjunção
+      dos incisos foi assumida. Prazo consta em restrição temporal documental.
+  RC17-art-9-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    assertion:
+      op: fact
+      fact: F-AVALIA-ADERENCIA
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - 'Recorte da obrigação de avaliar; cláusulas dependentes e decomposições tratadas separadamente. '
+    - Expressa a obrigação de realizar avaliação, não uma afirmação de aderência nem um algoritmo de compliance.
+  RC17-art-9-par-1-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    assertion:
+      op: fact
+      fact: F-ELABORA-PLANO
+      bindings:
+        instituicao: i
+        plano: p
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Exige determinação do desacordo, preserva as exceções §4 sem compor a dispensa de elaboração do plano.
+    - 'Exceções a revisar no catálogo: art-9-par-4-inc-I, art-9-par-4-inc-II.'
+  RC17-art-9-par-2-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: r
+      concept: C-PROCEDIMENTO
+    - kind: exists
+      variable: e
+      concept: C-ETAPA
+    - kind: exists
+      variable: z
+      concept: C-PRAZO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PROCEDIMENTO
+        bindings:
+          plano: p
+          procedimento: r
+      - op: fact
+        fact: F-PLANO-ETAPA
+        bindings:
+          plano: p
+          etapa: e
+      - op: fact
+        fact: F-PLANO-PRAZO
+        bindings:
+          plano: p
+          prazo: z
+      - op: fact
+        fact: F-PROCEDIMENTO-BASE
+        bindings:
+          plano: p
+          procedimento: r
+          complexidade: c
+      - op: fact
+        fact: F-ETAPA-BASE
+        bindings:
+          plano: p
+          etapa: e
+          complexidade: c
+      - op: fact
+        fact: F-PRAZO-BASE
+        bindings:
+          plano: p
+          prazo: z
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de conteúdo do plano do inciso I; obrigação de elaboração e apresentação no inciso II está em formulações
+      próprias. Nenhuma métrica de complexidade.
+  RC17-art-9-par-2-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: r
+      concept: C-PROCEDIMENTO
+    - kind: exists
+      variable: e
+      concept: C-ETAPA
+    - kind: exists
+      variable: z
+      concept: C-PRAZO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PROCEDIMENTO
+        bindings:
+          plano: p
+          procedimento: r
+      - op: fact
+        fact: F-PLANO-ETAPA
+        bindings:
+          plano: p
+          etapa: e
+      - op: fact
+        fact: F-PLANO-PRAZO
+        bindings:
+          plano: p
+          prazo: z
+      - op: fact
+        fact: F-PROCEDIMENTO-BASE
+        bindings:
+          plano: p
+          procedimento: r
+          complexidade: c
+      - op: fact
+        fact: F-ETAPA-BASE
+        bindings:
+          plano: p
+          etapa: e
+          complexidade: c
+      - op: fact
+        fact: F-PRAZO-BASE
+        bindings:
+          plano: p
+          prazo: z
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Não quantifica complexidade ou comprova suficiência do procedimento, etapa ou prazo. Prazo máximo do §3 é
+      restrição temporal distinta.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  RC17-art-9-par-2-inc-I-steps:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: e
+      concept: C-ETAPA
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-ETAPA
+        bindings:
+          plano: p
+          etapa: e
+      - op: fact
+        fact: F-ETAPA-BASE
+        bindings:
+          plano: p
+          etapa: e
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de etapas; não substitui o conteúdo mínimo completo.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  RC17-art-9-par-2-inc-I-procedures:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: r
+      concept: C-PROCEDIMENTO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PROCEDIMENTO
+        bindings:
+          plano: p
+          procedimento: r
+      - op: fact
+        fact: F-PROCEDIMENTO-BASE
+        bindings:
+          plano: p
+          procedimento: r
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de procedimentos; não substitui o conteúdo mínimo completo.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  RC17-art-9-par-2-inc-I-duration:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: z
+      concept: C-PRAZO
+    - kind: exists
+      variable: c
+      concept: C-COMPLEXIDADE
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-PLANO-PRAZO
+        bindings:
+          plano: p
+          prazo: z
+      - op: fact
+        fact: F-PRAZO-BASE
+        bindings:
+          plano: p
+          prazo: z
+          complexidade: c
+    completeness: partial
+    limitations:
+    - Recorte de prazo baseado em complexidade; limite máximo indicado separadamente, sem contagem de prazo jurídico.
+    - 'Ambiguidades pendentes: RC17-A-07.'
+  RC17-art-9-par-2-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-ELABORA-PLANO
+        bindings:
+          instituicao: i
+          plano: p
+      - op: fact
+        fact: F-APRESENTA-PLANO
+        bindings:
+          instituicao: i
+          plano: p
+          autoridade: b
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Recorte de elaboração e apresentação do plano do §1; aplicabilidade e exceções do §4 não resolvidas. Prazo
+      de 120 dias consta separado, sem cálculo de data final.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  RC17-art-9-par-2-inc-II-prepare:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    assertion:
+      op: fact
+      fact: F-ELABORA-PLANO
+      bindings:
+        instituicao: i
+        plano: p
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Recorte de elaboração; aplicabilidade e exceções do §4 não resolvidas. Não confundir com apresentação.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  RC17-art-9-par-2-inc-II-submit:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: exists
+      variable: p
+      concept: C-PLANO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: fact
+      fact: F-APRESENTA-PLANO
+      bindings:
+        instituicao: i
+        plano: p
+        autoridade: b
+    when:
+      op: fact
+      fact: F-DESACORDO
+      bindings:
+        instituicao: i
+    completeness: partial
+    limitations:
+    - Recorte de apresentação; aplicabilidade e exceções do §4 não resolvidas. Elaboração não demonstra apresentação.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  RC17-art-9-par-3-base:
+    quantifiers:
+    - kind: forall
+      variable: p
+      concept: C-PLANO
+    - kind: forall
+      variable: z
+      concept: C-PRAZO
+    assertion:
+      op: fact
+      fact: F-PRAZO-ATE-ANO
+      bindings:
+        prazo: z
+    when:
+      op: fact
+      fact: F-PLANO-PRAZO
+      bindings:
+        plano: p
+        prazo: z
+    completeness: partial
+    limitations:
+    - Limite expresso de um ano para o prazo previsto no plano, distinto do prazo de 120 dias de apresentação; sem
+      fixar termo inicial não expresso.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+  RC17-art-9-par-5-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: c
+      concept: C-CONDICAO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: fact
+      fact: F-COMUNICA-CONDICAO
+      bindings:
+        instituicao: i
+        condicao: c
+        autoridade: b
+    when:
+      op: any
+      operands:
+      - op: fact
+        fact: F-CONDICAO-ADERENTE
+        bindings:
+          instituicao: i
+          condicao: c
+      - op: fact
+        fact: F-CONDICAO-SO-NOME
+        bindings:
+          instituicao: i
+          condicao: c
+    completeness: partial
+    limitations:
+    - Alternativas expressas por ou; regulamentação específica e coexistência com comunicação do art. 10 II dependem
+      de revisão.
+    - 'Ambiguidades pendentes: RC17-A-08, RC17-A-13.'
+  RC17-art-10-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: all
+      operands:
+      - op: fact
+        fact: F-EFETIVA-NOME
+        bindings:
+          instituicao: i
+          alteracao: a
+      - op: fact
+        fact: F-COMUNICA-NOME
+        bindings:
+          instituicao: i
+          alteracao: a
+          autoridade: b
+    when:
+      op: fact
+      fact: F-ALTERACAO-UNICA
+      bindings:
+        instituicao: i
+        alteracao: a
+    completeness: partial
+    limitations:
+    - Contexto da alteração exclusiva, com dois deveres e prazos de marcos distintos nos incisos. Não calcula os
+      prazos.
+  RC17-art-10-inc-I-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    assertion:
+      op: fact
+      fact: F-EFETIVA-NOME
+      bindings:
+        instituicao: i
+        alteracao: a
+    when:
+      op: fact
+      fact: F-ALTERACAO-UNICA
+      bindings:
+        instituicao: i
+        alteracao: a
+    completeness: partial
+    limitations:
+    - Não supõe data de efetivação nem termo final; comunicação do inciso II tem marco posterior distinto.
+    - 'Ambiguidades pendentes: RC17-A-13.'
+    - 'Referências condicionantes conservadas no catálogo: art-10-inc-II.'
+  RC17-art-10-inc-II-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    - kind: exists
+      variable: b
+      concept: C-BCB
+    assertion:
+      op: fact
+      fact: F-COMUNICA-NOME
+      bindings:
+        instituicao: i
+        alteracao: a
+        autoridade: b
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-ALTERACAO-UNICA
+        bindings:
+          instituicao: i
+          alteracao: a
+      - op: fact
+        fact: F-EFETIVA-NOME
+        bindings:
+          instituicao: i
+          alteracao: a
+    completeness: partial
+    limitations:
+    - Marco de 90 dias é a efetivação, não a vigência; não considera comunicação inicial do art. 9 §5 como prova
+      desta.
+    - 'Ambiguidades pendentes: RC17-A-08, RC17-A-13.'
+  RC17-art-10-par-unico-base:
+    quantifiers:
+    - kind: forall
+      variable: i
+      concept: C-INST
+    - kind: forall
+      variable: s
+      concept: C-INSTRUMENTO
+    - kind: forall
+      variable: a
+      concept: C-ALTERACAO
+    assertion:
+      op: fact
+      fact: F-ALTERA-INSTRUMENTO
+      bindings:
+        instituicao: i
+        instrumento: s
+    when:
+      op: all
+      operands:
+      - op: fact
+        fact: F-INSTRUMENTO-INST
+        bindings:
+          instituicao: i
+          instrumento: s
+      - op: fact
+        fact: F-ALTERACAO-SOCIAL-EXCLUSIVA
+        bindings:
+          instrumento: s
+          alteracao: a
+    completeness: structured-draft
+    limitations:
+    - Permissão restrita à alteração exclusivamente para mudança do nome empresarial para adequação; não implica
+      aprovação de alteração social mais ampla.
+  RC17-art-12-caput-base:
+    quantifiers:
+    - kind: forall
+      variable: b
+      concept: C-BCB
+    - kind: forall
+      variable: x
+      concept: C-ATO-EXECUCAO
+    assertion:
+      op: fact
+      fact: F-BAIXA-OU-ADOTA-ATO
+      bindings:
+        autoridade: b
+        ato: x
+    completeness: partial
+    limitations:
+    - Registra faculdade de baixar norma ou adotar medida necessária do BCB, sem exigir ação conjunta; não prediz
+      normas futuras nem permite medidas de outra natureza. Necessidade e delimitação permanecem sujeitas à revisão.
+temporal:
+  RC17-art-8-par-1-base:
+  - relation: deadline
+    amount: P1Y
+    event: Entrada em vigor da RC 17; adoção de medidas para adequar vínculos anteriores.
+    date: null
+    evidenceFragment: art-8-par-1
+    note: Um ano contado da vigência; incidência e contagem ainda sujeitas a revisão.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  RC17-art-9-par-2-base:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  RC17-art-9-par-2-inc-I-base:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  RC17-art-9-par-2-inc-I-duration:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  RC17-art-9-par-3-base:
+  - relation: maximum
+    amount: P1Y
+    event: Prazo previsto no plano referido no art. 9 §2 I.
+    date: null
+    evidenceFragment: art-9-par-3
+    note: Limite de duração de um ano; o dispositivo não fixa termo inicial específico para a contagem.
+  RC17-art-9-par-2-inc-II-base:
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  RC17-art-9-par-2-inc-II-prepare:
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  RC17-art-9-par-2-inc-II-submit:
+  - relation: deadline
+    amount: P120D
+    event: Entrada em vigor da RC 17; elaboração e apresentação do plano ao BCB.
+    date: null
+    evidenceFragment: art-9-par-2-inc-II
+    note: Prazo de 120 dias; distinguir elaboração de apresentação e verificar aplicabilidade e forma de contagem.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  RC17-art-9-par-5-base:
+  - relation: deadline
+    amount: P90D
+    event: Entrada em vigor da RC 17; comunicação da condição de aderência ou alteração exclusiva do nome.
+    date: null
+    evidenceFragment: art-9-par-5
+    note: Prazo de 90 dias a partir da vigência, forma da regulamentação específica; não se confunde com comunicação
+      após efetivação.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  RC17-art-10-caput-base:
+  - relation: deadline
+    amount: P1Y
+    event: Entrada em vigor da RC 17; efetivação da alteração exclusiva de nome empresarial.
+    date: null
+    evidenceFragment: art-10-inc-I
+    note: Um ano contado da vigência; não calcula data final.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  - relation: deadline
+    amount: P90D
+    event: Efetivação da alteração do nome empresarial; comunicação ao BCB.
+    date: null
+    evidenceFragment: art-10-inc-II
+    note: Prazo de 90 dias a partir da efetivação; data do evento não consta no ato, distinta da vigência.
+  RC17-art-10-inc-I-base:
+  - relation: deadline
+    amount: P1Y
+    event: Entrada em vigor da RC 17; efetivação da alteração exclusiva de nome empresarial.
+    date: null
+    evidenceFragment: art-10-inc-I
+    note: Um ano contado da vigência; não calcula data final.
+  - relation: effective
+    amount: null
+    event: Publicação no DOU; entrada em vigor da RC 17.
+    date: '2025-12-01'
+    evidenceFragment: art-14-caput
+    note: Data documentada de publicação e vigência (catálogo de origem); não é data de vencimento.
+  RC17-art-10-inc-II-base:
+  - relation: deadline
+    amount: P90D
+    event: Efetivação da alteração do nome empresarial; comunicação ao BCB.
+    date: null
+    evidenceFragment: art-10-inc-II
+    note: Prazo de 90 dias a partir da efetivação; data do evento não consta no ato, distinta da vigência.

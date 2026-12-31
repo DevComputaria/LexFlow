@@ -18,12 +18,21 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: prazo do inciso I §2
+      - tipo: condicao_textual_pendente
+        descricao: O prazo do plano nao pode exceder um ano.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prazo do plano: limitar — duração máxima de um ano'
+      semanticRefs:
+      - RC17-art-9-par-3-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O prazo referido no inciso I do paragrafo 2o deve ser de, no maximo, um ano."
 keywords: [plano_de_adequacao, prazo_maximo, um_ano]
 vocabulario_conceitos:

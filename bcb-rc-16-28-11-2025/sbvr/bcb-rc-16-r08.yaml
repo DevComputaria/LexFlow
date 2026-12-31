@@ -22,33 +22,39 @@ sbvr:
       regras: []
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
       objeto_da_obrigacao:
         tipo: escopo_servicos_baas
         referencia: Art. 4o, caput, incisos I a V
         servicos:
-          - id: I
-            nome: abertura_manutencao_encerramento_contas
-            subtipos:
-              - depositos_a_vista
-              - depositos_de_poupanca
-              - conta_de_pagamento_pre_paga
-              - conta_de_pagamento_pos_paga
-          - id: II
-            nome: servicos_de_pagamento_por_meio_das_contas_do_inciso_I
-          - id: III
-            nome: credenciamento_a_aceitacao_de_instrumentos_de_pagamento
-          - id: IV
-            nome: operacoes_de_credito
-            escopo:
-              - oferta
-              - contratacao
-              - administracao
-              - cobranca
-          - id: V
-            nome: outros_servicos_incluidos_pelo_bcb
-            referencia_complementar: art_23_caput_inciso_II
+        - id: I
+          nome: abertura_manutencao_encerramento_contas
+          subtipos:
+          - depositos_a_vista
+          - depositos_de_poupanca
+          - conta_de_pagamento_pre_paga
+          - conta_de_pagamento_pos_paga
+        - id: II
+          nome: servicos_de_pagamento_por_meio_das_contas_do_inciso_I
+        - id: III
+          nome: credenciamento_a_aceitacao_de_instrumentos_de_pagamento
+        - id: IV
+          nome: operacoes_de_credito
+          escopo:
+          - oferta
+          - contratacao
+          - administracao
+          - cobranca
+        - id: V
+          nome: outros_servicos_incluidos_pelo_bcb
+          referencia_complementar: art_23_caput_inciso_II
+      obrigacoes:
+      - 'contrato BaaS: restringir — escopo a um ou mais serviços enumerados'
+      semanticRefs:
+      - RC16-art-4-caput-base
+      relatedContextCandidateRefs:
+      - RC16-art-4-par-1-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O contrato de prestacao de servicos de BaaS deve ter como escopo exclusivamente um ou mais dos seguintes servicos: I - abertura, manutencao e encerramento de contas de: a) depositos a vista; b) depositos de poupanca; c) pagamento pre-pagas; ou d) pagamento pos-pagas; II - prestacao de servicos de pagamento realizados por meio das contas de que trata o inciso I; III - prestacao de servicos de credenciamento a aceitacao de instrumentos de pagamento em arranjos de pagamento; IV - prestacao de servicos de operacoes de credito, incluindo oferta, contratacao, administracao e cobranca; e V - outros servicos que vierem a ser incluidos, conforme disposto no art. 23, caput, inciso II."
 servicos_art4_catalogo:
   referencia: Art. 4o, caput, incisos I a V

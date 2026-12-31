@@ -23,7 +23,18 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: responder por — políticas, procedimentos e controles enumerados'
+      - 'prestadora: responder por — identificação, qualificação e perfil de risco de clientes'
+      - 'prestadora: responder por — prevenção de fraudes'
+      - 'prestadora: responder por — prevenção à lavagem de dinheiro e financiamento do terrorismo'
+      semanticRefs:
+      - RC16-art-10-caput-base
+      - RC16-art-10-inc-I-base
+      - RC16-art-10-inc-II-base
+      - RC16-art-10-inc-III-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] e responsavel pela politica e pelos procedimentos e controles relacionados a: I [...] II [...] III [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

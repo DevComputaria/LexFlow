@@ -18,12 +18,22 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: exclusivamente mudança de nome para adequação
+      - tipo: condicao_textual_pendente
+        descricao: Alteracao societaria deve ser exclusivamente para mudanca do nome empresarial.
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: alterar — estatuto ou contrato social'
+      semanticRefs:
+      - RC17-art-10-par-unico-base
+      relatedContextCandidateRefs:
+      - RC17-art-10-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Fica autorizada a alteracao do estatuto ou do contrato social que consista exclusivamente na alteracao do nome empresarial da instituicao para adequacao ao disposto nesta Resolucao Conjunta."
 keywords: [estatuto, contrato_social, alteracao_nome_empresarial, permissao]
 vocabulario_conceitos:

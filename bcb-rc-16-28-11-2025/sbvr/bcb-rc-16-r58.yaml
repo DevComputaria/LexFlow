@@ -20,12 +20,19 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: sem conflito de interesses
+      - tipo: referencia_pendente
+        descricao: art-13-caput
     demand:
       modalidade: permissao
       permissoes:
-        - cumprimento_da_regra
+      - 'diretor responsável: desempenhar — outras funções na instituição'
+      semanticRefs:
+      - RC16-art-13-par-unico-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O diretor [...] pode desempenhar outras funcoes na instituicao, desde que nao se configure conflito de interesses."
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

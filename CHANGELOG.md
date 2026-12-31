@@ -50,3 +50,24 @@ Referência: [LexFlow #3](https://github.com/DevComputaria/LexFlow/issues/3).
 - Nenhuma alteração nos 117 YAML legados, texto original ou pins PRD.
   Formalização SBVR, evolução do perfil PRD e transporte MCP SSE seguem
   em REG-04/05/08 respectivamente. Não há declaração de conformidade.
+
+## Não publicado — REG-04 (31/12/2026)
+
+Referência: [LexFlow #4](https://github.com/DevComputaria/LexFlow/issues/4).
+
+- Perfil local de intercâmbio `lexflow-sbvr-draft/v1` (não certificação OMG),
+  vocabulário tipado e papéis de fatos: 57 conceitos e 249 tipos tipados por
+  resolução; definições/leituras de origem preservadas.
+- Projeção SCD dos 200 candidatos, 172 fórmulas tipadas draft (38 estruturadas,
+  134 parciais), 28 sem árvore e 32 marcadores temporais. Todas pendentes e
+  bloqueadas para promoção, com 29 ambiguidades intactas.
+- Quantificação, predicados tipados, bindings, condicionantes e exceções;
+  validação sintática/estrutural e de revisão, não inferência de conformidade.
+- Demandas/condições SCD nos 117 YAML substituem placeholders genéricos por
+  projeções específicas com referências, contexto não deôntico e revisão.
+  Hash de todos os campos não projetados preservado; Preview UI atualizado.
+- REST somente leitura para modelo/candidato; compõe a taxonomia existente.
+  Arquivos e schema versionados, teste de mutação e gate de fidelidade
+  read-only. Workflow GHCR anterior inalterado.
+- Fonte LexFlow/Navigator e pin PRD históricos não reescritos. REG-05/06
+  irão consumir o perfil e projetar o modelo. REG-08 trata transporte MCP.

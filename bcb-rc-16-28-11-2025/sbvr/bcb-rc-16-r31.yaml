@@ -20,12 +20,16 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: revisao_pendente
+        descricao: Dispositivo art-6-par-unico; condição ainda requer formalização.
     demand:
       modalidade: permissao
-      permissoes:
-        - cumprimento_da_regra
+      permissoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC16-art-6-caput-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "As vedacoes [...] incisos II, III, IV e V [...] nao se aplicam quando a entidade tomadora [...] for instituicao [...] do mesmo conglomerado prudencial [...]"
 keywords: [sbvr, rc16, bcb, permitido]
 vocabulario_conceitos:

@@ -23,7 +23,13 @@ sbvr:
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'cooperativa de crédito e sociedade arrendamento mercantil: atuar — como prestadora de BaaS'
+      semanticRefs:
+      - RC16-art-19-inc-I-base
+      relatedContextCandidateRefs:
+      - RC16-art-19-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Fica vedado: I - as cooperativas de credito e as sociedades de arrendamento mercantil atuar como instituicoes prestadoras de servicos de BaaS"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

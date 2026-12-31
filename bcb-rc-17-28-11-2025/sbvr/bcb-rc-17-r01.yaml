@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "Esta Resolucao Conjunta disciplina a nomenclatura e a forma de apresentacao ao publico das instituicoes autorizadas a funcionar pelo Banco Central do Brasil."
 keywords: [escopo, nomenclatura, apresentacao_ao_publico, instituicao_autorizada, bcb]
 vocabulario_conceitos:

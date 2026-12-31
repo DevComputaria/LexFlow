@@ -18,12 +18,24 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: 120 dias da entrada em vigor
+      - tipo: condicao_textual_pendente
+        descricao: Aplicavel quando houver obrigacao de plano de adequacao.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: elaborar e apresentar — plano ao BCB'
+      semanticRefs:
+      - RC17-art-9-par-2-inc-II-base
+      - RC17-art-9-par-2-inc-II-prepare
+      - RC17-art-9-par-2-inc-II-submit
+      relatedContextCandidateRefs:
+      - RC17-art-9-par-2-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O plano de adequacao [...] deve: II - ser elaborado e apresentado ao Banco Central do Brasil no prazo de cento e vinte dias, contado a partir da data da entrada em vigor desta Resolucao Conjunta."
 keywords: [plano_de_adequacao, apresentacao_ao_bcb, prazo_120_dias, entrada_em_vigor]
 vocabulario_conceitos:

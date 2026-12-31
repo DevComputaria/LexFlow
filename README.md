@@ -101,6 +101,14 @@ pendentes, separados por resolução e domínio. A camada é rascunho,
 não formalização integral SBVR. A API de consulta está em
 `/api/taxonomia/normativa` e `/api/taxonomia/normativa/:id/:fragmento`.
 
+### Perfil semântico SBVR em rascunho (REG-04)
+
+[Perfil e vocabulário](semantic/README.md): projeção SCD dos 200 candidatos,
+172 formulações tipadas (38 estruturadas, 134 parciais), 28 pendentes de
+árvore lógica, 29 ambiguidades bloqueantes. Consulta REST em
+`/api/taxonomia/sbvr` e `/api/taxonomia/sbvr/:id/:candidate`.
+Não é implementação integral OMG SBVR nem aprovação jurídica.
+
 ### Estrutura de uma regra SBVR (YAML)
 
 ```yaml

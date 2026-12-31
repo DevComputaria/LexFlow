@@ -23,7 +23,13 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: assegurar — aderência à política institucional de relacionamento'
+      semanticRefs:
+      - RC16-art-14-inc-III-base
+      relatedContextCandidateRefs:
+      - RC16-art-14-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "III - a aderencia da prestacao de servicos de BaaS a sua politica institucional de relacionamento [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

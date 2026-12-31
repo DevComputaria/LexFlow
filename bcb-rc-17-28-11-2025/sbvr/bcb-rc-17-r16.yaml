@@ -20,12 +20,16 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: Aplicacao inclusive em canais operados por correspondentes e parceiros.
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC17-art-7-caput-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "O disposto no caput se aplica inclusive quando a apresentacao ao publico for disponibilizada por meio de contratos de correspondentes no pais ou de parcerias."
 keywords: [extensao_de_aplicacao, correspondente_no_pais, parceria, apresentacao_ao_publico]
 vocabulario_conceitos:

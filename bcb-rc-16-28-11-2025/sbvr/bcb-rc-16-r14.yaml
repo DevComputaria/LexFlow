@@ -18,12 +18,26 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: se disciplina contemple rol exaustivo
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: restringir — prestação às instituições do art. 1'
+      - 'prestadora: observar — autorização concedida pelo BCB'
+      - 'prestadora: observar — rol regulatório do segmento'
+      - 'prestadora: observar — legislação e regulamentação aplicáveis'
+      semanticRefs:
+      - RC16-art-4-par-1-inc-I-base
+      - RC16-art-4-par-1-inc-I-al-a-base
+      - RC16-art-4-par-1-inc-I-al-b-base
+      - RC16-art-4-par-1-inc-I-al-c-base
+      relatedContextCandidateRefs:
+      - RC16-art-4-par-1-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Os servicos [...] somente podem ser prestados: I - pelas instituicoes referidas no art. 1o, observada: a) autorizacao de funcionamento [...] b) relacao de operacoes/atividades/servicos [...] c) legislacao e regulamentacao vigentes [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

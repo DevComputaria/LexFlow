@@ -23,7 +23,16 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: instituir — controle de qualidade da atuação da tomadora'
+      - 'prestadora: considerar — indicadores de qualidade de atendimento, demandas e reclamações'
+      - 'prestadora: considerar — parâmetros de níveis de serviço dos sistemas da tomadora'
+      semanticRefs:
+      - RC16-art-18-caput-base
+      - RC16-art-18-inc-I-base
+      - RC16-art-18-inc-II-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes prestadoras [...] devem instituir mecanismos de controle de qualidade [...] levando em conta [...] I [...] II [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

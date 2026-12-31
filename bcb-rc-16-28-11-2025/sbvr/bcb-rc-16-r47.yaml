@@ -20,12 +20,26 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: regime de resolução
+      - tipo: condicao_textual_pendente
+        descricao: pedido do responsável pelo regime
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'contrato BaaS: prever obrigação — pleno acesso do responsável pelo regime ao acervo/códigos em posse da tomadora'
+      - 'contrato BaaS: prever obrigação — notificação de intenção de interrupção ao responsável, mínimo 30 dias antes'
+      - 'contrato BaaS: prever obrigação — tomadora aceitar pedido de extensão por 30 dias'
+      - 'contrato BaaS: prever aplicação — notificação prévia mesmo por inadimplemento de remuneração'
+      semanticRefs:
+      - RC16-art-8-par-6-inc-I-al-a-base
+      - RC16-art-8-par-6-inc-I-al-b-base
+      - RC16-art-8-par-6-inc-I-al-b-item-1-base
+      - RC16-art-8-par-6-inc-I-al-b-item-2-base
+      relatedContextCandidateRefs:
+      - RC16-art-8-par-6-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "O contrato [...] deve prever [...] I - para o caso da decretacao [...] a) obrigacao de conceder pleno e irrestrito acesso [...] b) obrigacao de notificacao previa [...] com pelo menos trinta dias [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

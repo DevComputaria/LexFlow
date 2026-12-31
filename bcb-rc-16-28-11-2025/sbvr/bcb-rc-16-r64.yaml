@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: art. 8 §2 V b
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: assegurar informações — tarifas de forma clara e precisa à tomadora'
+      semanticRefs:
+      - RC16-art-15-par-unico-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "A instituicao prestadora [...] deve assegurar [...] informacoes de forma clara e precisa sobre a cobranca de tarifas [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

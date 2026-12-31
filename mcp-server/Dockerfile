@@ -5,6 +5,7 @@ RUN cd mcp-server && npm ci
 COPY bcb-rc-16-28-11-2025/ ./bcb-rc-16-28-11-2025/
 COPY bcb-rc-17-28-11-2025/ ./bcb-rc-17-28-11-2025/
 COPY normative/catalogs/ ./normative/catalogs/
+COPY semantic/catalogs/ ./semantic/catalogs/
 COPY mcp-server/ ./mcp-server/
 RUN cd mcp-server && npm run build
 
@@ -17,6 +18,7 @@ COPY --from=builder /app/mcp-server/node_modules ./node_modules
 COPY --from=builder /app/bcb-rc-16-28-11-2025 ./bcb-rc-16-28-11-2025
 COPY --from=builder /app/bcb-rc-17-28-11-2025 ./bcb-rc-17-28-11-2025
 COPY --from=builder /app/normative/catalogs ./normative/catalogs
+COPY --from=builder /app/semantic/catalogs ./semantic/catalogs
 USER appuser
 EXPOSE 3001
 CMD ["node", "dist/index.js"]

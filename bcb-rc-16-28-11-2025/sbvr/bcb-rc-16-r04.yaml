@@ -22,8 +22,11 @@ sbvr:
       regras: []
     demand:
       modalidade: obrigacao
-      obrigacoes:
-        - cumprimento_da_regra
+      obrigacoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs: []
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "instituicao prestadora [...] a instituicao referida no art. 1o que firma contrato com a entidade tomadora [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

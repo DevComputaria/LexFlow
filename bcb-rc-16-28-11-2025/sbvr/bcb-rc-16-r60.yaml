@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços art. 4
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: assegurar — qualidade e tempestividade dos dados da tomadora à prestadora e clientes'
+      semanticRefs:
+      - RC16-art-14-inc-II-base
+      relatedContextCandidateRefs:
+      - RC16-art-14-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "II - a qualidade e a tempestividade dos dados e das informacoes repassados [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

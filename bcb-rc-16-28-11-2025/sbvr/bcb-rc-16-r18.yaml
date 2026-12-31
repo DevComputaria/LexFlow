@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços do inciso II
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'transação de pagamento: restringir origem ou destino — contas do cliente na prestadora'
+      semanticRefs:
+      - RC16-art-4-par-4-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "as transacoes de pagamento devem ter como origem ou destino exclusivamente as contas de titularidade do cliente na instituicao prestadora [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

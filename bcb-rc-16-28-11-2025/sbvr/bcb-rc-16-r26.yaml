@@ -18,12 +18,20 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: referencia_pendente
+        descricao: art-6-par-unico
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao: formalizar contrato — tomadora com contrato vigente de depósitos à vista e pagamentos em outra prestadora'
+      semanticRefs:
+      - RC16-art-6-inc-II-base
+      relatedContextCandidateRefs:
+      - RC16-art-6-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado [...] com a entidade tomadora [...] que possua contrato [...] em vigor com outra instituicao prestadora [...] para [...] contas de depositos a vista [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

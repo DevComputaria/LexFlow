@@ -20,12 +20,20 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: quando aplicável
+      - tipo: condicao_textual_pendente
+        descricao: Aplicar quando houver pertencimento a conglomerado ou sistema cooperativo.
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: informar — conglomerado ou sistema cooperativo'
+      semanticRefs:
+      - RC17-art-7-inc-III-base
+      relatedContextCandidateRefs:
+      - RC17-art-7-caput-base
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes [...] devem fazer constar, em sua apresentacao ao publico, de forma clara: III - o conglomerado prudencial ou o sistema cooperativo a que pertencem, quando aplicavel."
 keywords: [conglomerado_prudencial, sistema_cooperativo, pertencimento, clareza]
 vocabulario_conceitos:

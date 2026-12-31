@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: serviços art. 4 em BaaS
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: aplicar — tarifas permitidas na regulação às instituições autorizadas'
+      semanticRefs:
+      - RC16-art-15-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "[...] aplicam-se as mesmas tarifas permitidas pela regulamentacao vigente [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: na prestação de BaaS
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao: observar — disposições da resolução'
+      semanticRefs:
+      - RC16-art-2-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes referidas no art. 1o devem observar as disposicoes desta Resolucao Conjunta na prestacao de servicos de BaaS."
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

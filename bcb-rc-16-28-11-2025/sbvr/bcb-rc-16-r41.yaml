@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'partes contratantes: incluir no objeto contratual — atendimento em nome da prestadora como correspondente'
+      semanticRefs:
+      - RC16-art-8-par-1-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado incluir no objeto do contrato [...] atendimento a clientes em nome da instituicao prestadora [...]"
 keywords: [sbvr, rc16, bcb, proibido]
 vocabulario_conceitos:

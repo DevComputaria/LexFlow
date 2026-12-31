@@ -18,12 +18,18 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: Regra aplicavel a instituicoes integrantes de conglomerado prudencial.
     demand:
       modalidade: proibicao
-      proibicoes:
-        - cumprimento_da_regra
+      proibicoes: []
+      semanticRefs: []
+      relatedContextCandidateRefs:
+      - RC17-art-3-par-1-base
+      contextOnly: true
+      reviewStatus: pending
 texto_original: "[...] II - o nome do conglomerado nao contenha termo que identifique ou caracterize tipo de instituicao sujeita a autorizacao pelo Banco Central do Brasil que nao integre o conglomerado."
 keywords: [conglomerado_prudencial, vedacao, termo_identificador, autorizacao_bcb]
 vocabulario_conceitos:

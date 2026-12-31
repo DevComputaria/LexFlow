@@ -23,7 +23,13 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'procedimentos da prestadora: ser compatíveis — natureza, porte, complexidade, criticidade, relevância, estrutura, risco
+        e modelo da tomadora'
+      semanticRefs:
+      - RC16-art-7-par-4-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Os procedimentos [...] devem ser compativeis com a natureza, o porte, a complexidade, a criticidade, a relevancia [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

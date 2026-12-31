@@ -18,12 +18,23 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: referencia_pendente
+        descricao: art-5-par-1
+      - tipo: referencia_pendente
+        descricao: art-5-par-2
+      - tipo: referencia_pendente
+        descricao: art-5-par-3
     demand:
       modalidade: proibicao
       proibicoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: utilizar — termos sugestivos de atividade/tipo sem autorização específica na apresentação pública'
+      semanticRefs:
+      - RC17-art-5-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "E vedado [...] utilizar, em sua apresentacao ao publico, termos que sugiram atividade ou tipo de instituicao para a qual nao tenha autorizacao de funcionamento especifica."
 keywords: [vedacao, apresentacao_ao_publico, autorizacao_especifica, tipo_instituicao]
 vocabulario_conceitos:

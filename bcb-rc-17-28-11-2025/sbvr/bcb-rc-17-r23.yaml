@@ -20,12 +20,23 @@ sbvr:
     condition:
       existe: true
       regras:
-        - tipo: condicao_normativa
-          descricao: "Aplicar condicoes expressas na regra e na fonte normativa."
+      - tipo: condicao_textual_pendente
+        descricao: em desacordo com a resolução
+      - tipo: condicao_textual_pendente
+        descricao: A instituicao deve estar em desacordo com a resolucao.
+      - tipo: referencia_pendente
+        descricao: art-9-par-4-inc-I
+      - tipo: referencia_pendente
+        descricao: art-9-par-4-inc-II
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao autorizada: elaborar — plano de adequação'
+      semanticRefs:
+      - RC17-art-9-par-1-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "As instituicoes que estejam em desacordo com o disposto nesta Resolucao Conjunta devem elaborar plano de adequacao."
 keywords: [plano_de_adequacao, desconformidade, obrigacao, conformidade]
 vocabulario_conceitos:

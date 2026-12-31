@@ -18,12 +18,19 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: permanentemente
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'prestadora: documentar e atualizar — procedimentos e informações da verificação'
+      semanticRefs:
+      - RC16-art-7-par-1-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "Os procedimentos [...] devem ser documentados e permanentemente atualizados [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

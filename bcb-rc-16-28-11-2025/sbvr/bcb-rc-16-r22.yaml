@@ -23,7 +23,12 @@ sbvr:
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao: assegurar — regras e critérios de BaaS nas políticas, estratégias e estruturas de risco'
+      semanticRefs:
+      - RC16-art-5-caput-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "devem assegurar que suas politicas, estrategias e estruturas para gerenciamento de riscos [...] contenham regras e criterios para a prestacao de servicos de BaaS"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:

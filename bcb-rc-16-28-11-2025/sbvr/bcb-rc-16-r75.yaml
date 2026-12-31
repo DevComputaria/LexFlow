@@ -18,12 +18,30 @@ sbvr:
       papeis:
         - sujeito_regulado
     condition:
-      existe: false
-      regras: []
+      existe: true
+      regras:
+      - tipo: condicao_textual_pendente
+        descricao: mínimo 5 anos
+      - tipo: condicao_textual_pendente
+        descricao: mínimo 5 anos da extinção do contrato
+      - tipo: condicao_textual_pendente
+        descricao: mínimo 10 anos de cada aplicação
     demand:
       modalidade: obrigacao
       obrigacoes:
-        - cumprimento_da_regra
+      - 'instituicao: manter à disposição — dados e documentos para BCB'
+      - 'instituicao: reter — documentação dos procedimentos art. 7 §1'
+      - 'instituicao: reter — contratos art. 8'
+      - 'instituicao: reter — dados, registros e informações mecanismos Cap. VII'
+      semanticRefs:
+      - RC16-art-21-caput-base
+      - RC16-art-21-inc-I-base
+      - RC16-art-21-inc-I-al-a-base
+      - RC16-art-21-inc-I-al-b-base
+      - RC16-art-21-inc-II-base
+      relatedContextCandidateRefs: []
+      contextOnly: false
+      reviewStatus: pending
 texto_original: "[...] devem manter a disposicao [...] I - pelo prazo minimo de cinco anos [...] II - pelo prazo minimo de dez anos [...]"
 keywords: [sbvr, rc16, bcb, obrigado]
 vocabulario_conceitos:
