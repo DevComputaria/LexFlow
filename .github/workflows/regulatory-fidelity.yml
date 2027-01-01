@@ -13,6 +13,9 @@ on:
       - 'tests/test_reg11_semantics.py'
       - 'scripts/build_reg12_semantics.py'
       - 'tests/test_reg12_semantics.py'
+      - 'naming/**'
+      - 'scripts/build_regulatory_names.py'
+      - 'tests/test_regulatory_names.py'
       - 'tests/test_sbvr_semantics.py'
       - 'mcp-server/src/app.ts'
       - 'mcp-server/src/index.ts'
@@ -45,6 +48,9 @@ on:
       - 'tests/test_reg11_semantics.py'
       - 'scripts/build_reg12_semantics.py'
       - 'tests/test_reg12_semantics.py'
+      - 'naming/**'
+      - 'scripts/build_regulatory_names.py'
+      - 'tests/test_regulatory_names.py'
       - 'tests/test_sbvr_semantics.py'
       - 'mcp-server/src/app.ts'
       - 'mcp-server/src/index.ts'
@@ -80,6 +86,7 @@ jobs:
       - run: python scripts/build_sbvr_semantics.py --check
       - run: python scripts/build_reg11_semantics.py --check
       - run: python scripts/build_reg12_semantics.py --check
+      - run: python scripts/build_regulatory_names.py --check
       - run: python bcb-rc-16-28-11-2025/build_json_rc16.py --check
       - run: python bcb-rc-17-28-11-2025/build_json_rc17.py --check
       - uses: actions/setup-node@v4
