@@ -155,3 +155,12 @@ Referência: [LexFlow #5](https://github.com/DevComputaria/LexFlow/issues/5).
 - Revisão aditiva de catálogos, pins e revisão de origem, verificador de cobertura
   da auditoria, testes negativos, API opt-in `version=reg12`. REG-04 e REG-11
   preservados; alvos ReviewRecord art. 6 RC17 não modificados.
+
+## Não publicado — REG-13A
+
+- Convenção de nomenclatura regulatória por ato, dispositivo, artefato e
+  finalidade, com chave estável, glossário e índice de aliases RC16/RC17.
+  Códigos REG-11/12 são metadados de entrega e não identificadores normativos.
+  Inventário de 1457 entidades lógicas, inclusive vocabulário derivado,
+  revisões, auditorias e catálogos. IDs, paths, hashes e catálogos históricos
+  preservados. Lock de fonte, verificador determinístico e testes de unicidade.
