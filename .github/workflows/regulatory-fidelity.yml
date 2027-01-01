@@ -34,6 +34,8 @@ on:
       - 'preview-ui/**'
       - 'tests/test_review_provenance.py'
       - 'tests/test_review_records.py'
+      - 'tests/test_regulatory_reviews.py'
+      - 'scripts/build_regulatory_reviews.py'
       - 'reviews/**'
       - '.github/workflows/regulatory-fidelity.yml'
   push:
@@ -71,6 +73,8 @@ on:
       - 'preview-ui/**'
       - 'tests/test_review_provenance.py'
       - 'tests/test_review_records.py'
+      - 'tests/test_regulatory_reviews.py'
+      - 'scripts/build_regulatory_reviews.py'
       - 'reviews/**'
       - '.github/workflows/regulatory-fidelity.yml'
   workflow_dispatch:
@@ -92,6 +96,7 @@ jobs:
       - run: python scripts/build_reg12_semantics.py --check
       - run: python scripts/build_regulatory_names.py --check
       - run: python scripts/build_reg15_structure.py --check
+      - run: python scripts/build_regulatory_reviews.py --check
       - run: python bcb-rc-16-28-11-2025/build_json_rc16.py --check
       - run: python bcb-rc-17-28-11-2025/build_json_rc17.py --check
       - uses: actions/setup-node@v4

@@ -1,5 +1,11 @@
 # Changelog
 
+## REG-25A — revisão técnica RC16 e RC17
+
+- Recibos imutáveis, importação de 27 propostas, export JSON e grafo PROV-O; sem promoção jurídica.
+- Verificação de schema, fontes, alternativas, escopo, digests e testes negativos.
+
+
 ## Não publicado — REG-01 (31/12/2026)
 
 Referência: [LexFlow #2](https://github.com/DevComputaria/LexFlow/issues/2),
