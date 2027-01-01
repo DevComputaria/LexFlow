@@ -164,3 +164,13 @@ Referência: [LexFlow #5](https://github.com/DevComputaria/LexFlow/issues/5).
   Inventário de 1457 entidades lógicas, inclusive vocabulário derivado,
   revisões, auditorias e catálogos. IDs, paths, hashes e catálogos históricos
   preservados. Lock de fonte, verificador determinístico e testes de unicidade.
+
+## Não publicado — REG-15
+
+- Estrutura aditiva de três caputs RC16 (referência de corpus, ramos
+  proibitivos, permissões e requisito procedimental distinto), sem
+  fórmula lógica inventada. Preserva 53 relações normativas de origem.
+- Matriz residual das 159 fórmulas parciais, por dispositivo, nomes
+  canônicos, categorias, workstreams, limitações, questões e ações de
+  revisão registradas; pins e testes negativos. Nenhuma promoção,
+  aprovação jurídica ou evidência operacional; catálogos anteriores imutáveis.
